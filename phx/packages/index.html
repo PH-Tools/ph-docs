@@ -190,7 +190,7 @@ HBJSON reader with that public facade.</p>
 <p><a href="https://github.com/PH-Tools/PHX/tree/main/PHX/from_HBJSON">Source</a></p>
 <h2 id="from_wufi_xml">from_WUFI_XML</h2>
 <p>Creates a new PHX model from an existing WUFI-Passive XML file, enabling round-trip
-editing of WUFI models.</p>
+editing of WUFI models. Needs the <code>wufi</code> extra: <code>pip install "PHX[wufi]"</code>.</p>
 <p><a href="https://github.com/PH-Tools/PHX/tree/main/PHX/from_WUFI_XML">Source</a></p>
 <h2 id="from_phpp">from_PHPP</h2>
 <p>Reads a <strong>closed</strong> PHPP Excel file without Excel (openpyxl, read-only, cached values):
@@ -199,7 +199,7 @@ results (<code>Verification</code> + <code>PER</code> + <code>Cooling load</code
 value with its source cell and the caption read beside it — and reports stale-cache
 signals (<code>fresh</code> / <code>suspect</code> / <code>empty</code>). Anything it cannot read is named in a
 <code>ReadReport</code>; unsupported files yield a typed <code>Refusal</code>, never an exception. It does
-not (yet) build a PHX model.</p>
+not (yet) build a PHX model. Needs the <code>phpp</code> extra: <code>pip install "PHX[phpp]"</code>.</p>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">from</span><span style="color:#79B8FF"> PHX</span><span style="color:#E1E4E8">.from_PHPP </span><span style="color:#F97583">import</span><span style="color:#E1E4E8"> read_results</span></span>
 <span class="line"></span>
 <span class="line"><span style="color:#E1E4E8">r </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> read_results(</span><span style="color:#9ECBFF">"path/to/project.xlsx"</span><span style="color:#E1E4E8">)</span></span>
@@ -211,11 +211,11 @@ not (yet) build a PHX model.</p>
 <p><a href="https://github.com/PH-Tools/PHX/tree/main/PHX/from_PHPP">Source</a></p>
 <h2 id="to_wufi_xml">to_WUFI_XML</h2>
 <p>Exports a PHX model as a WUFI-Passive XML file that can be opened directly
-in the WUFI-Passive application.</p>
+in the WUFI-Passive application. Needs no extra.</p>
 <p><a href="https://github.com/PH-Tools/PHX/tree/main/PHX/to_WUFI_XML">Source</a></p>
 <h2 id="to_phpp">to_PHPP</h2>
 <p>Exports PHX model data to a PHPP Microsoft Excel spreadsheet using localized
-field mapping.</p>
+field mapping. Needs the <code>phpp</code> extra (<code>pip install "PHX[phpp]"</code>), which brings <code>xlwings</code>.</p>
 <p><a href="https://github.com/PH-Tools/PHX/tree/main/PHX/to_PHPP">Source</a></p>
 <h2 id="to_ppp">to_PPP</h2>
 <p>Exports a PHX model as a PPP file.</p>

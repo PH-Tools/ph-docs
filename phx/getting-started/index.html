@@ -226,6 +226,8 @@ libraries come with extras:</p>
 <p><strong>Writing</strong> WUFI XML needs no extra: <code>pip install PHX</code> is enough. Running <code>hbjson_to_phpp.py</code>, or
 importing <code>PHX.from_PHPP</code> or the WUFI XML reader, without its extra raises an <code>ImportError</code> that
 names the extra to install.</p>
+<p>Upgrading from before PHX 1.60: the base install used to bring <code>xlwings</code>, <code>lxml</code> and <code>rich</code> with it.
+If your own scripts counted on that, install <code>PHX[all]</code>. PHX no longer uses or installs <code>rich</code>.</p>
 <h2 id="typical-workflow">Typical Workflow</h2>
 <div class="mermaid" data-pagefind-ignore="">
 graph LR
