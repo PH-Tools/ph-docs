@@ -190,8 +190,42 @@ You will need:</p>
 <li><a href="https://github.com/PH-Tools/honeybee_grasshopper_ph">honeybee-grasshopper-ph</a> (Grasshopper components)</li>
 </ul>
 <h2 id="installation">Installation</h2>
-<p>Install from PyPI:</p>
-<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> PHX</span></span></code></pre>
+<p>Install from PyPI. The base install covers the HBJSON conversions; the Excel and WUFI-import
+libraries come with extras:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Install</th><th>Adds</th><th>Unlocks</th></tr></thead><tbody><tr><td><code>pip install PHX</code></td><td>(base only)</td><td>HBJSON → PHX model → METr JSON, WUFI XML, PPP</td></tr><tr><td><code>pip install "PHX[phpp]"</code></td><td><code>xlwings</code>, <code>openpyxl</code></td><td>Writing to an open PHPP (<code>PHX.PHPP</code>, <code>hbjson_to_phpp.py</code>) and reading a closed PHPP (<code>PHX.from_PHPP</code>)</td></tr><tr><td><code>pip install "PHX[wufi]"</code></td><td><code>lxml</code></td><td>Reading a WUFI-Passive XML file (<code>PHX.from_WUFI_XML</code>)</td></tr><tr><td><code>pip install "PHX[all]"</code></td><td>all three</td><td>Everything. The Honeybee-PH Grasshopper installer uses this</td></tr></tbody></table>
+<p><strong>Writing</strong> WUFI XML needs no extra: <code>pip install PHX</code> is enough. Running <code>hbjson_to_phpp.py</code>, or
+importing <code>PHX.from_PHPP</code> or the WUFI XML reader, without its extra raises an <code>ImportError</code> that
+names the extra to install.</p>
 <h2 id="typical-workflow">Typical Workflow</h2>
 <div class="mermaid" data-pagefind-ignore="">
 graph LR
