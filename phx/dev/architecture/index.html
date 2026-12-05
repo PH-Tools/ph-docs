@@ -183,6 +183,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <p><code>PHX.conversion.from_honeybee()</code> is the public Honeybee → PHX boundary. It accepts an already
 constructed Honeybee model carrying honeybee-ph extensions. Reading an HBJSON file into that
 Honeybee object is an optional, separate step used by file-oriented workflows.</p>
+<p>When honeybee-ph is not importable, <code>from_honeybee()</code> builds a <strong>bare</strong> PHX model instead and
+logs a warning: assemblies, window types, one variant, one zone per Honeybee room, the
+envelope components and the orphaned shades, from the Honeybee and honeybee-energy data
+alone (<code>from_HBJSON/_bare_project.py</code>). Everything else stays at the PHX model defaults.
+With honeybee-ph importable, a model or room without <code>properties.ph</code> still raises
+<code>MissingHoneybeePhPropertiesError</code>.</p>
 <h2 id="package-structure">Package Structure</h2>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>PHX/</span></span>
 <span class="line"><span>├── conversion.py           # Public live Honeybee Model -> PhxProject facade</span></span>
@@ -235,6 +241,7 @@ Honeybee object is an optional, separate step used by file-oriented workflows.</
 <span class="line"><span>│   ├── create_foundations.py # Foundation/ground conversion</span></span>
 <span class="line"><span>│   ├── cleanup.py          # Post-conversion cleanup (vertex welding, face merging)</span></span>
 <span class="line"><span>│   ├── cleanup_merge_faces.py # Face merging logic</span></span>
+<span class="line"><span>│   ├── _bare_project.py    # Bare PHX model when honeybee-ph is not importable (no honeybee-ph imports)</span></span>
 <span class="line"><span>│   └── _type_utils.py      # Type conversion utilities</span></span>
 <span class="line"><span>│</span></span>
 <span class="line"><span>├── from_WUFI_XML/          # WUFI XML -> PHX Model conversion (Pydantic v2)</span></span>

@@ -181,6 +181,9 @@ honeybee-ph extensions into a transient PHX project:</p>
 <span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
 <p><code>merge_faces</code> accepts <code>bool | float</code>; a float supplies the merge tolerance instead of using
 <code>hb_model.tolerance</code>.</p>
+<p>When honeybee-ph is not importable, <code>from_honeybee</code> builds a bare PHX model instead (see
+<code>docs/dev/architecture.md</code>). There <code>group_components</code> applies, <code>merge_faces</code> is ignored with a
+warning, and <code>merge_spaces_by_erv</code> and <code>merge_exhaust_vent_devices</code> have nothing to act on.</p>
 <p>File-oriented entry points prepend the HBJSON reading step:</p>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">from</span><span style="color:#79B8FF"> PHX</span><span style="color:#E1E4E8">.from_HBJSON </span><span style="color:#F97583">import</span><span style="color:#E1E4E8"> read_HBJSON_file</span></span>
 <span class="line"></span>

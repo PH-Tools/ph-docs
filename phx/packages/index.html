@@ -171,7 +171,9 @@ formats into that model and exporters that write it out to target formats.</p>
 <h2 id="conversion">conversion</h2>
 <p>The public live-object API. <code>PHX.conversion.from_honeybee()</code> converts an already
 constructed Honeybee <code>Model</code> carrying honeybee-ph extensions into a transient
-<code>PhxProject</code>, without file I/O or serialization.</p>
+<code>PhxProject</code>, without file I/O or serialization. When honeybee-ph is not importable it
+builds a bare PHX model (envelope only: assemblies, window types, zones, components and
+shades) from the Honeybee and honeybee-energy data, and logs a warning.</p>
 <p><a href="https://github.com/PH-Tools/PHX/blob/main/PHX/conversion.py">Source</a></p>
 <h2 id="model">model</h2>
 <p>The PHX model classes and structures. These objects are an intermediate representation
