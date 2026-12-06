@@ -10,6 +10,12 @@ PHX DHW piping distribution objects.
 
 Global DHW recirculation piping parameters used by the simplified PHPP method.
 
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `fixture_effectiveness` | — | The fixture effectiveness number written for the selection. |
+
 ---
 
 ## PhxPipeSegment
