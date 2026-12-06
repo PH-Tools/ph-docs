@@ -295,7 +295,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>pipe_material</code></td><td><code>_enum</code></td><td>The pipe material. Default: 2-COPPER_L.</td></tr><tr><td><code>pipe_diameter_mm</code></td><td>—</td><td>The nominal pipe diameter (mm). Default: 25.4.</td></tr><tr><td><code>num_bathrooms</code></td><td>—</td><td>The number of bathrooms. Default: 1.</td></tr></tbody></table>
+<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>pipe_material</code></td><td><code>PhHvacPipeMaterial</code></td><td>The pipe material. Default: 2-COPPER_L.</td></tr><tr><td><code>pipe_diameter_mm</code></td><td>—</td><td>The nominal pipe diameter (mm). Default: 25.4.</td></tr><tr><td><code>num_bathrooms</code></td><td>—</td><td>The number of bathrooms. Default: 1.</td></tr></tbody></table>
 <h3 id="properties-1">Properties</h3>
 
 
@@ -363,7 +363,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>basis</code></td><td>—</td><td>“unit” (method 3) or “floor” (method 4). Default: “unit”.</td></tr><tr><td><code>fixture_effectiveness</code></td><td><code>_enum</code></td><td>The fixture effectiveness selection. Default: 2-LOW_FLOW.</td></tr><tr><td><code>fixture_effectiveness_value</code></td><td>—</td><td>The fixture effectiveness (0 to 1), used under 3-USER_DEFINED. Default: 1.0.</td></tr><tr><td><code>all_pipes_insulated</code></td><td><code>_strict_bool</code></td><td>True if all pipes are insulated. Default: True.</td></tr><tr><td><code>units_or_floors</code></td><td><code>_enum</code></td><td>The ‘Count of units or floors’ selection. Default: 2-USER_DEFINED.</td></tr></tbody></table>
+<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>basis</code></td><td>—</td><td>“unit” (method 3) or “floor” (method 4). Default: “unit”.</td></tr><tr><td><code>fixture_effectiveness</code></td><td><code>PhHwFixtureEffectiveness</code></td><td>The fixture effectiveness selection. Default: 2-LOW_FLOW.</td></tr><tr><td><code>fixture_effectiveness_value</code></td><td>—</td><td>The fixture effectiveness (0 to 1), used under 3-USER_DEFINED. Default: 1.0.</td></tr><tr><td><code>all_pipes_insulated</code></td><td><code>_strict_bool</code></td><td>True if all pipes are insulated. Default: True.</td></tr><tr><td><code>units_or_floors</code></td><td><code>PhHwUnitsOrFloors</code></td><td>The ‘Count of units or floors’ selection. Default: 2-USER_DEFINED.</td></tr></tbody></table>
 <h3 id="properties-2">Properties</h3>
 
 

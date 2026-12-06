@@ -84,7 +84,7 @@ Simplified hot water piping calculator (WUFI-Passive method 2).
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
-| `pipe_material` | `_enum` | The pipe material. Default: 2-COPPER_L. |
+| `pipe_material` | `PhHvacPipeMaterial` | The pipe material. Default: 2-COPPER_L. |
 | `pipe_diameter_mm` | — | The nominal pipe diameter (mm). Default: 25.4. |
 | `num_bathrooms` | — | The number of bathrooms. Default: 1. |
 
@@ -109,10 +109,10 @@ Hot water piping calculator, unit or floor method (WUFI-Passive method 3 or 4).
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `basis` | — | "unit" (method 3) or "floor" (method 4). Default: "unit". |
-| `fixture_effectiveness` | `_enum` | The fixture effectiveness selection. Default: 2-LOW_FLOW. |
+| `fixture_effectiveness` | `PhHwFixtureEffectiveness` | The fixture effectiveness selection. Default: 2-LOW_FLOW. |
 | `fixture_effectiveness_value` | — | The fixture effectiveness (0 to 1), used under 3-USER_DEFINED. Default: 1.0. |
 | `all_pipes_insulated` | `_strict_bool` | True if all pipes are insulated. Default: True. |
-| `units_or_floors` | `_enum` | The 'Count of units or floors' selection. Default: 2-USER_DEFINED. |
+| `units_or_floors` | `PhHwUnitsOrFloors` | The 'Count of units or floors' selection. Default: 2-USER_DEFINED. |
 
 ### Properties
 
