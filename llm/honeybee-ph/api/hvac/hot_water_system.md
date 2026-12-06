@@ -40,6 +40,7 @@ A Passive House hot water system with tanks, heaters, distribution and recircula
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `piping_method` | `Optional[hwpm._PhHwPipingMethodBase]` | The hot water piping calculation method object, or None. |
 | `total_distribution_pipe_length` | `float` | Returns the total length of all trunk, branch, and fixture piping. |
 | `total_home_run_fixture_pipe_length` | `float` | Returns the total length of all fixture piping from end to end. |
 | `total_recirc_pipe_length` | `float` | Returns the total length of all recirculation piping. |

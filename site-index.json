@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T09:56:08Z",
+  "generated": "2026-12-06T02:27:52Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -191,6 +191,12 @@
           "title": "hot_water_piping",
           "path": "/honeybee-ph/api/hvac/hot_water_piping/",
           "raw_path": "/llm/honeybee-ph/api/hvac/hot_water_piping.md",
+          "section": "hvac"
+        },
+        {
+          "title": "hot_water_piping_method",
+          "path": "/honeybee-ph/api/hvac/hot_water_piping_method/",
+          "raw_path": "/llm/honeybee-ph/api/hvac/hot_water_piping_method.md",
           "section": "hvac"
         },
         {

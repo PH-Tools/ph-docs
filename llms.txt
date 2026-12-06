@@ -40,6 +40,7 @@ Grasshopper-native Passive House modeling. Build PH-compliant models inside Rhin
 - [hvac: heating](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/heating.md)
 - [hvac: hot_water_devices](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/hot_water_devices.md)
 - [hvac: hot_water_piping](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/hot_water_piping.md)
+- [hvac: hot_water_piping_method](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/hot_water_piping_method.md)
 - [hvac: hot_water_system](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/hot_water_system.md)
 - [hvac: renewable_devices](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/renewable_devices.md)
 - [hvac: supportive_device](https://docs.passivehousetools.com/llm/honeybee-ph/api/hvac/supportive_device.md)
