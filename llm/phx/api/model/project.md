@@ -138,6 +138,10 @@ Return the one ventilation device with this variant-scoped ID.
 
 Return each variant-scoped ventilation ID's first device and occurrence count.
 
+#### ventilation_device_ids_serving_spaces()
+
+Return the ID of each ventilation device that at least one Space references.
+
 #### ventilation_assignment_issues()
 
 Return every unresolved or ambiguous Space and duct ventilation reference.
