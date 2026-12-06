@@ -280,6 +280,9 @@ The top-level collection of all mechanical devices and distribution for a projec
 | `dhw_recirc_weighted_heat_loss_coeff` | — | Return a length-weighted average pipe heat-loss coefficient. |
 | `dhw_distribution_total_length_m` | — | Total length of all DHW distribution piping segments (m). |
 | `dhw_distribution_weighted_diameter_mm` | — | Return a length-weighted average diameter for the trunk/branch/twig piping. |
+| `dhw_distribution_source_to_tap_length_m` | — | The Phius source-to-tap length (m): one run from each Trunk's start to each tap. |
+| `dhw_individual_pipes_length_m` | — | The individual pipes length (m) written to WUFI and METr. |
+| `dhw_individual_pipes_diameter_mm` | — | The individual pipes diameter (mm) written to WUFI and METr. |
 | `vent_ducting` | — | Returns a list of all the Vent. Ducting in the collection. |
 
 ### Methods
