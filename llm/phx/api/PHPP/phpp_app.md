@@ -104,7 +104,7 @@ Write all of the frame and glass constructions from a PhxProject to the PHPP 'Co
 
 #### write_project_ventilation_components(phx_project)
 
-Write all of the ventilators from a PhxProject to the PHPP 'Components' worksheet.
+Write the ventilators that serve a Space to the PHPP 'Components' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|
