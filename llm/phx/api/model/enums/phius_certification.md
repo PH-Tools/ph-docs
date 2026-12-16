@@ -89,5 +89,7 @@ Phius certification program version.
 | `PHIUS_2018_ZERO` | `6` | Phius ZERO 2018 (net-zero) standard. |
 | `PHIUS_2021_CORE` | `7` | Phius CORE 2021 (envelope-only) standard. |
 | `PHIUS_2021_ZERO` | `8` | Phius ZERO 2021 (net-zero) standard. |
+| `PHIUS_2024_CORE` | `9` | Phius CORE 2024 standard. METr only; see |
+| `PHIUS_2024_ZERO` | `10` | Phius ZERO 2024 (net-zero) standard. METr only, as above. |
 
 ---

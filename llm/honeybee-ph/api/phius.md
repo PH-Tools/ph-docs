@@ -24,6 +24,8 @@ Phius building certification program type enumeration.
 | `"6-PHIUS 2018 ZERO"` | — |
 | `"7-PHIUS 2021 CORE"` | — |
 | `"8-PHIUS 2021 ZERO"` | — |
+| `"9-PHIUS 2024 CORE"` | — |
+| `"10-PHIUS 2024 ZERO"` | — |
 
 ---
 

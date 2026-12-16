@@ -50,6 +50,12 @@ Phius certification performance target thresholds.
 
 Phius certification program and building classification settings.
 
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `wufi_certification_program` | — | The certification program for WUFI-Passive, whose list stops at Phius 2021. |
+
 ---
 
 ## PhxPhiusCertification
