@@ -60,6 +60,7 @@ Classification of individual HVAC device types.
 | `BOILER` | `3` | Combustion boiler device. |
 | `DISTRICT_HEAT` | `4` | District heating device. |
 | `HEAT_PUMP` | `5` | Heat pump device. |
+| `USER_DEFINED` | `7` | Device given by its performance ratio and fuel factors. |
 | `WATER_STORAGE` | `8` | Hot water storage tank. |
 | `PHOTOVOLTAIC` | `10` | Photovoltaic panel array. |
 

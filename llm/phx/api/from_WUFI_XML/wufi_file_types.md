@@ -126,6 +126,22 @@ No description available.
 
 ---
 
+## SourceEnergyFactor
+
+No description available.
+
+**Inherits from**: `float`, `BaseConverter`
+
+---
+
+## G_per_kWh
+
+No description available.
+
+**Inherits from**: `float`, `BaseConverter`
+
+---
+
 ## Wh_per_M3
 
 No description available.

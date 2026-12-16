@@ -192,6 +192,22 @@ A heat pump hot water heater located inside conditioned space, rated by annual e
 
 ---
 
+## PhHvacHotWaterHeaterUserDefined
+
+A hot water heater given by its performance ratio and its fuel's factors.
+
+**Inherits from**: `PhHvacHotWaterHeater`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `performance_ratio` | `(float | None)` | Energy input / heat output. 1 / efficiency or 1 / EF. |
+| `source_energy_factor` | `(float | None)` | Source Energy Factor of the fuel (kWh/kWh). |
+| `co2e_factor` | `(float | None)` | CO2e Factor of the fuel (g/kWh). |
+
+---
+
 ## PhHvacHotWaterHeaterBuilder
 
 Factory class for constructing PhHvacHotWaterHeater objects from dictionaries.

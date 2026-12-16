@@ -99,3 +99,19 @@ A district heat connection for space heating and/or DHW.
 **Inherits from**: `PhxHeatingDevice`
 
 ---
+
+## PhxHeaterUserDefinedParams
+
+Parameters for a heater given by its performance ratio and its fuel's factors.
+
+**Inherits from**: `_base.PhxMechanicalDeviceParams`
+
+---
+
+## PhxHeaterUserDefined
+
+A heater that METr and WUFI-Passive store as type "User defined".
+
+**Inherits from**: `PhxHeatingDevice`
+
+---

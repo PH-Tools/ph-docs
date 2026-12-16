@@ -459,6 +459,10 @@ graph LR
 <span class="line"><span>        │       │   ├── DHW_Parameters (CoverageWithinSystem, Unit, Selection)</span></span>
 <span class="line"><span>        │       │   ├── Heating_Parameters (CoverageWithinSystem, Unit, Selection)</span></span>
 <span class="line"><span>        │       │   └── Cooling_Parameters (CoverageWithinSystem, Unit, Selection)</span></span>
+<span class="line"><span>        │       ├── (user defined heaters only:)</span></span>
+<span class="line"><span>        │       │   └── PH_Parameters (PerformanceRatioHeatGenerator,</span></span>
+<span class="line"><span>        │       │       PrimaryEnergyFactor, CO2EmissionFactor, AnnualCoolingCOP,</span></span>
+<span class="line"><span>        │       │       AuxiliaryEnergy, AuxiliaryEnergyDHW, InConditionedSpace)</span></span>
 <span class="line"><span>        │       ├── (water storage devices only:)</span></span>
 <span class="line"><span>        │       │   └── PH_Parameters (SolarThermalStorageCapacity,</span></span>
 <span class="line"><span>        │       │       StorageLossesStandby, InputOption, QauntityWS,</span></span>
@@ -607,7 +611,12 @@ graph LR
 
 
 
-<table><thead><tr><th>SystemType</th><th>TypeDevice</th><th>What it is</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>Mechanical ventilation (ERV/HRV/NERV)</td></tr><tr><td>2</td><td>2</td><td>Direct electric heater</td></tr><tr><td>3</td><td>3</td><td>Boiler (fossil fuel or wood)</td></tr><tr><td>4</td><td>4</td><td>District heat</td></tr><tr><td>5</td><td>5</td><td>Heat pump (heating, cooling, and/or DHW)</td></tr><tr><td>8</td><td>8</td><td>Hot water storage tank</td></tr><tr><td>10</td><td>10</td><td>Photovoltaic / renewable</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>SystemType</th><th>TypeDevice</th><th>What it is</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>Mechanical ventilation (ERV/HRV/NERV)</td></tr><tr><td>2</td><td>2</td><td>Direct electric heater</td></tr><tr><td>3</td><td>3</td><td>Boiler (fossil fuel or wood)</td></tr><tr><td>4</td><td>4</td><td>District heat</td></tr><tr><td>5</td><td>5</td><td>Heat pump (heating, cooling, and/or DHW)</td></tr><tr><td>7</td><td>7</td><td>User defined heater: <code>PerformanceRatioHeatGenerator</code>, <code>PrimaryEnergyFactor</code>, <code>CO2EmissionFactor</code> in <code>PH_Parameters</code></td></tr><tr><td>8</td><td>8</td><td>Hot water storage tank</td></tr><tr><td>10</td><td>10</td><td>Photovoltaic / renewable</td></tr></tbody></table>
 <p>The <code>UsedFor_*</code> boolean fields further distinguish purpose (heating, DHW, cooling, ventilation, humidification, dehumidification).</p>
 <p>Heat pump <code>HPType</code> sub-types (in <code>PH_Parameters</code>):</p>
 
