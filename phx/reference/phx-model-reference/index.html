@@ -892,6 +892,8 @@ writer refuses a heated basement whose below-grade wall area or U-value is not a
 flags <code>Ground!S31</code>), a bare <code>PhxFoundation</code>, a <code>foundation_type_num</code> that contradicts the class,
 and more than one foundation per variant: sections 2 and 3 have no <code>Areas</code> link, so a second
 foundation would count its floor area twice. <code>H48</code> (phase shift) is never written.</p>
+<p>WUFI XML writes the foundations once, under <code>PH_Building</code>. METr JSON writes them in <code>lFoundPH</code> on
+the heated zone; an attached zone’s <code>lFoundPH</code> is empty.</p>
 <p><strong>Program composition:</strong> HB stores loads and schedules separately. PHX pairs them: <code>PhxProgramVentilation</code> = <code>PhxLoadVentilation</code> + <code>PhxScheduleVentilation</code>.</p>
 <p><strong>HVAC disaggregation:</strong> HB uses high-level <code>IdealAirSystem</code>. PHX disaggregates into specific device types (ventilators, heaters, heat pumps, hot water tanks, piping) with usage profiles specifying coverage percentages.</p>
 <p><strong>Ventilation absence:</strong> A Honeybee Room with no PH ventilation system becomes
