@@ -143,7 +143,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <p><strong>Source</strong>: <code>honeybee_ph/bldg_segment.py</code></p>
 <hr>
 <h2 id="phventilationsummerbypassmode">PhVentilationSummerBypassMode</h2>
-<p>Summer bypass control mode for the ventilation system heat exchanger.</p>
+<p>Summer heat-recovery mode for the ventilation system.</p>
 <p><strong>Inherits from</strong>: <code>enumerables.CustomEnum</code></p>
 <h3 id="values">Values</h3>
 
@@ -171,7 +171,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>"1-None"</code></td><td>No bypass.</td></tr><tr><td><code>"2-Temperature Controlled"</code></td><td>—</td></tr><tr><td><code>"3-Enthalpy Controlled"</code></td><td>—</td></tr><tr><td><code>"4-Always"</code></td><td>Bypass always active in summer.</td></tr></tbody></table>
+<table><thead><tr><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code>"1-None"</code></td><td>No summer heat recovery.</td></tr><tr><td><code>"2-Temperature Controlled"</code></td><td>—</td></tr><tr><td><code>"3-Enthalpy Controlled"</code></td><td>—</td></tr><tr><td><code>"4-Always"</code></td><td>Heat recovery always on in summer.</td></tr></tbody></table>
 <hr>
 <h2 id="phwindexposuretype">PhWindExposureType</h2>
 <p>Wind exposure classification for infiltration calculations.</p>
@@ -308,7 +308,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>ventilation_system_ach</code></td><td>—</td><td>Ventilation system air change rate.</td></tr><tr><td><code>summer_bypass_mode</code></td><td><code>PhVentilationSummerBypassMode</code></td><td>HRV bypass control mode. Default: “4-Always”.</td></tr><tr><td><code>daytime_extract_system_ach</code></td><td>—</td><td>Daytime extract system ACH.</td></tr><tr><td><code>daytime_extract_system_fan_power_wh_m3</code></td><td>—</td><td>Daytime extract fan specific power in Wh/m3.</td></tr><tr><td><code>daytime_window_ach</code></td><td>—</td><td>Daytime window ventilation ACH.</td></tr><tr><td><code>nighttime_extract_system_ach</code></td><td>—</td><td>Nighttime extract system ACH.</td></tr><tr><td><code>nighttime_extract_system_fan_power_wh_m3</code></td><td>—</td><td>Nighttime extract fan specific power in Wh/m3.</td></tr><tr><td><code>nighttime_extract_system_heat_fraction</code></td><td>—</td><td>Nighttime extract heat recovery fraction.</td></tr><tr><td><code>nighttime_extract_system_control</code></td><td><code>PhSummerVentilationExtractSystemControl</code></td><td>Nighttime extract system control mode. Default: “1-TEMPERATURE_CONTROLLED”.</td></tr><tr><td><code>nighttime_window_ach</code></td><td>—</td><td>Nighttime window ventilation ACH.</td></tr><tr><td><code>nighttime_minimum_indoor_temp_C</code></td><td>—</td><td>Minimum indoor temperature for nighttime ventilation in degrees Celsius.</td></tr></tbody></table>
+<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>ventilation_system_ach</code></td><td>—</td><td>Ventilation system air change rate.</td></tr><tr><td><code>summer_bypass_mode</code></td><td><code>PhVentilationSummerBypassMode</code></td><td>Summer heat-recovery mode. Default: “4-Always”.</td></tr><tr><td><code>daytime_extract_system_ach</code></td><td>—</td><td>Daytime extract system ACH.</td></tr><tr><td><code>daytime_extract_system_fan_power_wh_m3</code></td><td>—</td><td>Daytime extract fan specific power in Wh/m3.</td></tr><tr><td><code>daytime_window_ach</code></td><td>—</td><td>Daytime window ventilation ACH.</td></tr><tr><td><code>nighttime_extract_system_ach</code></td><td>—</td><td>Nighttime extract system ACH.</td></tr><tr><td><code>nighttime_extract_system_fan_power_wh_m3</code></td><td>—</td><td>Nighttime extract fan specific power in Wh/m3.</td></tr><tr><td><code>nighttime_extract_system_heat_fraction</code></td><td>—</td><td>Nighttime extract heat recovery fraction.</td></tr><tr><td><code>nighttime_extract_system_control</code></td><td><code>PhSummerVentilationExtractSystemControl</code></td><td>Nighttime extract system control mode. Default: “1-TEMPERATURE_CONTROLLED”.</td></tr><tr><td><code>nighttime_window_ach</code></td><td>—</td><td>Nighttime window ventilation ACH.</td></tr><tr><td><code>nighttime_minimum_indoor_temp_C</code></td><td>—</td><td>Minimum indoor temperature for nighttime ventilation in degrees Celsius.</td></tr></tbody></table>
 <hr>
 <h2 id="setpoints">SetPoints</h2>
 <p>Heating and cooling temperature setpoints for a building segment.</p>

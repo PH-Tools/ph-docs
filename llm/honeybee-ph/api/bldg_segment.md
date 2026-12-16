@@ -8,7 +8,7 @@ Building 'Segment' Level Data Attributes
 
 ## PhVentilationSummerBypassMode
 
-Summer bypass control mode for the ventilation system heat exchanger.
+Summer heat-recovery mode for the ventilation system.
 
 **Inherits from**: `enumerables.CustomEnum`
 
@@ -16,10 +16,10 @@ Summer bypass control mode for the ventilation system heat exchanger.
 
 | Value | Meaning |
 |-------|---------|
-| `"1-None"` | No bypass. |
+| `"1-None"` | No summer heat recovery. |
 | `"2-Temperature Controlled"` | — |
 | `"3-Enthalpy Controlled"` | — |
-| `"4-Always"` | Bypass always active in summer. |
+| `"4-Always"` | Heat recovery always on in summer. |
 
 ---
 
@@ -69,7 +69,7 @@ Summer ventilation settings for a building segment.
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `ventilation_system_ach` | — | Ventilation system air change rate. |
-| `summer_bypass_mode` | `PhVentilationSummerBypassMode` | HRV bypass control mode. Default: "4-Always". |
+| `summer_bypass_mode` | `PhVentilationSummerBypassMode` | Summer heat-recovery mode. Default: "4-Always". |
 | `daytime_extract_system_ach` | — | Daytime extract system ACH. |
 | `daytime_extract_system_fan_power_wh_m3` | — | Daytime extract fan specific power in Wh/m3. |
 | `daytime_window_ach` | — | Daytime window ventilation ACH. |
