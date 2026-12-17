@@ -14,6 +14,7 @@ A single thermal zone within a PHX building model.
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `occupant_quantity` | — | The whole number of occupants WUFI-Passive and METr take for the zone. |
 | `thermal_bridges` | — | Return all of the PhxComponentThermalBridge objects in the PhxZone. |
 | `ventilated_spaces` | — | Return a list of all the spaces in the PhxZone which have some amount of ventilation airflow. |
 | `ventilated_spaces_grouped_by_erv` | — | Return a dictionary of spaces grouped by their ERV ID. |

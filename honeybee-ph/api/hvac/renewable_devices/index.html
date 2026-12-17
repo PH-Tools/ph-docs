@@ -371,7 +371,22 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>photovoltaic_renewable_energy</code></td><td><code>float</code></td><td>Annual PV renewable energy production (kWh/yr).</td></tr><tr><td><code>array_size</code></td><td><code>float</code></td><td>Total PV array area (m2).</td></tr><tr><td><code>utilization_factor</code></td><td><code>float</code></td><td>Fraction of generated energy that is utilized (0.0-1.0).</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>photovoltaic_renewable_energy</code></td><td><code>float</code></td><td>Annual PV renewable energy production (kWh/yr).</td></tr><tr><td><code>array_size</code></td><td><code>float</code></td><td>Total PV array capacity (kW).</td></tr><tr><td><code>utilization_factor</code></td><td><code>float</code></td><td>Fraction of generated energy that is utilized (0.0-1.0).</td></tr><tr><td><code>location_type</code></td><td><code>Optional[int]</code></td><td>Where the array is, by METr’s option number: 1 on-site, 2 off-site. None (the default) leaves the choice to the exporter.</td></tr><tr><td><code>onsite_utilization_type</code></td><td><code>Optional[int]</code></td><td>How the utilization of an on-site array is found, by METr’s option number: 1 user defined, 2 PV utilization calculator. None (the default) leaves the choice to the exporter.</td></tr><tr><td><code>offsite_utilization_type</code></td><td><code>Optional[int]</code></td><td>The kind of off-site array, by METr’s option number: 1 directly owned off-site, 2 community, 3 virtual power purchase agreement, 4 renewable energy certificates (RECs). None (the default) leaves the choice to the exporter.</td></tr></tbody></table>
 <hr>
 <h2 id="phrenewableenergydevicebuilder">PhRenewableEnergyDeviceBuilder</h2>
 <p>Constructor class for PH-Renewable-Energy-System objects.</p>

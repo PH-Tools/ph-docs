@@ -111,8 +111,11 @@ Photovoltaic (PV) renewable energy device.
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `photovoltaic_renewable_energy` | `float` | Annual PV renewable energy production (kWh/yr). |
-| `array_size` | `float` | Total PV array area (m2). |
+| `array_size` | `float` | Total PV array capacity (kW). |
 | `utilization_factor` | `float` | Fraction of generated energy that is utilized (0.0-1.0). |
+| `location_type` | `Optional[int]` | Where the array is, by METr's option number: 1 on-site, 2 off-site. None (the default) leaves the choice to the exporter. |
+| `onsite_utilization_type` | `Optional[int]` | How the utilization of an on-site array is found, by METr's option number: 1 user defined, 2 PV utilization calculator. None (the default) leaves the choice to the exporter. |
+| `offsite_utilization_type` | `Optional[int]` | The kind of off-site array, by METr's option number: 1 directly owned off-site, 2 community, 3 virtual power purchase agreement, 4 renewable energy certificates (RECs). None (the default) leaves the choice to the exporter. |
 
 ---
 

@@ -36,13 +36,14 @@ The collection of team members associated with a Passive House project.
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
+| `project_name` | `Optional[str]` | The project's name, as METr shows it. Default: None. |
 | `customer` | `ProjectTeamMember` | The customer or client contact. |
 | `building` | `ProjectTeamMember` | The building contact. |
 | `owner` | `ProjectTeamMember` | The building owner. |
 | `designer` | `ProjectTeamMember` | The project designer or architect. |
-| `project_date` | `str` | The project date string. Default: "". |
+| `project_date` | `str` | The project date string. Not written to HBJSON. Default: "". |
 | `owner_is_client` | `bool` | True if the owner is also the client. Default: False. |
-| `year_constructed` | `int` | Year the building was constructed. Default: 0. |
-| `image` | `Optional[unknown]` | Project image data. Default: None. |
+| `year_constructed` | `int` | Year the building was constructed; 0 when not known. Default: 0. |
+| `image` | `Optional[unknown]` | Project image data. Not written to HBJSON. Default: None. |
 
 ---

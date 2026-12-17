@@ -694,6 +694,14 @@ workflow normalizes <code>people_per_area</code> across the whole dwelling; a pe
 derived occupants from the other Rooms and double-count the same people. PHX distributes each
 Room’s derived total among its Spaces by their share of total PH Space floor area, preserving
 the Room total even when the Spaces do not tile the Honeybee Room.</p>
+<p>A non-residential case states its Occupant Quantity on the Building Segment instead:
+honeybee-ph’s <code>BldgSegment.average_occupants</code>, the 24-hour average (Phius 2024 Certification
+Guidebook 1.4.4.9), read into <code>PhxZone.average_occupants</code>. When it is set, <code>PhxZone.occupant_quantity</code>
+writes it, rounded half up, to <code>OccupantQuantityUserDef</code> and <code>loadsZ.nOcc</code> in place of
+<code>res_occupant_quantity</code>, and it touches neither channel above: each Room keeps its derived design
+occupancy and the people’s internal gains. When it is not set, both writers take
+<code>res_occupant_quantity</code> truncated to a whole number, as before. WUFI-Passive holds the value as an
+integer.</p>
 <p><code>PhxScheduleLighting.full_load_lighting_hours</code> is an equivalent-full-load-hours (EFLH) value:
 the schedule’s annual operating-window hours multiplied by its relative utilization factor,
 clamped to 0-8760. It is not merely the operating window. This follows the Phius non-residential

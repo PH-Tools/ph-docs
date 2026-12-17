@@ -109,8 +109,9 @@ A building segment representing one thermally distinct zone for PH certification
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `display_name` | `str` | — |
-| `num_floor_levels` | `int` | Number of above-grade floor levels. Default: 1. |
+| `num_floor_levels` | `int` | Total number of full-height floors. Default: 1. |
 | `num_dwelling_units` | `int` | Number of dwelling units. Default: 1. |
+| `average_occupants` | `Optional[float]` | The whole-building average number of occupants over 24 hours, for a non-residential case (Phius 2024 Certification Guidebook 1.4.4.9, Occupant Quantity). It is not the design occupancy of the Rooms' People loads. None leaves the occupant quantity to the Rooms' PH People `number_people`. Default: None. |
 | `site` | `Site` | Climate and location data for this segment. |
 | `source_energy_factors` | `FactorCollection` | Source energy conversion factors. |
 | `co2e_factors` | `FactorCollection` | CO2-equivalent emission factors. |
