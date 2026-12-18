@@ -33,7 +33,6 @@ Performance parameters for a balanced ventilation unit (HRV/ERV).
 | `subsoil_heat_exchange_efficiency` | — | — |
 | `preheated_intake_temperature_c` | — | — |
 | `sys_type` | — | — |
-| `has_summer_bypass` | — | — |
 
 ---
 
