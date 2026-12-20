@@ -145,7 +145,7 @@ Returns the total skylight area of all the opaque components in the building.
 
 #### get_total_gross_envelope_area()
 
-Returns the total gross envelope area of all the opaque components in the building.
+Returns the total gross envelope area of envelope opaque components (excluding inner partitions).
 
 #### scale_all_wall_aperture_components(_scale_factor)
 

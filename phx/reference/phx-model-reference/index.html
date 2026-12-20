@@ -634,7 +634,7 @@ exporters would write a dangling pattern reference.</li>
 <h3 id="__add__-merging"><code>__add__</code> Merging</h3>
 <p>The following model classes support <code>+</code> for consolidation (merging coplanar surfaces, combining spaces by ERV, etc.):</p>
 <ul>
-<li><code>PhxComponentOpaque</code> — merge surfaces with same assembly</li>
+<li><code>PhxComponentOpaque</code> — merge surfaces with same assembly; <code>is_inner_partition</code> is <code>True</code> when <code>exposure_interior > 0</code> and <code>exposure_exterior.value == exposure_interior</code> (e.g., cross-Segment <code>Surface</code> boundary between two certified Building Segments), excluding it from <code>PhxBuilding.get_total_gross_envelope_area()</code> and PHPP/PPP envelope surfaces.</li>
 <li><code>PhxComponentAperture</code> — merge windows with same type</li>
 <li><code>PhxComponentThermalBridge</code> — merge TBs with same psi/type (length-weighted psi recalculation)</li>
 <li><code>PhxSpace</code> — merge spaces by ERV assignment</li>

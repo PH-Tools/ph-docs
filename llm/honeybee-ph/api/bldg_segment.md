@@ -122,6 +122,7 @@ A building segment representing one thermally distinct zone for PH certification
 | `thermal_bridges` | `Dict[str, PhThermalBridge]` | Thermal bridges keyed by identifier. |
 | `wind_exposure_type` | `PhWindExposureType` | Wind exposure classification. |
 | `summer_ventilation` | `SummerVentilation` | Summer ventilation parameters. |
+| `is_certified` | `Optional[bool]` | True if the segment is in certification scope, False if conditioned non-certified, None if unspecified (legacy default). |
 
 ### Properties
 

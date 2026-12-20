@@ -37,6 +37,7 @@ An opaque building-envelope surface (wall, roof, or floor).
 | `is_above_grade_floor` | — | True if this component is a floor exposed to exterior air (e.g. cantilever). |
 | `is_below_grade_floor` | — | True if this component is a floor exposed to ground (slab-on-grade or basement). |
 | `is_roof` | — | True if this component is a roof or ceiling surface. |
+| `is_inner_partition` | — | True if this component separates the same thermal zone on both sides (idIC == idEC > 0). |
 | `aperture_ids` | — | Return a Set of all the Aperture-id numbers found in the Component's Aperture group. |
 | `aperture_elements` | — | Return a list of all the Aperture Elements found in the Component's Aperture group. |
 
