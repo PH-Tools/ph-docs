@@ -36,4 +36,15 @@ Copy identifier, user_data, and display_name from another _Base instance.
 
 **Returns**: `_Base`
 
+#### set_base_attrs_from_dict(_input_dict, display_name_key)
+
+Restore identifier, display_name, and shallow-copied user_data from a dict.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_input_dict` | `Dict[str` | Source dictionary to restore base attributes from. |
+| `display_name_key` | `Any]` | Dictionary key for display_name. Pass a custom key such as "name", or None to skip restoring display_name. Default: "display_name". |
+
+**Returns**: `_Base`
+
 ---
