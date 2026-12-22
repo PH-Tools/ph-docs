@@ -64,6 +64,18 @@ A Passive House hot water storage tank.
 |----------|------|-------------|
 | `tank_type` | `str` | The active tank type value string. |
 
+### Methods
+
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifier derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhHvacHotWaterTank`
+
 ---
 
 ## PhHvacHotWaterHeater
@@ -78,6 +90,18 @@ Base class for all PH hot water heater devices.
 |-----------|------|-------------|
 | `percent_coverage` | `float` | Fraction of hot water demand covered by this heater (0.0-1.0). |
 | `in_conditioned_space` | `bool` | True if the heater is located inside conditioned space. |
+
+### Methods
+
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifier derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhHvacHotWaterHeater`
 
 ---
 

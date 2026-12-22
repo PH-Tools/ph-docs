@@ -22,16 +22,16 @@ Raised when an unrecognized PH heating system type is encountered.
 
 ## PhHeatingSystem
 
-Base class for all PH-Heating Systems (elec, boiler, etc...).
+Base class for all PH-Heating Systems (elec, boiler, etc...): one installation, shared by the HB Rooms it serves.
 
-**Inherits from**: `_base._PhHVACBase`
+**Inherits from**: `_shared_systems.SharedDevice`
 
 ### Attributes
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `heating_type` | — | The class name of the heating system type. |
-| `percent_coverage` | `float` | Fraction of total heating load covered by this system (0.0-1.0). |
+| `percent_coverage` | `float` | Fraction of total heating load covered by this system (0.0-1.0). It is a share of the building's load, not of one HB Room's. |
 
 ### Methods
 
@@ -175,6 +175,14 @@ Heating via district-heat.
 |-----------|------|-------------|
 | `fuel` | — | District energy carrier constant from the fuels module. |
 | `util_factor_of_heat_transfer_station` | `float` | Utilization factor of the heat transfer station. |
+
+---
+
+## HeldHeatingSystems
+
+The read-only set of Heating Systems an HB Room holds.
+
+**Inherits from**: `_shared_systems.HeldDevices`
 
 ---
 

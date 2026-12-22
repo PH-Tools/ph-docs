@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T08:08:51Z",
+  "generated": "2026-12-22T20:31:58Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -20,6 +20,12 @@
           "section": "Getting Started"
         },
         {
+          "title": "Moving to version 2",
+          "path": "/honeybee-ph/migrating-to-2/",
+          "raw_path": "/llm/honeybee-ph/migrating-to-2.md",
+          "section": "Getting Started"
+        },
+        {
           "title": "EPW preliminary climate",
           "path": "/honeybee-ph/epw-preliminary-climate/",
           "raw_path": "/llm/honeybee-ph/epw-preliminary-climate.md",
@@ -29,6 +35,66 @@
           "title": "Ventilation systems",
           "path": "/honeybee-ph/ventilation-systems/",
           "raw_path": "/llm/honeybee-ph/ventilation-systems.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Hot water systems",
+          "path": "/honeybee-ph/hot-water-systems/",
+          "raw_path": "/llm/honeybee-ph/hot-water-systems.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Heating systems",
+          "path": "/honeybee-ph/heating-systems/",
+          "raw_path": "/llm/honeybee-ph/heating-systems.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Heat pump systems",
+          "path": "/honeybee-ph/heat-pump-systems/",
+          "raw_path": "/llm/honeybee-ph/heat-pump-systems.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "PV arrays",
+          "path": "/honeybee-ph/renewable-devices/",
+          "raw_path": "/llm/honeybee-ph/renewable-devices.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Supportive devices",
+          "path": "/honeybee-ph/supportive-devices/",
+          "raw_path": "/llm/honeybee-ph/supportive-devices.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Exhaust ventilators",
+          "path": "/honeybee-ph/exhaust-ventilators/",
+          "raw_path": "/llm/honeybee-ph/exhaust-ventilators.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Thermal Bridges",
+          "path": "/honeybee-ph/thermal-bridges/",
+          "raw_path": "/llm/honeybee-ph/thermal-bridges.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Building Segments",
+          "path": "/honeybee-ph/building-segments/",
+          "raw_path": "/llm/honeybee-ph/building-segments.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Foundations",
+          "path": "/honeybee-ph/foundations/",
+          "raw_path": "/llm/honeybee-ph/foundations.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "File Format Versions",
+          "path": "/honeybee-ph/file-format/",
+          "raw_path": "/llm/honeybee-ph/file-format.md",
           "section": "Getting Started"
         },
         {
@@ -83,6 +149,12 @@
           "title": "team",
           "path": "/honeybee-ph/api/team/",
           "raw_path": "/llm/honeybee-ph/api/team.md",
+          "section": "API Reference"
+        },
+        {
+          "title": "thermal_bridge_collection",
+          "path": "/honeybee-ph/api/thermal_bridge_collection/",
+          "raw_path": "/llm/honeybee-ph/api/thermal_bridge_collection.md",
           "section": "API Reference"
         },
         {
@@ -284,9 +356,21 @@
           "section": "utils"
         },
         {
+          "title": "format_version",
+          "path": "/honeybee-ph/api/utils/format_version/",
+          "raw_path": "/llm/honeybee-ph/api/utils/format_version.md",
+          "section": "utils"
+        },
+        {
           "title": "histogram",
           "path": "/honeybee-ph/api/utils/histogram/",
           "raw_path": "/llm/honeybee-ph/api/utils/histogram.md",
+          "section": "utils"
+        },
+        {
+          "title": "identifiers",
+          "path": "/honeybee-ph/api/utils/identifiers/",
+          "raw_path": "/llm/honeybee-ph/api/utils/identifiers.md",
           "section": "utils"
         },
         {
@@ -323,6 +407,12 @@
           "title": "preview",
           "path": "/honeybee-ph/api/utils/preview/",
           "raw_path": "/llm/honeybee-ph/api/utils/preview.md",
+          "section": "utils"
+        },
+        {
+          "title": "read_only",
+          "path": "/honeybee-ph/api/utils/read_only/",
+          "raw_path": "/llm/honeybee-ph/api/utils/read_only.md",
           "section": "utils"
         },
         {

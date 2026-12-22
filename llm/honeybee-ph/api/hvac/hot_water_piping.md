@@ -73,6 +73,16 @@ A single pipe segment (linear) with geometry and a diameter.
 
 ### Methods
 
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifier derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhHvacPipeSegment`
+
 #### move(moving_vec3D)
 
 Move the pipe's geometry along a vector.
@@ -165,6 +175,16 @@ Add a new Pipe Segment to the Pipe Element.
 Clear all the segments from the pipe element.
 
 **Returns**: `None`
+
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifiers derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhHvacPipeElement`
 
 #### move(moving_vec3D)
 
@@ -263,6 +283,16 @@ Add a new fixture (twig) pipe element to the branch.
 
 **Returns**: `None`
 
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifiers derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhHvacPipeBranch`
+
 #### move(moving_vec3D)
 
 Move the pipe's elements along a vector.
@@ -360,6 +390,16 @@ Add a new branch pipe to the trunk.
 | `_branch` | `PhHvacPipeBranch` | The branch pipe to add. |
 
 **Returns**: `None`
+
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifiers derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhHvacPipeTrunk`
 
 #### move(moving_vec3D)
 

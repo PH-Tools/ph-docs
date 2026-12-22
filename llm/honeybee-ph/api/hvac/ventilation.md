@@ -42,6 +42,18 @@ A Passive House ventilation heat-recovery unit (ERV/HRV).
 | `subsoil_heat_exchange_efficiency` | `Optional[float]` | Ground-loop effectiveness coefficient (0-1). |
 | `preheated_intake_temperature_c` | `Optional[float]` | Intake-air temperature after subsoil heat exchange (C). |
 
+### Methods
+
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, its identifier derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `Ventilator`
+
 ---
 
 ## PhVentilationSystem
@@ -69,6 +81,7 @@ Passive House Fresh-Air Ventilation System.
 | `exhaust_ducting_total_length` | `float` | Return the total length of all exhaust-air ducting in model-units. |
 | `supply_ducting_size_description` | `Optional[str]` | Return the size of the supply-air ducting. |
 | `exhaust_ducting_size_description` | `Optional[str]` | Return the size of the exhaust-air ducting. |
+| `is_read_only` | `bool` | True for a system held by HB Rooms. duplicate() returns an editable copy. |
 
 ### Methods
 
@@ -104,6 +117,38 @@ Add an exhaust-air duct element to the ventilation system.
 | `_duct_element` | `ducting.PhDuctElement` | The duct element to add. |
 
 **Returns**: `None`
+
+#### as_read_only()
+
+Return a read-only system that HB Rooms can share: this one if it already is, else a copy.
+
+**Returns**: `PhVentilationSystem`
+
+#### durable_dict()
+
+The system's dict without 'id_num', which an exporter assigns: what identity compares.
+
+**Returns**: `dict[str, Any]`
+
+#### has_same_configuration(other)
+
+True if the two systems are the same installation: same type, identifiers, Ventilator,
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `other` | `PhVentilationSystem` | — |
+
+**Returns**: `bool`
+
+#### prefixed(prefix)
+
+Return a new physical installation copied from this one, its identifiers derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | The Honeybee prefix of the copied HB Rooms. |
+
+**Returns**: `PhVentilationSystem`
 
 #### move(moving_vec3D)
 
@@ -193,6 +238,14 @@ Exhaust ventilation device with user-defined parameters.
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `display_name` | `str` | — |
+
+---
+
+## HeldExhaustVentDevices
+
+The read-only set of Exhaust Ventilators an HB Room holds.
+
+**Inherits from**: `_shared_systems.HeldDevices`
 
 ---
 

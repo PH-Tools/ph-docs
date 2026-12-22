@@ -1,0 +1,699 @@
+<!DOCTYPE html><html lang="en" data-theme="light"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><title>Moving to version 2 — Honeybee-PH — PH-Tools Docs</title><script>
+      // Set theme before first paint to prevent flash
+      (function () {
+        try {
+          var t = localStorage.getItem("ph-docs:theme");
+          if (t) document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.B204NcWE.css"></head> <body> <header class="site-header" id="siteHeader"> <a class="site-header__logo" href="/"> <span class="site-header__logo-mark" aria-hidden="true"> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 455"> <path fill="currentColor" d="M409.2,270.2l48.8-84.6,1.2-2-1.2-2-52.3-90.6-1.2-2h-100L255.8,4.4l-1.2-2h-109.2l-1.2,2-52.3,90.6-1.2,2,1.2,2,48.8,84.6-48.8,84.6-1.2,2,1.2,2,52.3,90.6,1.2,2h100l48.8,84.6,1.2,2h109.2l1.2-2,52.3-90.6,1.2-2-1.2-2-48.8-84.6Z"></path> <polygon fill="#3E93AE" points="397.7 274.2 302.3 274.2 254.6 356.8 302.3 439.4 397.7 439.4 445.4 356.8 397.7 274.2"></polygon> <polygon fill="#85b8c6" points="247.7 187.6 152.3 187.6 104.6 270.2 152.3 352.8 247.7 352.8 295.4 270.2 247.7 187.6"></polygon> <polygon fill="#d8d8dc" points="247.7 14.4 152.3 14.4 104.6 97 152.3 179.6 247.7 179.6 295.4 97 247.7 14.4"></polygon> <polygon fill="#E23489" points="302.3 266.2 397.7 266.2 445.4 183.6 397.7 101 302.3 101 254.6 183.6 302.3 266.2"></polygon> <circle fill="currentColor" cx="30" cy="270.2" r="27.2"></circle> <circle fill="currentColor" cx="520" cy="183.6" r="28.1"></circle> <polyline fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" points="30 270.2 100 270.2 150 183.6 250 183.6 300 270.2 400 270.2 450 183.6 520 183.6"></polyline> </svg> </span> <span>PH-TOOLS<span style="color:var(--text-muted); margin-left:6px;">/ docs</span></span> </a> <!-- Desktop grouped nav --> <nav class="nav-primary" id="primaryNav"> <div class="nav-group"> <button class="nav-group__trigger is-active" aria-expanded="false" aria-haspopup="true" data-group="libraries">
+Libraries
+<svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 6l4 4 4-4"></path> </svg> </button> <div class="nav-group__dropdown"> <a href="/honeybee-ph/" class="is-active"> <span class="nav-group__item-label">Honeybee-PH</span> <span class="nav-group__item-tag">GRASSHOPPER · PYTHON</span> </a><a href="/phx/" class> <span class="nav-group__item-label">PHX</span> <span class="nav-group__item-tag">PYTHON · DATA MODEL</span> </a><a href="/honeybee-revive/" class> <span class="nav-group__item-label">Honeybee-REVIVE</span> <span class="nav-group__item-tag">GRASSHOPPER · ANALYSIS</span> </a><a href="/ph-adorb/" class> <span class="nav-group__item-label">PH-ADORB</span> <span class="nav-group__item-tag">PYTHON · ANALYSIS</span> </a><a href="/ph-units/" class> <span class="nav-group__item-label">PH-Units</span> <span class="nav-group__item-tag">PYTHON · UTILITIES</span> </a> </div> </div> <div class="nav-group"> <button class="nav-group__trigger " aria-expanded="false" aria-haspopup="true" data-group="guides">
+Guides
+<svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 6l4 4 4-4"></path> </svg> </button> <div class="nav-group__dropdown"> <a href="/guides/llm-setup/" class> <span class="nav-group__item-label">LLM Setup</span> <span class="nav-group__item-tag">AI · INTEGRATION</span> </a><a href="/guides/phius-certification/" class> <span class="nav-group__item-label">Phius Certification</span> <span class="nav-group__item-tag">CERTIFICATION · WORKFLOW</span> </a> </div> </div> </nav> <div class="nav-tools"> <button class="search-btn" id="openSearch" aria-label="Open search"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <span>Search docs…</span> <span class="kbd">⌘K</span> </button> <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme"> <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path> </svg> <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="display:none;"> <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.8 6.8 0 0 0 9.8 9.8Z"></path> </svg> </button> <a class="icon-btn" href="https://passivehousetools.com" aria-label="PH-Tools Home" title="PH-Tools Home"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"> <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline> </svg> </a> <a class="icon-btn" href="https://github.com/PH-Tools" aria-label="GitHub" title="GitHub"> <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.56 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path></svg> </a> <!-- Hamburger (mobile only) --> <button class="nav-hamburger" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"> <svg class="hamburger-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <path d="M4 7h16M4 12h16M4 17h16"></path> </svg> <svg class="hamburger-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:none;"> <path d="M6 6l12 12M6 18L18 6"></path> </svg> </button> </div> </header> <!-- Mobile nav panel --> <div class="mobile-nav" id="mobileNav" aria-hidden="true"> <div class="mobile-nav__inner"> <div class="mobile-nav__group"> <span class="mobile-nav__label">Libraries</span> <a href="/honeybee-ph/" class="mobile-nav__link is-active"> <span class="mobile-nav__link-label">Honeybee-PH</span> <span class="mobile-nav__link-tag">GRASSHOPPER · PYTHON</span> </a><a href="/phx/" class="mobile-nav__link "> <span class="mobile-nav__link-label">PHX</span> <span class="mobile-nav__link-tag">PYTHON · DATA MODEL</span> </a><a href="/honeybee-revive/" class="mobile-nav__link "> <span class="mobile-nav__link-label">Honeybee-REVIVE</span> <span class="mobile-nav__link-tag">GRASSHOPPER · ANALYSIS</span> </a><a href="/ph-adorb/" class="mobile-nav__link "> <span class="mobile-nav__link-label">PH-ADORB</span> <span class="mobile-nav__link-tag">PYTHON · ANALYSIS</span> </a><a href="/ph-units/" class="mobile-nav__link "> <span class="mobile-nav__link-label">PH-Units</span> <span class="mobile-nav__link-tag">PYTHON · UTILITIES</span> </a> </div> <div class="mobile-nav__group"> <span class="mobile-nav__label">Guides</span> <a href="/guides/llm-setup/" class="mobile-nav__link "> <span class="mobile-nav__link-label">LLM Setup</span> <span class="mobile-nav__link-tag">AI · INTEGRATION</span> </a><a href="/guides/phius-certification/" class="mobile-nav__link "> <span class="mobile-nav__link-label">Phius Certification</span> <span class="mobile-nav__link-tag">CERTIFICATION · WORKFLOW</span> </a> </div> <div class="mobile-nav__group"> <a class="mobile-nav__link" href="https://passivehousetools.com"> <span class="mobile-nav__link-label">PH-Tools Home</span> <span class="mobile-nav__link-tag">passivehousetools.com</span> </a> </div> <!-- Mobile search shortcut --> <button class="mobile-nav__search" id="mobileOpenSearch" aria-label="Open search"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <span>Search docs…</span> </button> </div> </div> <script>
+(function() {
+  /* ---- Desktop dropdown toggles ---- */
+  const triggers = document.querySelectorAll('.nav-group__trigger');
+
+  function closeAllDropdowns() {
+    triggers.forEach(t => {
+      t.setAttribute('aria-expanded', 'false');
+      t.closest('.nav-group').classList.remove('is-open');
+    });
+  }
+
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const group = trigger.closest('.nav-group');
+      const isOpen = group.classList.contains('is-open');
+      closeAllDropdowns();
+      if (!isOpen) {
+        group.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* ---- Mobile hamburger toggle ---- */
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  const hamburgerOpen = menuToggle.querySelector('.hamburger-open');
+  const hamburgerClose = menuToggle.querySelector('.hamburger-close');
+
+  function closeMobileMenu() {
+    mobileNav.classList.remove('is-open');
+    mobileNav.setAttribute('aria-hidden', 'true');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    hamburgerOpen.style.display = '';
+    hamburgerClose.style.display = 'none';
+    document.body.classList.remove('mobile-nav-open');
+  }
+
+  function openMobileMenu() {
+    mobileNav.classList.add('is-open');
+    mobileNav.setAttribute('aria-hidden', 'false');
+    menuToggle.setAttribute('aria-expanded', 'true');
+    hamburgerOpen.style.display = 'none';
+    hamburgerClose.style.display = '';
+    document.body.classList.add('mobile-nav-open');
+  }
+
+  menuToggle.addEventListener('click', () => {
+    if (mobileNav.classList.contains('is-open')) {
+      closeMobileMenu();
+    } else {
+      openMobileMenu();
+    }
+  });
+
+  /* ---- Mobile search button ---- */
+  const mobileSearchBtn = document.getElementById('mobileOpenSearch');
+  if (mobileSearchBtn) {
+    mobileSearchBtn.addEventListener('click', () => {
+      closeMobileMenu();
+      document.getElementById('openSearch')?.click();
+    });
+  }
+
+  /* ---- Close on click outside ---- */
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-group')) {
+      closeAllDropdowns();
+    }
+  });
+
+  /* ---- Close on Escape ---- */
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeAllDropdowns();
+      closeMobileMenu();
+    }
+  });
+
+  /* ---- Close mobile menu on resize past breakpoint ---- */
+  const mq = window.matchMedia('(min-width: 901px)');
+  mq.addEventListener('change', (e) => {
+    if (e.matches) closeMobileMenu();
+  });
+})();
+</script> <main>  <div class="with-sidebar"> <div class="sidebar-col"> <aside class="sidebar"> <a class="sidebar__label" href="/honeybee-ph/">
+Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group is-open">
+        <button aria-expanded="true"><span class="num">01</span>Getting Started<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/getting-started/">Overview</a></li><li><a class="is-active" href="/honeybee-ph/migrating-to-2/">Moving to version 2</a></li><li><a class="" href="/honeybee-ph/epw-preliminary-climate/">EPW preliminary climate</a></li><li><a class="" href="/honeybee-ph/ventilation-systems/">Ventilation systems</a></li><li><a class="" href="/honeybee-ph/hot-water-systems/">Hot water systems</a></li><li><a class="" href="/honeybee-ph/heating-systems/">Heating systems</a></li><li><a class="" href="/honeybee-ph/heat-pump-systems/">Heat pump systems</a></li><li><a class="" href="/honeybee-ph/renewable-devices/">PV arrays</a></li><li><a class="" href="/honeybee-ph/supportive-devices/">Supportive devices</a></li><li><a class="" href="/honeybee-ph/exhaust-ventilators/">Exhaust ventilators</a></li><li><a class="" href="/honeybee-ph/thermal-bridges/">Thermal Bridges</a></li><li><a class="" href="/honeybee-ph/building-segments/">Building Segments</a></li><li><a class="" href="/honeybee-ph/foundations/">Foundations</a></li><li><a class="" href="/honeybee-ph/file-format/">File format versions</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false"><span class="num">02</span>Packages<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/packages/">Overview</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false"><span class="num">03</span>API Reference<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/_base/">_base</a></li><li><a class="" href="/honeybee-ph/api/bldg_segment/">bldg_segment</a></li><li><a class="" href="/honeybee-ph/api/foundations/">foundations</a></li><li><a class="" href="/honeybee-ph/api/phi/">phi</a></li><li><a class="" href="/honeybee-ph/api/phius/">phius</a></li><li><a class="" href="/honeybee-ph/api/site/">site</a></li><li><a class="" href="/honeybee-ph/api/space/">space</a></li><li><a class="" href="/honeybee-ph/api/team/">team</a></li><li><a class="" href="/honeybee-ph/api/thermal_bridge_collection/">thermal_bridge_collection</a></li><li class="group">
+        <button aria-expanded="false">energy_ph<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/energy_ph/boundarycondition/">boundarycondition</a></li><li><a class="" href="/honeybee-ph/api/energy_ph/dwellings/">dwellings</a></li><li class="group">
+        <button aria-expanded="false">construction<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/energy_ph/construction/_base/">_base</a></li><li><a class="" href="/honeybee-ph/api/energy_ph/construction/thermal_bridge/">thermal_bridge</a></li><li><a class="" href="/honeybee-ph/api/energy_ph/construction/window/">window</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">hvac<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/energy_ph/hvac/_base/">_base</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">library<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/energy_ph/library/programtypes/">programtypes</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">load<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/energy_ph/load/_base/">_base</a></li><li><a class="" href="/honeybee-ph/api/energy_ph/load/ph_equipment/">ph_equipment</a></li><li><a class="" href="/honeybee-ph/api/energy_ph/load/phius_mf/">phius_mf</a></li><li><a class="" href="/honeybee-ph/api/energy_ph/load/phius_residential/">phius_residential</a></li></ul>
+      </li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">hvac<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/hvac/_base/">_base</a></li><li><a class="" href="/honeybee-ph/api/hvac/ducting/">ducting</a></li><li><a class="" href="/honeybee-ph/api/hvac/fuels/">fuels</a></li><li><a class="" href="/honeybee-ph/api/hvac/heat_pumps/">heat_pumps</a></li><li><a class="" href="/honeybee-ph/api/hvac/heating/">heating</a></li><li><a class="" href="/honeybee-ph/api/hvac/hot_water_devices/">hot_water_devices</a></li><li><a class="" href="/honeybee-ph/api/hvac/hot_water_piping/">hot_water_piping</a></li><li><a class="" href="/honeybee-ph/api/hvac/hot_water_piping_method/">hot_water_piping_method</a></li><li><a class="" href="/honeybee-ph/api/hvac/hot_water_system/">hot_water_system</a></li><li><a class="" href="/honeybee-ph/api/hvac/renewable_devices/">renewable_devices</a></li><li><a class="" href="/honeybee-ph/api/hvac/supportive_device/">supportive_device</a></li><li><a class="" href="/honeybee-ph/api/hvac/ventilation/">ventilation</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">standards<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li class="group">
+        <button aria-expanded="false">programtypes<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/standards/programtypes/PHIUS_programs/">PHIUS_programs</a></li><li><a class="" href="/honeybee-ph/api/standards/programtypes/default_elec_equip/">default_elec_equip</a></li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">sourcefactors<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/standards/sourcefactors/factors/">factors</a></li><li><a class="" href="/honeybee-ph/api/standards/sourcefactors/phius_CO2_factors/">phius_CO2_factors</a></li><li><a class="" href="/honeybee-ph/api/standards/sourcefactors/phius_source_energy_factors/">phius_source_energy_factors</a></li></ul>
+      </li></ul>
+      </li><li class="group">
+        <button aria-expanded="false">utils<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
+        <ul class="children"><li><a class="" href="/honeybee-ph/api/utils/aisi_s250_21/">aisi_s250_21</a></li><li><a class="" href="/honeybee-ph/api/utils/aperture_psi_install/">aperture_psi_install</a></li><li><a class="" href="/honeybee-ph/api/utils/color/">color</a></li><li><a class="" href="/honeybee-ph/api/utils/enumerables/">enumerables</a></li><li><a class="" href="/honeybee-ph/api/utils/face_tools/">face_tools</a></li><li><a class="" href="/honeybee-ph/api/utils/format_version/">format_version</a></li><li><a class="" href="/honeybee-ph/api/utils/histogram/">histogram</a></li><li><a class="" href="/honeybee-ph/api/utils/identifiers/">identifiers</a></li><li><a class="" href="/honeybee-ph/api/utils/input_tools/">input_tools</a></li><li><a class="" href="/honeybee-ph/api/utils/iso_10077_1/">iso_10077_1</a></li><li><a class="" href="/honeybee-ph/api/utils/iso_6946/">iso_6946</a></li><li><a class="" href="/honeybee-ph/api/utils/occupancy/">occupancy</a></li><li><a class="" href="/honeybee-ph/api/utils/polygon2d_tools/">polygon2d_tools</a></li><li><a class="" href="/honeybee-ph/api/utils/preview/">preview</a></li><li><a class="" href="/honeybee-ph/api/utils/read_only/">read_only</a></li><li><a class="" href="/honeybee-ph/api/utils/schedules/">schedules</a></li><li><a class="" href="/honeybee-ph/api/utils/sky_matrix/">sky_matrix</a></li><li><a class="" href="/honeybee-ph/api/utils/validation/">validation</a></li><li><a class="" href="/honeybee-ph/api/utils/vector3d_tools/">vector3d_tools</a></li><li><a class="" href="/honeybee-ph/api/utils/ventilation/">ventilation</a></li></ul>
+      </li></ul>
+      </li></ul> </aside> <script type="module">document.querySelectorAll(".nav-tree .group > button").forEach(e=>{e.addEventListener("click",()=>{const t=e.parentElement.classList.toggle("is-open");e.setAttribute("aria-expanded",String(t))})});</script>  </div> <div> <!-- Regular content page: simple breadcrumb header -->
+        <header class="content-head"> <div class="content-head__crumb">  <span>Getting Started</span> <span class="sep">&rsaquo;</span>  <span class="current">Moving to version 2</span> </div> </header>  <article class="article" data-pagefind-body data-pagefind-meta="library:Honeybee-PH"> <h1 id="moving-to-version-2">Moving to version 2</h1>
+<p>Honeybee-PH, PHX and the Honeybee-PH Grasshopper components are released together as 2.0.0. Update all
+of them at once. A mixed set stops with a message that says what to update, and writes no export.</p>
+<ul>
+<li><strong>Your version 1 files and Grasshopper definitions keep working.</strong> You do not need to resave a file,
+replace components or rewire anything. The exception is a file that holds two different objects under
+one identifier: see <a href="#files-that-no-longer-load">Files that no longer load</a>.</li>
+<li><strong>Files saved by version 2 need version 2.</strong> Anyone you send one to has to update first.</li>
+<li><strong>Some exported numbers change.</strong> See <a href="#exported-numbers-that-change">Exported numbers that change</a>
+before you compare a new export with an old one.</li>
+</ul>
+<h2 id="updating">Updating</h2>
+<p><strong>Rhino and Grasshopper.</strong> Download the new <code>hbph_installer.ghx</code> from the
+<a href="https://github.com/PH-Tools/honeybee_grasshopper_ph/releases/latest">latest release</a>, open it in
+Grasshopper, set the toggle to True and restart Rhino.</p>
+<p>Do not reuse an installer you saved earlier. It installs the new components but can leave the old
+Honeybee-PH library in place. If that happens, every component shows this message:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>These Honeybee-PH components need the honeybee-ph 2.x library, but the one installed is older.</span></span>
+<span class="line"><span>Download and run the latest hbph_installer.ghx from ...</span></span></code></pre>
+<p><strong>On Windows</strong>, installers before 2.0 did not update a Honeybee-PH library that was already installed.
+The new one does.</p>
+<p><strong>Python.</strong></p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#79B8FF"> --upgrade</span><span style="color:#9ECBFF"> honeybee-ph</span><span style="color:#9ECBFF"> PHX</span></span></code></pre>
+<h2 id="messages-you-may-see">Messages you may see</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Message</th><th>Meaning</th><th>What to do</th></tr></thead><tbody><tr><td><code>Failed to apply ph properties to the Model: 'bldg_segments'</code></td><td>Version 1 opened a file saved by version 2. The file is not damaged.</td><td>Update to version 2</td></tr><tr><td><code>... the installed PHX is older than 2.0 ...</code></td><td>Honeybee-PH was updated and PHX was not</td><td>Update both packages</td></tr><tr><td><code>This PHX needs honeybee-ph 2.x</code></td><td>PHX was updated and Honeybee-PH was not</td><td>Update both packages</td></tr><tr><td><code>This HB Model was saved by a newer version of Honeybee-PH, in file format 3</code></td><td>A later version saved the file</td><td>Update both packages</td></tr><tr><td><code>... is read-only ...</code></td><td>A script changed an object that several HB Rooms share</td><td>See <a href="#for-script-authors">For script authors</a></td></tr><tr><td><code>... share the identifier ...</code></td><td>Two different versions of one object met in one HB Model, often from an old copy held in a Data Dam</td><td>Recompute the held branch, or give the second object its own component</td></tr></tbody></table>
+<h3 id="files-that-no-longer-load">Files that no longer load</h3>
+<p>A version 1 file can hold several copies of one object. If two copies with the same identifier differ,
+for example a heater at 60% on one HB Room and at 40% on another, version 1 kept one of them without a
+message. Version 2 stops and names the object, the HB Rooms by their position in the file, counted from 0,
+and the fields that differ. Fix it in the
+Grasshopper definition or script that made the file: use one object for all the HB Rooms it serves, or a
+separate component for each installation, then save the file again.</p>
+<h3 id="two-cases-version-1-does-not-catch">Two cases version 1 does not catch</h3>
+<p>Version 1 stops on a complete HB Model saved by version 2. It cannot recognize these two, and opens
+them with data missing and no message:</p>
+<ul>
+<li>HB Rooms saved on their own, not as an HB Model. Their Thermal Bridges are missing.</li>
+<li>An HB Model written from Python with the <code>ph_hvac</code> properties but not <code>ph</code>. All its mechanical
+systems are missing.</li>
+</ul>
+<p>Share a complete HB Model when the other person may still be on version 1.</p>
+<h2 id="what-changes-in-grasshopper">What changes in Grasshopper</h2>
+<ul>
+<li><strong>Thermal Bridges can be added at any point,</strong> including after HBPH - Bldg Segment, on some or all of
+the HB Rooms.</li>
+<li><strong>One component makes one object.</strong> A Ventilation System, PV array or heater given to forty HB Rooms
+is one installation, and it stays one when you move, copy or save the HB Rooms.</li>
+<li><strong>A prefix makes new equipment.</strong> Copy a building with a Honeybee prefix and the copy has its own
+systems, devices and Thermal Bridges. Without a prefix it still refers to the original ones, so
+move all the HB Rooms a system serves together. A copy that was moved without a prefix has the same ducts,
+pipes or Thermal Bridges in a second place, and version 2 refuses to save it beside the original.
+Foundations are the exception: a prefix never makes a new one, so give each building its own
+HBPH - Create Foundation.</li>
+<li><strong>Several certified Building Segments may use the same item.</strong> WUFI-Passive and METr cases can be
+parts of one building or alternatives for the whole of it, and PHX cannot tell which. Each case counts
+the item in full, as in version 1. PHX now lists the shared items in one warning.</li>
+<li><strong>Different objects under one identifier stop the save or export.</strong> Version 1 kept one of them and
+dropped the other without a message.</li>
+<li><strong>Typed zeros are kept</strong> in Create Foundation, Create Supportive Device, Create Space Conditioning
+System and the hot water heater and tank. Version 1 read some of them as blank.</li>
+<li><strong>A Foundation without a name gets one.</strong> Version 1 exported it as <code>None</code>. Version 2 exports
+<code>_unnamed_foundation_</code> followed by the first eight characters of its ID.</li>
+<li><strong>PHPP takes one Foundation.</strong> An export with more than one now stops before it writes to the workbook.</li>
+</ul>
+<h2 id="exported-numbers-that-change">Exported numbers that change</h2>
+<p>These are the changes found by comparing version 1 and version 2 exports of the same files. Apart from
+them the compared values are equal. Running ID numbers can differ.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>When</th><th>Version 1</th><th>Version 2</th><th>Targets</th></tr></thead><tbody><tr><td>A Thermal Bridge has a quantity other than 1</td><td>Length written without the quantity, unless PHX had merged it with another</td><td>Length × quantity</td><td>WUFI, METr</td></tr><tr><td>Thermal Bridges differ only in fRsi, with grouping on</td><td>Merged into one</td><td>Separate rows</td><td>All</td></tr><tr><td>Several heat pumps cool the same case</td><td>WUFI: average capacity and COP. METr: the last heat pump only</td><td>Capacity and airflow added. One COP that uses the same electricity as the separate units</td><td>WUFI, METr</td></tr><tr><td>A percentage is typed in <code>_percent_bldg_cooling_covered</code> on Create Space Conditioning System</td><td>Ignored, 100% exported</td><td>Exported</td><td>WUFI, METr</td></tr><tr><td>Recirculation cooling is 200 kW or more</td><td>WUFI systems gained a dehumidification setting nobody entered</td><td>Setting left as entered</td><td>WUFI</td></tr><tr><td>Several recirculation heat pumps have different minimum coil temperatures</td><td>WUFI: the average. METr: the last heat pump’s</td><td>The lowest</td><td>WUFI, METr</td></tr><tr><td>Recirculation cooling of 200 kW or more covers less than 100% of the load</td><td>The WUFI systems covered 100% together</td><td>They cover what you entered</td><td>WUFI</td></tr><tr><td>A zone has several range hoods or dryers</td><td>One line each, or with exhaust merging on, one line with the flows added</td><td>One range hood line and one dryer line, each at the average flow of one unit</td><td>WUFI, METr</td></tr><tr><td>The HB Model has several Building Segments</td><td>Since PHX 1.61.31, each segment shaded the others</td><td>They do not, unless you turn on <code>_shade_between_segments</code> in Write WUFI XML Settings (<code>shade_between_segments</code> in PHX). Solar gains rise</td><td>WUFI, METr</td></tr><tr><td>A hot water system is copied to several HB Rooms</td><td>Tap points could be counted once per copy</td><td>Counted once</td><td>PHPP</td></tr><tr><td>A hot water tap count of 0 is entered</td><td>Read as blank, fixtures counted</td><td>0. WUFI and METr have no such count and still list the drawn fixtures</td><td>PHPP</td></tr><tr><td>The average recirculation hours are not a whole number</td><td>Cut to the hour, 12.5 became 12</td><td>Rounded, 13</td><td>WUFI, METr</td></tr><tr><td>A heat pump has a rating temperature of 0 °C</td><td>Written as blank</td><td>0</td><td>METr</td></tr><tr><td>Several cases share a dwelling and only one states its number of people</td><td>The others exported no occupants</td><td>They keep the occupants from their HB People loads</td><td>WUFI, METr</td></tr><tr><td>A wood boiler uses its default fuel</td><td>Export stopped</td><td>Exports</td><td>WUFI, METr</td></tr></tbody></table>
+<p>Examples for the cooling and exhaust rows:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Model</th><th>Version 1</th><th>Version 2</th></tr></thead><tbody><tr><td>Recirculation 5 kW at COP 3 and 8 kW at COP 4, each covering 50% of cooling</td><td>WUFI 6.5 kW at COP 3.5. METr 8 kW at COP 4</td><td>13 kW at COP 3.43 in both</td></tr><tr><td>Two range hoods of 100 and 200 m³/h, merging off (the default)</td><td>Two lines, 100 and 200 m³/h</td><td>One line, 150 m³/h</td></tr><tr><td>The same with merging on</td><td>One line, 300 m³/h</td><td>One line, 150 m³/h</td></tr></tbody></table>
+<ul>
+<li><strong>Enter real cooling coverages.</strong> They weight the combined COP. Heat pumps all left at 100% count
+equally, whatever their size.</li>
+<li><strong>PHX warns</strong> when heaters and heat pumps together cover more than 100% of a heating or cooling load.
+Every system starts at 100%, so two heaters left as they are give the warning.</li>
+<li><strong>Shading between Building Segments</strong> is off because PHX cannot tell parts of one site from alternative
+versions of one building. Turn it on when the segments are neighboring buildings or parts of one.
+HB Rooms that never went through HBPH - Bldg Segment are one segment each, so they are affected too.</li>
+<li><strong>The range hood and dryer rule</strong> follows the Phius Certification Guidebook. User-defined exhaust still
+writes the total flow.</li>
+<li><strong>Hot water systems in version 1 files.</strong> Version 1 gave each HB Room its own copy with its own
+identifier. Copies that share a trunk or recirculation pipe and are otherwise equal load as one system.
+If copies share a pipe but differ, the export stops and names them. Systems without pipes stay separate.</li>
+<li><strong>Importing a WUFI file</strong> with several cooling heat pumps in one system now divides the capacity and
+airflow between them. Version 1 gave each the whole amount.</li>
+</ul>
+<h2 id="for-script-authors">For script authors</h2>
+<p>An object held by an HB Room is now read-only, because other HB Rooms may share it. In version 1 an edit
+could reach other HB Rooms or be lost without a message. Version 2 raises <code>ReadOnlyError</code>, and the message names
+the replacement. The rule is the same everywhere: <strong>edit a copy, then assign the copy.</strong></p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">ph </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> room.properties.ph</span></span>
+<span class="line"><span style="color:#E1E4E8">segment </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ph.ph_bldg_segment.duplicate()  </span><span style="color:#6A737D"># editable, same identifier</span></span>
+<span class="line"><span style="color:#E1E4E8">segment.num_floor_levels </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> 4</span></span>
+<span class="line"><span style="color:#E1E4E8">shared </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> segment.as_read_only()           </span><span style="color:#6A737D"># one object for the whole group</span></span>
+<span class="line"><span style="color:#F97583">for</span><span style="color:#E1E4E8"> rm </span><span style="color:#F97583">in</span><span style="color:#E1E4E8"> rooms_in_the_group:</span></span>
+<span class="line"><span style="color:#E1E4E8">    rm.properties.ph.ph_bldg_segment </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> shared</span></span></code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Version 1</th><th>Version 2</th></tr></thead><tbody><tr><td><code>ph.ph_bldg_segment.&#x3C;field> = value</code></td><td>Edit <code>ph.ph_bldg_segment.duplicate()</code> and assign it to every HB Room of the group</td></tr><tr><td><code>segment.thermal_bridges</code></td><td><code>room.properties.ph.thermal_bridges</code> for one HB Room, <code>ThermalBridgeCollection.for_rooms(rooms)</code> for a group (<code>from honeybee_ph.thermal_bridge_collection import ThermalBridgeCollection</code>), <code>model.properties.ph.thermal_bridges</code> for all</td></tr><tr><td><code>segment.add_new_thermal_bridge(tb)</code></td><td><code>ph.thermal_bridges = ph.thermal_bridges.with_added([tb])</code></td></tr><tr><td><code>ph.ph_foundations.append(f)</code> (did nothing)</td><td><code>ph.add_foundation(f)</code>, <code>ph.remove_foundation(identifier)</code> or <code>ph.ph_foundations = [...]</code></td></tr><tr><td><code>ph_hvac.ventilation_system.&#x3C;field> = value</code></td><td>Edit <code>ph_hvac.ventilation_system.duplicate()</code>, then <code>ph_hvac.set_ventilation_system(system)</code></td></tr><tr><td><code>ph_hvac.hot_water_system.&#x3C;field> = value</code></td><td>Edit <code>ph_hvac.hot_water_system.duplicate()</code>, then <code>ph_hvac.set_hot_water_system(system)</code></td></tr><tr><td><code>ph_hvac.exhaust_vent_devices.add(d)</code></td><td><code>ph_hvac.add_exhaust_vent_device(d)</code> and <code>remove_exhaust_vent_device(d)</code></td></tr><tr><td><code>ph_hvac.supportive_devices.add(d)</code></td><td><code>ph_hvac.add_supportive_device(d)</code> and <code>remove_supportive_device(d)</code></td></tr><tr><td><code>ph_hvac.renewable_devices.add(d)</code></td><td><code>ph_hvac.add_renewable_device(d)</code> and <code>remove_renewable_device(d)</code></td></tr><tr><td><code>ph_hvac.heating_systems.add(s)</code></td><td><code>ph_hvac.add_heating_system(s)</code> and <code>remove_heating_system(s)</code></td></tr><tr><td><code>ph_hvac.heat_pump_systems.add(s)</code></td><td><code>ph_hvac.add_heat_pump_system(s)</code> and <code>remove_heat_pump_system(s)</code></td></tr></tbody></table>
+<ul>
+<li>Assigning or adding an object stores a read-only copy. Your own object stays editable, and later edits
+to it do not reach the HB Room.</li>
+<li><code>duplicate()</code> keeps the identifier. For a second installation, create a new object.</li>
+<li>Adding a different object under an identifier the HB Room already holds raises an error. Remove the
+old one first.</li>
+<li>Applying an HB Room dictionary replaces the HB Room’s devices. Version 1 added to them.</li>
+<li><code>segment.thermal_bridges</code> and <code>segment.add_new_thermal_bridge</code> raise an error through 2.x and are
+removed in 3.0.</li>
+<li><strong>PHX:</strong> adding the same HB Room to a PHX Variant twice no longer doubles its PV. <code>merge_all_devices</code> raises <code>ValueError</code> when two device types share an identifier, and a merge
+that fails leaves the collection as it was. Adding two sets of cooling parameters with <code>+</code> adds their
+capacity. PHX no longer writes ID numbers onto the Honeybee-PH mechanical systems it reads.</li>
+</ul>
+<h3 id="reading-hbjson-directly">Reading HBJSON directly</h3>
+<p><code>properties.ph</code> and <code>properties.ph_hvac</code> of the HB Model hold <code>format_version: 2</code>. Version 1 files have no
+such key.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Data</th><th>Version 1</th><th>Version 2</th></tr></thead><tbody><tr><td>Building Segments</td><td>Model <code>ph.bldg_segments</code></td><td>Model <code>ph.building_segments</code></td></tr><tr><td>Thermal Bridges</td><td>In each Building Segment</td><td>Model <code>ph.thermal_bridges</code> and <code>ph.thermal_bridge_collections</code>. HB Room: <code>thermal_bridge_collection_id</code></td></tr><tr><td>Foundations</td><td>Copied on each HB Room</td><td>Model <code>ph.foundations</code>. HB Room: <code>ph_foundation_ids</code></td></tr><tr><td>Ventilation, hot water</td><td>Copied on each HB Room</td><td>Model <code>ph_hvac.ventilation_systems</code>, <code>hot_water_systems</code>. HB Room: <code>ventilation_system_id</code>, <code>hot_water_system_id</code></td></tr><tr><td>Exhaust, supportive, renewable, heating, heat pumps</td><td>Copied on each HB Room</td><td>Model <code>ph_hvac.exhaust_vent_devices</code>, <code>supportive_devices</code>, <code>renewable_devices</code>, <code>heating_systems</code>, <code>heat_pump_systems</code>. HB Room: a list for each, such as <code>heating_system_ids</code></td></tr></tbody></table>
+<p><a href="https://github.com/PH-Tools/honeybee-ph-schema">honeybee-ph-schema</a> describes the full format.</p>
+<h2 id="going-back-to-version-1">Going back to version 1</h2>
+<p>Keep your version 1 files until you are happy with version 2. Version 1 cannot open a file that version 2
+has saved.</p>
+<ul>
+<li><strong>Rhino and Grasshopper:</strong> run
+<a href="https://github.com/PH-Tools/honeybee_grasshopper_ph/releases/latest/download/hbph_installer_v1.ghx"><code>hbph_installer_v1.ghx</code></a>
+and restart Rhino. It installs the last version 1 libraries and components.</li>
+<li><strong>Python</strong>, in a new environment:</li>
+</ul>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#79B8FF"> -c</span><span style="color:#9ECBFF"> https://raw.githubusercontent.com/PH-Tools/honeybee_ph/main/constraints-v1.txt</span><span style="color:#9ECBFF"> honeybee-ph</span><span style="color:#9ECBFF"> "PHX[all]"</span></span></code></pre> </article> <footer class="site-footer"> <div class="site-footer__left"> <span>PH-TOOLS</span> <span>&middot;</span> <a href="https://github.com/PH-Tools/honeybee_ph">GitHub</a> <span>&middot;</span> <a href="https://github.com/PH-Tools/honeybee_ph/issues">Issues</a> </div> <div class="site-footer__right"> <span>docs.passivehousetools.com</span> </div> </footer> </div> </div>  </main>  <div class="modal-scrim" id="searchScrim" aria-hidden="true"> <div class="search-modal" role="dialog" aria-label="Search all PH-Tools docs" id="searchModal"> <div class="search-input-wrap"> <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <input class="search-input" id="searchInput" type="text" placeholder="Search all PH-Tools docs..." autocomplete="off" spellcheck="false"> <button class="esc" id="closeSearch">ESC</button> </div> <div class="search-results" id="searchResults"></div> <div class="search-footer" id="searchFooter" style="display:none;"> <div class="search-footer__kbds"> <span><span class="k">&uarr;&darr;</span> Navigate</span> <span><span class="k">&crarr;</span> Open</span> <span><span class="k">&#x2318;K</span> Toggle</span> </div> <div id="searchMeta"></div> </div> </div> </div> <script>
+(function () {
+  // ---------- Modal open / close ----------
+  var scrim = document.getElementById("searchScrim");
+  var input = document.getElementById("searchInput");
+  var resultsEl = document.getElementById("searchResults");
+  var footerEl = document.getElementById("searchFooter");
+  var metaEl = document.getElementById("searchMeta");
+  if (!scrim || !input || !resultsEl || !footerEl || !metaEl) return;
+
+  var focusedIdx = -1;
+
+  function openSearch() {
+    scrim.classList.add("is-open");
+    scrim.setAttribute("aria-hidden", "false");
+    setTimeout(function () { input.focus(); }, 40);
+  }
+  function closeSearch() {
+    scrim.classList.remove("is-open");
+    scrim.setAttribute("aria-hidden", "true");
+    input.value = "";
+    resultsEl.innerHTML = "";
+    footerEl.style.display = "none";
+    focusedIdx = -1;
+  }
+
+  var openBtn = document.getElementById("openSearch");
+  if (openBtn) openBtn.addEventListener("click", openSearch);
+  document.getElementById("closeSearch").addEventListener("click", closeSearch);
+  scrim.addEventListener("click", function (e) {
+    if (e.target === scrim) closeSearch();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) {
+      e.preventDefault();
+      scrim.classList.contains("is-open") ? closeSearch() : openSearch();
+    }
+    if (e.key === "Escape" && scrim.classList.contains("is-open")) closeSearch();
+  });
+
+  // ---------- Pagefind integration ----------
+  var pagefind = null;
+
+  function loadPagefind() {
+    if (pagefind) return Promise.resolve(pagefind);
+    return import("/pagefind/pagefind.js")
+      .then(function (pf) {
+        pagefind = pf;
+        return pf.init();
+      })
+      .then(function () { return pagefind; })
+      .catch(function () { pagefind = null; return null; });
+  }
+
+  // Debounced search
+  var timer;
+  input.addEventListener("input", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () { doSearch(input.value.trim()); }, 150);
+  });
+
+  function doSearch(query) {
+    if (!query) {
+      resultsEl.innerHTML = "";
+      footerEl.style.display = "none";
+      return;
+    }
+
+    loadPagefind().then(function (pf) {
+      if (!pf) {
+        resultsEl.innerHTML = '<div style="padding:24px;color:var(--text-secondary);font-size:14px;">Search index not available. Run <code>pnpm build</code> first.</div>';
+        return;
+      }
+      return pf.search(query).then(function (search) {
+        return Promise.all(
+          search.results.slice(0, 20).map(function (r) { return r.data(); })
+        ).then(function (results) {
+          renderResults(results, search.results.length);
+        });
+      });
+    });
+  }
+
+  function renderResults(results, totalCount) {
+    // Group by library
+    var groups = {};
+    var order = [];
+    results.forEach(function (r) {
+      var lib = (r.meta && r.meta.library) || "Other";
+      if (!groups[lib]) { groups[lib] = []; order.push(lib); }
+      groups[lib].push(r);
+    });
+
+    var html = "";
+    var globalIdx = 0;
+    order.forEach(function (lib) {
+      var items = groups[lib];
+      html += '<div class="search-group">';
+      html += '<div class="search-group__head">';
+      html += '<div class="search-group__title"><span class="dot"></span>' + lib + '</div>';
+      html += '<div class="search-group__count">' + items.length + ' result' + (items.length === 1 ? '' : 's') + '</div>';
+      html += '</div>';
+      items.forEach(function (item) {
+        html += '<a class="search-result" href="' + item.url + '" data-idx="' + globalIdx + '">';
+        html += '<div>';
+        html += '<div class="search-result__crumb">' + buildCrumb(item.url) + '</div>';
+        html += '<div class="search-result__title">' + ((item.meta && item.meta.title) || '') + '</div>';
+        html += '<div class="search-result__excerpt">' + (item.excerpt || '') + '</div>';
+        html += '</div>';
+        html += '<div class="search-result__side">';
+        html += '<span class="search-badge">' + abbreviate(lib) + '</span>';
+        html += '<span class="search-result__enter">↵ Open</span>';
+        html += '</div>';
+        html += '</a>';
+        globalIdx++;
+      });
+      html += '</div>';
+    });
+
+    resultsEl.innerHTML = html;
+    focusedIdx = -1;
+
+    metaEl.textContent = totalCount + ' result' + (totalCount === 1 ? '' : 's') + ' across ' + order.length + ' ' + (order.length === 1 ? 'library' : 'libraries');
+    footerEl.style.display = totalCount > 0 ? "" : "none";
+  }
+
+  function buildCrumb(url) {
+    var parts = url.replace(/^\/|\/$/g, "").split("/");
+    return parts.map(function (p, i) {
+      return '<span>' + (i === 0 ? p.toUpperCase() : p) + '</span>';
+    }).join('<span class="tri">›</span>');
+  }
+
+  function abbreviate(lib) {
+    if (lib.length <= 4) return lib.toUpperCase();
+    return lib.split(/[\s-]+/).map(function (w) { return w[0]; }).join("").toUpperCase();
+  }
+
+  // ---------- Keyboard navigation ----------
+  document.addEventListener("keydown", function (e) {
+    if (!scrim.classList.contains("is-open")) return;
+    var items = resultsEl.querySelectorAll(".search-result");
+    if (!items.length) return;
+
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      focusedIdx = Math.min(focusedIdx + 1, items.length - 1);
+      updateFocus(items);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      focusedIdx = Math.max(focusedIdx - 1, 0);
+      updateFocus(items);
+    } else if (e.key === "Enter" && focusedIdx >= 0) {
+      e.preventDefault();
+      items[focusedIdx].click();
+    }
+  });
+
+  function updateFocus(items) {
+    for (var i = 0; i < items.length; i++) {
+      if (i === focusedIdx) items[i].classList.add("is-focused");
+      else items[i].classList.remove("is-focused");
+    }
+    if (items[focusedIdx]) items[focusedIdx].scrollIntoView({ block: "nearest" });
+  }
+})();
+</script> <script>
+      // Only load Mermaid if the page has mermaid diagrams
+      (function () {
+        if (!document.querySelector('.mermaid')) return;
+        var theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral';
+        var s = document.createElement('script');
+        s.src = 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js';
+        s.onload = function () {
+          mermaid.initialize({ startOnLoad: true, theme: theme, securityLevel: 'strict' });
+          mermaid.run();
+        };
+        document.head.appendChild(s);
+      })();
+    </script> <script type="module">const o=document.getElementById("themeToggle"),t=o?.querySelector(".icon-sun"),n=o?.querySelector(".icon-moon");function c(e){document.documentElement.setAttribute("data-theme",e);try{localStorage.setItem("ph-docs:theme",e)}catch{}t&&n&&(e==="dark"?(t.style.display="none",n.style.display=""):(t.style.display="",n.style.display="none"))}const d=document.documentElement.getAttribute("data-theme")||"light";c(d);o?.addEventListener("click",()=>{const e=document.documentElement.getAttribute("data-theme");c(e==="dark"?"light":"dark")});</script> </body> </html>

@@ -24,11 +24,12 @@ No description available.
 
 A Passive House hot water system with tanks, heaters, distribution and recirculation piping.
 
+**Inherits from**: `Freezable`
+
 ### Attributes
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
-| `identifier` | `str` | Unique identifier for the system. |
 | `id_num` | `int` | Numeric identifier for the system. |
 | `display_name` | `str` | User-facing display name for the system. |
 | `tank_1` | `Optional[hwd.PhHvacHotWaterTank]` | Primary hot water tank. |
@@ -40,17 +41,19 @@ A Passive House hot water system with tanks, heaters, distribution and recircula
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `identifier` | `str` | The system's identifier: one installation, whichever HB Rooms it serves. |
 | `piping_method` | `Optional[hwpm._PhHwPipingMethodBase]` | The hot water piping calculation method object, or None. |
 | `total_distribution_pipe_length` | `float` | Returns the total length of all trunk, branch, and fixture piping. |
 | `total_home_run_fixture_pipe_length` | `float` | Returns the total length of all fixture piping from end to end. |
 | `total_recirc_pipe_length` | `float` | Returns the total length of all recirculation piping. |
 | `recirc_temp` | `float` | Return the length weighted average of recirculation piping temperatures |
-| `recirc_hours` | `int` | Return the length-weighted average of recirculation piping hours. |
-| `number_tap_points` | `int` | Unless set explicitly by the user, will return the number of Branch Pipe Elements. |
+| `recirc_hours` | `int` | Return the length-weighted average of recirculation piping hours, to the nearest hour. |
+| `number_tap_points` | `int` | The number of tap points: the explicit count if set (0 included), else the number of fixture pipes. |
 | `heaters` | `ValuesView[hwd.PhHvacHotWaterHeater]` | Returns a list of all the heaters on the system. |
 | `distribution_piping` | `ValuesView[hwp.PhHvacPipeTrunk]` | Returns a list of all the distribution-piping (Trunks) in the system. |
 | `recirc_piping` | `ValuesView[hwp.PhHvacPipeElement]` | Returns a list of all the recirculation-piping objects in the system. |
 | `tanks` | `list[hwd.PhHvacHotWaterTank | None]` | Return a list of the system tanks in order (1, 2, buffer, solar). |
+| `is_read_only` | `bool` | True for a system held by HB Rooms. duplicate() returns an editable copy. |
 
 ### Methods
 
@@ -103,6 +106,38 @@ Remove all recirculation piping from the system.
 | Arg | Type | Description |
 |-----|------|-------------|
 | `abridged_data` | — | — |
+
+#### as_read_only()
+
+Return a read-only system that HB Rooms can share: this one if it already is, else a copy.
+
+**Returns**: `PhHotWaterSystem`
+
+#### durable_dict()
+
+The system's dict without 'id_num', which an exporter assigns, or derived averages: what identity compares.
+
+**Returns**: `Dict[str, Any]`
+
+#### has_same_configuration(other)
+
+True if the two systems are the same installation: same type, identifiers, tanks, heaters,
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `other` | `PhHotWaterSystem` | — |
+
+**Returns**: `bool`
+
+#### prefixed(prefix)
+
+Return a new physical installation copied from this one, its identifiers derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | The Honeybee prefix of the copied HB Rooms. |
+
+**Returns**: `PhHotWaterSystem`
 
 #### move(moving_vec3D)
 

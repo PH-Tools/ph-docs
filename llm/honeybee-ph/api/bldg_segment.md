@@ -98,6 +98,14 @@ Heating and cooling temperature setpoints for a building segment.
 
 ---
 
+## SegmentThermalBridgesRemovedError
+
+Raised by the removed BldgSegment Thermal Bridge API.
+
+**Inherits from**: `Exception`
+
+---
+
 ## BldgSegment
 
 A building segment representing one thermally distinct zone for PH certification.
@@ -119,28 +127,44 @@ A building segment representing one thermally distinct zone for PH certification
 | `set_points` | `SetPoints` | Heating/cooling temperature setpoints. |
 | `mech_room_temp` | `float` | Mechanical room temperature in degrees Celsius. Default: 20.0. |
 | `non_combustible_materials` | `bool` | True if non-combustible construction. Default: False. |
-| `thermal_bridges` | `Dict[str, PhThermalBridge]` | Thermal bridges keyed by identifier. |
 | `wind_exposure_type` | `PhWindExposureType` | Wind exposure classification. |
 | `summer_ventilation` | `SummerVentilation` | Summer ventilation parameters. |
-| `is_certified` | `bool` | True if the segment is in certification scope (default), False if it is a conditioned non-certified neighboring segment intended to contribute only shading and a same-conditions boundary (Case/Variant omission in export depends on PH-Tools/PHX#257). |
+| `is_certified` | `bool` | True if the segment is in certification scope (default), False if it is a conditioned non-certified neighboring segment intended to contribute only a same-conditions boundary, and shading if the PHX export asks for it (it exports no Case/Variant of its own). |
 
 ### Properties
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `is_certified` | `bool` | True if the segment is in certification scope. Setting None (a missing legacy value) means True. |
+| `is_read_only` | `bool` | True for a Building Segment held by HB Rooms. duplicate() returns an editable copy. |
 | `summer_hrv_bypass_mode` | — | — |
+| `thermal_bridges` | — | Removed. Raises SegmentThermalBridgesRemovedError naming the HB Room API. |
 
 ### Methods
 
-#### add_new_thermal_bridge(tb)
+#### as_read_only()
 
-Add a thermal bridge to this building segment.
+Return a read-only Building Segment that HB Rooms can share: this one if it already is, else a copy.
+
+**Returns**: `BldgSegment`
+
+#### has_same_configuration(other)
+
+True if the two Building Segments have the same identifier and the same durable content.
 
 | Arg | Type | Description |
 |-----|------|-------------|
-| `tb` | `PhThermalBridge` | The thermal bridge to add. |
+| `other` | `BldgSegment` | — |
 
-**Returns**: `None`
+**Returns**: `bool`
+
+#### add_new_thermal_bridge(tb)
+
+Removed. Raises SegmentThermalBridgesRemovedError naming the HB Room API.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `tb` | — | — |
 
 #### move(moving_vec3D)
 

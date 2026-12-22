@@ -161,6 +161,16 @@ Clear all the segments from the duct element.
 
 **Returns**: `None`
 
+#### prefixed(prefix)
+
+Return an editable copy for a new physical installation, with identifiers derived from the prefix.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `prefix` | `str` | — |
+
+**Returns**: `PhDuctElement`
+
 #### move(moving_vec3D)
 
 Move the duct element's segments along a vector.

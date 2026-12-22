@@ -24,7 +24,7 @@ Raised when an unrecognized renewable energy device type is encountered.
 
 Base class for all HBPH Renewable Energy Systems (PV, etc).
 
-**Inherits from**: `_base._PhHVACBase`
+**Inherits from**: `_shared_systems.SharedDevice`
 
 ### Attributes
 
@@ -116,6 +116,14 @@ Photovoltaic (PV) renewable energy device.
 | `location_type` | `Optional[int]` | Where the array is, by METr's option number: 1 on-site, 2 off-site. None (the default) leaves the choice to the exporter. |
 | `onsite_utilization_type` | `Optional[int]` | How the utilization of an on-site array is found, by METr's option number: 1 user defined, 2 PV utilization calculator. None (the default) leaves the choice to the exporter. |
 | `offsite_utilization_type` | `Optional[int]` | The kind of off-site array, by METr's option number: 1 directly owned off-site, 2 community, 3 virtual power purchase agreement, 4 renewable energy certificates (RECs). None (the default) leaves the choice to the exporter. |
+
+---
+
+## HeldRenewableDevices
+
+The read-only set of Renewable Energy Devices an HB Room holds.
+
+**Inherits from**: `_shared_systems.HeldDevices`
 
 ---
 

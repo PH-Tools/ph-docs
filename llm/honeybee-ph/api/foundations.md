@@ -52,7 +52,29 @@ Base class for all PH foundation types.
 |-----------|------|-------------|
 | `foundation_type` | `PhFoundationType` | The foundation classification. Default: "5-NONE". |
 
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `is_read_only` | `bool` | True for a Foundation held by HB Rooms. duplicate() returns an editable copy. |
+
 ### Methods
+
+#### as_read_only()
+
+Return a read-only Foundation that HB Rooms can share: this one if it already is, else a copy.
+
+**Returns**: `PhFoundation`
+
+#### has_same_configuration(other)
+
+True if the two Foundations have the same type, identifier and values, user data included.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `other` | `PhFoundation` | — |
+
+**Returns**: `bool`
 
 #### base_attrs_from_dict(_obj, _input_dict)
 

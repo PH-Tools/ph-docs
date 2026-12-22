@@ -24,4 +24,6 @@ Error raised when a value is not in the allowed list of a CustomEnum.
 
 A simplified custom Enum class since IronPython doesn't have an enum.
 
+**Inherits from**: `Freezable`
+
 ---

@@ -22,17 +22,17 @@ Error raised when an unrecognized heat-pump type name is encountered.
 
 ## PhHeatPumpSystem
 
-Base class for all HBPH heat-pump systems.
+Base class for all HBPH heat-pump systems: one installation, shared by the HB Rooms it serves.
 
-**Inherits from**: `_base._PhHVACBase`
+**Inherits from**: `_shared_systems.SharedDevice`
 
 ### Attributes
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
 | `heat_pump_class_name` | — | The class name of the heat-pump type. |
-| `percent_coverage` | `float` | Fractional coverage of the heating load (0.0-1.0). |
-| `cooling_params` | `PhHeatPumpCoolingParams` | Cooling parameter collection for this heat pump. |
+| `percent_coverage` | `float` | Fractional coverage of the heating load (0.0-1.0). It is a share of the building's load, not of one HB Room's. |
+| `cooling_params` | `PhHeatPumpCoolingParams` | Cooling parameter collection for this heat pump, with its own fractional coverage of the building's cooling load. |
 
 ### Methods
 
@@ -53,6 +53,12 @@ Check that the input dict type is correct for the Heat Pump System being constru
 | `_input_dict` | `Dict[str` | The dictionary to validate. |
 
 **Returns**: `None`
+
+#### durable_dict()
+
+The heat pump's dict without its Cooling Params' identifiers: what identity compares.
+
+**Returns**: `Dict[str, Any]`
 
 #### move(moving_vec3D)
 
@@ -194,6 +200,8 @@ Cooling via radiant panels.
 
 A collection of cooling parameters for various types of cooling systems.
 
+**Inherits from**: `Freezable`
+
 ### Attributes
 
 | Attribute | Type | Description |
@@ -250,6 +258,14 @@ Electric heat pump with two separate monthly rated performance values.
 Combined heat pump system (not yet implemented).
 
 **Inherits from**: `PhHeatPumpSystem`
+
+---
+
+## HeldHeatPumpSystems
+
+The read-only set of Heat Pump Systems an HB Room holds.
+
+**Inherits from**: `_shared_systems.HeldDevices`
 
 ---
 

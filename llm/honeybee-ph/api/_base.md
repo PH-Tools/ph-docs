@@ -10,6 +10,8 @@ Base class for Honeybee-PH Objects with some generic methods and attributes.
 
 Base class for all Honeybee-PH model objects.
 
+**Inherits from**: `Freezable`
+
 ### Attributes
 
 | Attribute | Type | Description |

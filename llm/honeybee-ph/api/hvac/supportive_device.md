@@ -10,7 +10,7 @@ Honeybee-PH-HVAC-Equipment: Aux. Energy Supportive Devices.
 
 Auxiliary energy supportive device for Passive House HVAC systems.
 
-**Inherits from**: `_base._PhHVACBase`
+**Inherits from**: `_shared_systems.SharedDevice`
 
 ### Attributes
 
@@ -94,5 +94,13 @@ Scale the device's elements by a factor from an origin point.
 |-----|------|-------------|
 | `scale_factor` | — | A number representing how much the element should be scaled. |
 | `origin_pt3D` | — | A Point3D representing the origin from which to scale. If None, it will be scaled from the World origin (0, 0, 0). |
+
+---
+
+## HeldSupportiveDevices
+
+The read-only set of Supportive Devices an HB Room holds.
+
+**Inherits from**: `_shared_systems.HeldDevices`
 
 ---
