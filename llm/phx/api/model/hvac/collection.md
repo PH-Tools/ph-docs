@@ -209,6 +209,7 @@ A keyed collection of PHX point-exhaust ventilation devices.
 | `kitchen_hood_devices` | — | Return a List of all the Kitchen Hood devices |
 | `dryer_devices` | — | Return a List of all the Dryer devices |
 | `user_determined_devices` | — | Return a List of all the User-Determined devices |
+| `export_devices` | — | The devices as WUFI-Passive and METr need them: at most one range hood and one dryer. |
 
 ### Methods
 
@@ -268,6 +269,7 @@ The top-level collection of all mechanical devices and distribution for a projec
 | `space_heating_devices` | — | Returns a list of the 'Space Heating' devices in the collection. |
 | `heat_pump_devices` | — | Returns a list of all the Heat-Pump devices in the collection. |
 | `cooling_devices` | — | Returns a list of all the Cooling devices (heat pumps) in the collection. |
+| `combined_cooling_params` | — | The cooling parameters of all the cooling devices together, as WUFI-Passive and METr store them. |
 | `dhw_heating_devices` | — | Returns a list of only the 'DHW Heating' devices (no tanks) in the collection. |
 | `dhw_tank_devices` | — | Returns a list of only the 'DHW Storage Tank' devices (no heaters) in the collection. |
 | `dhw_distribution_trunks` | — | All DHW trunk pipes, sorted by display name. |
@@ -331,6 +333,10 @@ Adds a new PHX Mechanical device to the collection.
 |-----|------|-------------|
 | `_key` | — | The key to use when storing the new mechanical device |
 | `_d` | — | — |
+
+#### ventilator_id_nums_by_key()
+
+Return the ID-Number of each ventilation device, by the key of its source system.
 
 #### add_distribution_piping(_p)
 

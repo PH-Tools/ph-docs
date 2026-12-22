@@ -265,6 +265,7 @@ A linear thermal bridge element in the building envelope.
 | `psi_value` | — | — |
 | `fRsi_value` | — | — |
 | `length` | — | — |
+| `total_length` | — | The length of all the identical bridges together, for targets with no quantity field. |
 | `unique_key` | — | Returns a unique text key,. Useful for sorting / grouping / merging components. |
 
 ---

@@ -178,12 +178,14 @@ honeybee-ph extensions into a transient PHX project:</p>
 <span class="line"><span style="color:#FFAB70">    merge_faces</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">,            </span><span style="color:#6A737D"># True | False | float (custom tolerance)</span></span>
 <span class="line"><span style="color:#FFAB70">    merge_spaces_by_erv</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">,    </span><span style="color:#6A737D"># Merge spaces served by the same ERV</span></span>
 <span class="line"><span style="color:#FFAB70">    merge_exhaust_vent_devices</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    shade_between_segments</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># Shade each Variant with the other Building Segments</span></span>
 <span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
 <p><code>merge_faces</code> accepts <code>bool | float</code>; a float supplies the merge tolerance instead of using
 <code>hb_model.tolerance</code>.</p>
 <p>When honeybee-ph is not importable, <code>from_honeybee</code> builds a bare PHX model instead (see
 <code>docs/dev/architecture.md</code>). There <code>group_components</code> applies, <code>merge_faces</code> is ignored with a
-warning, and <code>merge_spaces_by_erv</code> and <code>merge_exhaust_vent_devices</code> have nothing to act on.</p>
+warning, and <code>merge_spaces_by_erv</code>, <code>merge_exhaust_vent_devices</code> and <code>shade_between_segments</code> have
+nothing to act on.</p>
 <p>File-oriented entry points prepend the HBJSON reading step:</p>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">from</span><span style="color:#79B8FF"> PHX</span><span style="color:#E1E4E8">.from_HBJSON </span><span style="color:#F97583">import</span><span style="color:#E1E4E8"> read_HBJSON_file</span></span>
 <span class="line"></span>
@@ -233,7 +235,12 @@ warning, and <code>merge_spaces_by_erv</code> and <code>merge_exhaust_vent_devic
 
 
 
-<table><thead><tr><th>Entry point</th><th><code>_group_components</code></th><th><code>_merge_faces</code></th><th><code>_merge_spaces_by_erv</code></th><th><code>_merge_exhaust_vent_devices</code></th></tr></thead><tbody><tr><td><code>hbjson_to_wufi_xml.py</code></td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td></tr><tr><td><code>hbjson_to_metr_json.py</code></td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td></tr><tr><td><code>hbjson_to_phpp.py</code></td><td><code>True</code> (hardcoded)</td><td><code>False</code> (default)</td><td><code>False</code> (default)</td><td><code>False</code> (default)</td></tr><tr><td><code>hbjson_to_ppp.py</code></td><td><code>False</code> (hardcoded)</td><td><code>False</code> (hardcoded)</td><td><code>True</code> (hardcoded)</td><td><code>False</code> (hardcoded)</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Entry point</th><th><code>_group_components</code></th><th><code>_merge_faces</code></th><th><code>_merge_spaces_by_erv</code></th><th><code>_merge_exhaust_vent_devices</code></th><th><code>_shade_between_segments</code></th></tr></thead><tbody><tr><td><code>hbjson_to_wufi_xml.py</code></td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td><td>CLI arg (optional)</td></tr><tr><td><code>hbjson_to_metr_json.py</code></td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td><td>CLI arg</td><td>CLI arg (optional)</td></tr><tr><td><code>hbjson_to_phpp.py</code></td><td><code>True</code> (hardcoded)</td><td><code>False</code> (default)</td><td><code>False</code> (default)</td><td><code>False</code> (default)</td><td><code>False</code> (default)</td></tr><tr><td><code>hbjson_to_ppp.py</code></td><td><code>False</code> (hardcoded)</td><td><code>False</code> (hardcoded)</td><td><code>True</code> (hardcoded)</td><td><code>False</code> (hardcoded)</td><td><code>False</code> (default)</td></tr></tbody></table>
 <p>Then each exporter serializes the <code>PhxProject</code> to its target format.</p>
 <h3 id="identity-lifecycle-and-export-gates">Identity lifecycle and export gates</h3>
 <p>Every public conversion owns a fresh project-scoped identity allocator. Do not
@@ -343,7 +350,7 @@ means <code>8760 * mean(hourly lighting values)</code> reproduces the source sch
 <p><strong>File writer</strong> (<code>xml_txt_to_file.py</code>): <code>write_XML_text_file(_file_address, _xml_text, _write_copy=True)</code> writes UTF-8 XML. When <code>_write_copy=True</code> (default), also writes a timestamped copy (<code>{stem}_{M}_{D}_{h}_{m}_{s}{ext}</code>). On <code>PermissionError</code> (e.g., file locked by WUFI), writes only the timestamped copy.</p>
 </li>
 <li>
-<p><strong>Bug fixes</strong> (<code>_bug_fixes.py</code>): <code>split_cooling_into_multiple_systems()</code> works around a WUFI-Passive v3.x limitation where a single cooling device cannot exceed 200 kW. If total heat-pump cooling capacity exceeds 200 kW, it splits across multiple mechanical system collections. This runs in the WUFI XML CLI entry point <em>after</em> the common pipeline and <em>before</em> XML generation.</p>
+<p><strong>Bug fixes</strong> (<code>_bug_fixes.py</code>): <code>split_cooling_into_multiple_systems()</code> works around a WUFI-Passive v3.x limitation where a single cooling device cannot exceed 200 kW. If a variant’s total recirculation cooling capacity is 200 kW or more, it splits across multiple mechanical system collections of equal size. Together they keep the total capacity, airflow and cooling coverage (up to 100%), and dehumidify only if the original heat pumps do. Heat pumps with no recirculation cooling are left as they are. This runs in the WUFI XML CLI entry point <em>after</em> the common pipeline and <em>before</em> XML generation.</p>
 </li>
 </ol>
 <h3 id="usage">Usage</h3>

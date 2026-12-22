@@ -124,9 +124,17 @@ Write all of the opaque surfaces from a PhxProject to the PHPP 'Areas' worksheet
 |-----|------|-------------|
 | `phx_project` | — | — |
 
+#### check_project_ground(phx_project)
+
+Refuse, before anything is written, a project whose Foundations the PHPP 'Ground' worksheet cannot hold.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `phx_project` | — | — |
+
 #### write_project_ground(phx_project)
 
-Write the foundation to building section 1 of the PHPP 'Ground' worksheet.
+Write the project's single Foundation to building section 1 of the PHPP 'Ground' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|

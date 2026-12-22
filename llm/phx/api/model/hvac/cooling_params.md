@@ -66,4 +66,14 @@ Parameters for radiant cooling panel distribution.
 
 Collection of cooling parameters across all four distribution strategies.
 
+### Methods
+
+#### *classmethod* combined(_devices)
+
+Return the parameters of several devices as one, mode by mode. Only devices which use a mode count in it.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_devices` | — | Each device's cooling parameters, and the fraction of the cooling demand it covers. |
+
 ---
