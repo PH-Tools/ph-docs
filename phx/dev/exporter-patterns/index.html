@@ -533,13 +533,15 @@ overflowing write measures the damage), warn through <code>xl.output</code> with
 section, the count and the capacity, and truncate at the last entry row: rows
 past a block sit outside the workbook’s own <code>SUMIF</code> ranges and overwrite the
 labels below it. <code>sheet_io/_row_capacity.py::rows_that_fit</code> does the check for
-surfaces, thermal bridges, windows, shading, rooms, ventilation units and
-ducts, and every <code>find_section_last_entry_row</code> returns the last entry row, not
+surfaces, thermal bridges, windows, shading, rooms, ventilation units, ducts,
+and the three <code>Components</code> lists, and every <code>find_section_last_entry_row</code> returns the last entry row, not
 the empty row after it. On <code>Windows</code> and <code>Shading</code> the end marker sits a few
 rows below the last row that has formulas; the last entry row is the one with
 formulas (152 window rows on a standard blank). A window whose host surface did
 not fit is left out too. <code>Windows</code> and <code>Shading</code> take their rows from one
-ordered list in <code>PHPPConnection</code>, never from names read back off the worksheet.</p>
+ordered list in <code>PHPPConnection</code>, never from names read back off the worksheet.
+A <code>Components</code> block ends above PHPP’s own entries (see below). A window whose
+frame or glazing did not fit there is written without it, with a warning.</p>
 </li>
 <li>
 <p><strong>A project the workbook cannot hold at all is refused before the first write.</strong>
@@ -551,6 +553,25 @@ A check may only read; one that reads a formula cell must allow for it being an
 error before the climate is set.</p>
 </li>
 </ol>
+<h3 id="rows-left-by-an-earlier-longer-export">Rows left by an earlier, longer export</h3>
+<p>PHX writes over an open workbook, so a shorter second export leaves rows of the first one below
+its own, and PHPP still counts them. Every list writer checks the rows below the ones it wrote with
+<code>sheet_io/_stale_rows.py::warn_or_clear_stale_rows</code>. It warns by default, because a user may have
+typed those rows, and clears them with <code>clear_stale=True</code> (<code>--clear-stale</code> on the command line).</p>
+<ul>
+<li><strong>Clear only what a blank row does not hold.</strong> Leave out PHPP’s formulas (<code>Windows</code> angles, areas
+and U-values) and its defaults on empty rows (<code>_TEMPLATE_DEFAULT_FIELDS_BY_SECTION</code> for <code>Addl vent</code>).
+PHX overwrites the four psi-install cells of a <code>Windows</code> row, so a clear puts back what the blank
+has there: <code>empty_row_psi_install</code> in the shape file.</li>
+<li><strong><code>Components</code> holds PHPP’s own entries.</strong> They fill the last rows of each user-defined block.
+<code>supplied_rows</code> in the shape file counts them, from the end of the block because users insert rows
+above them. PHX never writes to or clears them. Above them, only the unbroken run of filled rows
+straight below PHX’s rows is stale, so entries a user keeps below an empty row are safe.</li>
+<li><strong>An empty list still counts.</strong> With <code>clear_stale=True</code> it clears the section. With <code>False</code> it does
+not touch the worksheet at all (<code>Components</code> still reads and warns).</li>
+<li><strong>A row that is written again can keep old cells</strong> if its row class leaves some out. Only
+<code>VentDuctRow</code> does, so <code>clear_stale=True</code> clears those duct rows before they are written.</li>
+</ul>
 <h3 id="electricity-an-authored-category-replaces-the-template">Electricity: an authored category replaces the template</h3>
 <p>A PHPP starts with PHI’s template appliances switched on. <code>Electricity.write_equipment</code>
 applies one rule: <strong>a device category the model authors replaces PHPP’s template rows

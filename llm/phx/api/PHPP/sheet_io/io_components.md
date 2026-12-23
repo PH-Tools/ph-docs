@@ -37,6 +37,7 @@ Reads and writes glazing component data in the PHPP 'Components' worksheet.
 | `section_header_row` | — | Return the row number of the Glazings section header. |
 | `section_first_entry_row` | — | Return the row number of the very first user-input entry row in the Glazing input section. |
 | `section_last_entry_row` | — | Return the row number of the very last user-input entry row in the Glazing input section. |
+| `row_capacity` | — | Return the number of rows PHX can fill: those above PHPP's own entries, including rows the user added. |
 
 ### Methods
 
@@ -107,6 +108,7 @@ Reads and writes frame component data in the PHPP 'Components' worksheet.
 | `section_header_row` | — | Return the row number of the 'Frames' section header. |
 | `section_first_entry_row` | — | Return the row number of the very first user-input entry row in the Frames input section. |
 | `section_last_entry_row` | — | Return the row number of the very last user-input entry row in the Frames input section. |
+| `row_capacity` | — | Return the number of rows PHX can fill: those above PHPP's own entries, including rows the user added. |
 
 ### Methods
 
@@ -174,6 +176,7 @@ Reads and writes ventilator component data in the PHPP 'Components' worksheet.
 | `section_header_row` | — | Return the row number of the 'Ventilators' section header. |
 | `section_first_entry_row` | — | Return the row number of the very first user-input entry row in the Ventilators input section. |
 | `section_last_entry_row` | — | Return the row number of the very last user-input entry row in the Ventilators input section. |
+| `row_capacity` | — | Return the number of rows PHX can fill: those above PHPP's own entries, including rows the user added. |
 
 ### Methods
 
