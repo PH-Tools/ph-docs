@@ -20,6 +20,10 @@ One PHX foundation, plus the site's soil, as the inputs of PHPP 'Ground' buildin
 
 ### Methods
 
+#### check()
+
+Raise GroundExportError if the 'Ground' worksheet cannot take this foundation. Reads no workbook.
+
 #### create_xl_items(_sheet_name, _header_row)
 
 Return the XlItems for the foundation, located relative to the 'Floor slab type' header row.

@@ -559,7 +559,8 @@ activated, an Assembly past the last slot is not linked and keeps its own layers
 <li>
 <p><strong>A project the workbook cannot hold at all is refused before the first write.</strong>
 <code>write_phx_project_to_phpp</code> runs its <code>check_project_*</code> steps first: more than
-one Foundation (<code>GroundExportError</code>), more Assemblies than <code>U-Values</code> has
+one Foundation, or one whose type or values PHPP cannot use, such as a heated
+basement with no wall below grade (<code>GroundExportError</code>), more Assemblies than <code>U-Values</code> has
 blocks (<code>UValuesCapacityException</code>), a surface whose Assembly is not in the project
 (<code>SurfaceAssemblyException</code>), windows that would get no frame or glazing
 because <code>Components</code> has too few rows (<code>WindowTypeCapacityException</code>), and more
