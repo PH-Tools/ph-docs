@@ -181,7 +181,8 @@ honeybee-ph extensions into a transient PHX project:</p>
 <span class="line"><span style="color:#FFAB70">    shade_between_segments</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># Shade each Variant with the other Building Segments</span></span>
 <span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
 <p><code>merge_faces</code> accepts <code>bool | float</code>; a float supplies the merge tolerance instead of using
-<code>hb_model.tolerance</code>.</p>
+<code>hb_model.tolerance</code>. When an Aperture or Door does not fit the merged Face within that tolerance, the
+source Faces stay unmerged and a warning names it.</p>
 <p>When honeybee-ph is not importable, <code>from_honeybee</code> builds a bare PHX model instead (see
 <code>docs/dev/architecture.md</code>). There <code>group_components</code> applies, <code>merge_faces</code> is ignored with a
 warning, and <code>merge_spaces_by_erv</code>, <code>merge_exhaust_vent_devices</code> and <code>shade_between_segments</code> have
