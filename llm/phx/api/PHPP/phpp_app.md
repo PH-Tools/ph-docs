@@ -86,6 +86,14 @@ Write the variant's weather-station data to the PHPP 'Climate' worksheet.
 |-----|------|-------------|
 | `phx_project` | — | — |
 
+#### check_project_constructions(phx_project)
+
+Refuse, before anything is written, a project with more Assemblies than the 'U-Values' worksheet holds.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `phx_project` | — | — |
+
 #### write_project_constructions(phx_project)
 
 Write all of the opaque constructions to the PHPP 'U-Values' worksheet.

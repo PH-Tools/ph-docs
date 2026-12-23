@@ -133,9 +133,17 @@ Write a single Construction with all the layers to the PHPP worksheet.
 | `_construction` | — | — |
 | `_start_row` | — | — |
 
+#### check_constructor_capacity(_required)
+
+Raise UValuesCapacityException if the worksheet has fewer than '_required' constructor blocks.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_required` | — | — |
+
 #### write_constructor_blocks(_const_blocks)
 
-Write a list of ConstructorBlocks to the U-Values worksheet.
+Replace every Assembly on the U-Values worksheet with a list of ConstructorBlocks.
 
 | Arg | Type | Description |
 |-----|------|-------------|

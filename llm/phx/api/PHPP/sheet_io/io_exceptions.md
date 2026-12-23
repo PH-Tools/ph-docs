@@ -62,6 +62,22 @@ Raised when a component's PHPP ID cannot be built because its ID cell is empty.
 
 ---
 
+## UValuesCapacityException
+
+Raised when a project has more Assemblies than the PHPP 'U-Values' worksheet has blocks for.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `required` | — | — |
+| `available` | — | — |
+| `msg` | — | — |
+
+---
+
 ## PHPPDataMissingException
 
 Raised when a required PHPP field returns None.

@@ -541,6 +541,15 @@ formulas (152 window rows on a standard blank). A window whose host surface did
 not fit is left out too. <code>Windows</code> and <code>Shading</code> take their rows from one
 ordered list in <code>PHPPConnection</code>, never from names read back off the worksheet.</p>
 </li>
+<li>
+<p><strong>A project the workbook cannot hold at all is refused before the first write.</strong>
+<code>write_phx_project_to_phpp</code> runs its <code>check_project_*</code> steps first: more than
+one Foundation (<code>GroundExportError</code>), and more Assemblies than <code>U-Values</code> has
+blocks (<code>UValuesCapacityException</code>). Assemblies are refused rather than
+truncated because every surface that uses a missing one would lose its U-value.
+A check may only read; one that reads a formula cell must allow for it being an
+error before the climate is set.</p>
+</li>
 </ol>
 <h3 id="electricity-an-authored-category-replaces-the-template">Electricity: an authored category replaces the template</h3>
 <p>A PHPP starts with PHI’s template appliances switched on. <code>Electricity.write_equipment</code>
