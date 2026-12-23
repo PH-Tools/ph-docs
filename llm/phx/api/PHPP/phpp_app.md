@@ -214,7 +214,7 @@ Write all of the PH-Spaces from a PhxProject to the PHPP 'Additional Vent' works
 
 #### write_project_ventilation_type(phx_project)
 
-Set the Ventilation-Type to the PHPP 'Ventilation' worksheet.
+Write the ventilation type (balanced, extract air or window) to the PHPP 'Ventilation' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|
