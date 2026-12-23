@@ -179,6 +179,7 @@ A 3D polygon surface defined by 3 or more coplanar vertices.
 | Property | Type | Description |
 |----------|------|-------------|
 | `area` | — | The polygon area, lazily computed from vertices using the shoelace formula. |
+| `component_area` | — | The area this polygon gives its Component: its own, less any opaque children's. |
 | `center` | — | The polygon centroid, lazily computed as the average of all vertex positions. |
 | `display_name` | — | The polygon's display name, falling back to its numeric ID if unset. |
 | `vertices` | — | The ordered list of vertices defining this polygon's boundary. |
@@ -205,6 +206,14 @@ Register one or more child polygon IDs (e.g., window openings within a wall poly
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_child_ids` | — | A single ID or collection of child polygon IDs. |
+
+#### add_opaque_child(_child)
+
+Register the polygon of an opaque Component (e.g., a door) which sits inside this one.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_child` | — | The child polygon. Its area is no longer part of this one's Component. |
 
 #### set_vertex(_phx_vertix, index)
 

@@ -528,7 +528,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>area</code></td><td>—</td><td>The polygon area, lazily computed from vertices using the shoelace formula.</td></tr><tr><td><code>center</code></td><td>—</td><td>The polygon centroid, lazily computed as the average of all vertex positions.</td></tr><tr><td><code>display_name</code></td><td>—</td><td>The polygon’s display name, falling back to its numeric ID if unset.</td></tr><tr><td><code>vertices</code></td><td>—</td><td>The ordered list of vertices defining this polygon’s boundary.</td></tr><tr><td><code>vertices_id_numbers</code></td><td>—</td><td>The ID numbers of all vertices in order.</td></tr><tr><td><code>angle_from_horizontal</code></td><td>—</td><td>Return the surface normal’s angle (degrees) off horizontal.</td></tr><tr><td><code>is_horizontal</code></td><td>—</td><td>True if the polygon faces up or down (normal within tolerance of vertical).</td></tr><tr><td><code>is_vertical</code></td><td>—</td><td>True if the polygon’s normal is perpendicular to the vertical axis.</td></tr><tr><td><code>cardinal_orientation_angle</code></td><td>—</td><td>Calculate polygon normal’s horizontal angle off a reference. By default, the</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>area</code></td><td>—</td><td>The polygon area, lazily computed from vertices using the shoelace formula.</td></tr><tr><td><code>component_area</code></td><td>—</td><td>The area this polygon gives its Component: its own, less any opaque children’s.</td></tr><tr><td><code>center</code></td><td>—</td><td>The polygon centroid, lazily computed as the average of all vertex positions.</td></tr><tr><td><code>display_name</code></td><td>—</td><td>The polygon’s display name, falling back to its numeric ID if unset.</td></tr><tr><td><code>vertices</code></td><td>—</td><td>The ordered list of vertices defining this polygon’s boundary.</td></tr><tr><td><code>vertices_id_numbers</code></td><td>—</td><td>The ID numbers of all vertices in order.</td></tr><tr><td><code>angle_from_horizontal</code></td><td>—</td><td>Return the surface normal’s angle (degrees) off horizontal.</td></tr><tr><td><code>is_horizontal</code></td><td>—</td><td>True if the polygon faces up or down (normal within tolerance of vertical).</td></tr><tr><td><code>is_vertical</code></td><td>—</td><td>True if the polygon’s normal is perpendicular to the vertical axis.</td></tr><tr><td><code>cardinal_orientation_angle</code></td><td>—</td><td>Calculate polygon normal’s horizontal angle off a reference. By default, the</td></tr></tbody></table>
 <h3 id="methods-5">Methods</h3>
 <h4 id="add_vertix_phx_vertix">add_vertix(_phx_vertix)</h4>
 <p>Append a vertex to this polygon’s boundary.</p>
@@ -566,6 +571,24 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_child_ids</code></td><td>—</td><td>A single ID or collection of child polygon IDs.</td></tr></tbody></table>
+<h4 id="add_opaque_child_child">add_opaque_child(_child)</h4>
+<p>Register the polygon of an opaque Component (e.g., a door) which sits inside this one.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_child</code></td><td>—</td><td>The child polygon. Its area is no longer part of this one’s Component.</td></tr></tbody></table>
 <h4 id="set_vertex_phx_vertix-index">set_vertex(_phx_vertix, index)</h4>
 <p>Set a vertex at a specific index.</p>
 

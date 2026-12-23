@@ -30,7 +30,6 @@ A duct run composed of one or more PhxDuctSegment objects.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| `quantity` | — | Always 1 for a single duct element. |
 | `segments` | — | All duct segments in this element. |
 | `length_m` | — | Total duct length across all segments (m). |
 | `diameter_mm` | — | Length-weighted average diameter across all segments (mm). |
@@ -40,7 +39,7 @@ A duct run composed of one or more PhxDuctSegment objects.
 | `insulation_conductivity_wmk` | — | Length-weighted average insulation conductivity (W/mK). |
 | `duct_shape` | — | Return 1 for round duct, 2 for rectangular duct. |
 | `is_reflective` | — | True if any segment has reflective insulation facing. |
-| `assigned_vent_unit_ids` | — | List of ventilation unit IDs this duct element is assigned to. |
+| `assigned_vent_unit_ids` | — | List of ventilation unit IDs this duct element is assigned to, each once. |
 
 ### Methods
 

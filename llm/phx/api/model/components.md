@@ -93,7 +93,7 @@ Set the Assembly Type for the Component.
 
 #### get_total_gross_component_area()
 
-Return the total Gross wall area of the Component (ignoring any nested apertures).
+Return the total Gross area of the Component, apertures included.
 
 #### get_total_aperture_area()
 

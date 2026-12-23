@@ -258,6 +258,12 @@ No description available.
 
 **Inherits from**: `WufiBaseModel`
 
+### Methods
+
+#### assign_a_single_cop_to_the_mode_in_use()
+
+PHX writes a COP only for the modes in use, so a single one may be the panel's.
+
 ---
 
 ## WufiSupportiveDevice
