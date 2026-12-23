@@ -172,6 +172,14 @@ Write the shading data of each window on the PHPP 'Windows' worksheet to the 'Sh
 |-----|------|-------------|
 | `phx_project` | — | — |
 
+#### check_project_ventilators(phx_project)
+
+Refuse, before anything is written, a project with more ventilators than PHPP has rows for.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `phx_project` | — | — |
+
 #### write_project_ventilators(phx_project)
 
 Write all of the used Ventilator Units from a PhxProject to the PHPP 'Additional Vent' worksheet.

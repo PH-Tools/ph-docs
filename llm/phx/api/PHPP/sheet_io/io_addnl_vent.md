@@ -104,6 +104,10 @@ Return the row number of the very last user-input entry row in the 'Vent Unit' s
 
 #### find_section_shape()
 
+#### count_entry_rows()
+
+Return the number of unit rows on the worksheet, including rows the user added.
+
 #### get_vent_unit_num_by_phpp_id(_phpp_id)
 
 Return the phpp-number of the Ventilation unit from the Additional Ventilation worksheet.

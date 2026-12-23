@@ -188,6 +188,10 @@ Return the last row of the Ventilators input section.
 |-----|------|-------------|
 | `_start_row` | — | — |
 
+#### measure_row_capacity()
+
+Return 'row_capacity' after locating the section again, because a user can add rows between two exports.
+
 #### find_section_header_row(_row_start, _row_end)
 
 Return the row number of the 'Ventilators' section header.

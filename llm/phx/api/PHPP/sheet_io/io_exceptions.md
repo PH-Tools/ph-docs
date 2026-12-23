@@ -78,6 +78,22 @@ Raised when a project has more Assemblies than the PHPP 'U-Values' worksheet has
 
 ---
 
+## VentilatorCapacityException
+
+Raised when a project has more ventilators than a PHPP worksheet has rows for.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `required` | — | — |
+| `available` | — | — |
+| `msg` | — | — |
+
+---
+
 ## PHPPDataMissingException
 
 Raised when a required PHPP field returns None.
