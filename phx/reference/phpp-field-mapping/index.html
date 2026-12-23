@@ -1285,6 +1285,9 @@ Copy URL
 
 
 <table><thead><tr><th>Field</th><th>Column</th><th>Unit</th></tr></thead><tbody><tr><td><code>h_hori</code></td><td>AB</td><td>M</td></tr><tr><td><code>d_hori</code></td><td>AC</td><td>M</td></tr><tr><td><code>o_reveal</code></td><td>AD</td><td>M</td></tr><tr><td><code>d_reveal</code></td><td>AE</td><td>M</td></tr><tr><td><code>o_over</code></td><td>AF</td><td>M</td></tr><tr><td><code>d_over</code></td><td>AG</td><td>M</td></tr><tr><td><code>r_other_winter</code></td><td>AH</td><td></td></tr><tr><td><code>r_other_summer</code></td><td>AI</td><td></td></tr><tr><td><code>temp_z</code></td><td>AJ</td><td></td></tr><tr><td><code>regulated</code></td><td>AK</td><td></td></tr></tbody></table>
+<p><code>r_other_winter</code> and <code>r_other_summer</code> stay empty if the model has no factor. PHPP then uses the shading dimensions. With
+no dimensions either, it uses 0.75 in winter and 1.0 in summer. HBJSON cannot show whether 0.75 for both seasons was
+authored, because it is honeybee-ph’s default, so PHX reads that pair as “no factor”.</p>
 <h3 id="shading_rows_end">shading_rows_end</h3>
 <ul>
 <li>Header locator: col <code>T</code>, string <code>"Shading"</code></li>
