@@ -249,6 +249,15 @@ IO Controller for PHPP "Components" worksheet.
 
 ### Methods
 
+#### get_phpp_ids_in_row_order(_block, _names)
+
+Return the PHPP ID ("01ud-MyFrame", etc..) of each entry, from the first entry row down.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_block` | — | — |
+| `_names` | — | — |
+
 #### write_single_glazing(_row_num, _glazing_row)
 
 Write a single GlazingRow object to the PHPP "Components" worksheet.
