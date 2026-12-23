@@ -23,7 +23,8 @@ IO Controller Class for PHPP "Windows" worksheet.
 |----------|------|-------------|
 | `header_row` | — | The row number for the Window entry 'Header'. |
 | `first_entry_row` | — | Return the starting row for the window data entry block. |
-| `last_entry_row` | — | Return the ending row for the window data entry block. |
+| `last_entry_row` | — | Return the last usable row of the window data entry block. |
+| `row_capacity` | — | Return the number of window rows on the open worksheet, including rows the user added. |
 | `entry_range_start` | — | — |
 | `entry_range_end` | — | — |
 | `entry_range` | — | Return the range for the window data entry block. |
@@ -52,7 +53,7 @@ Return the starting row for the window data entry block.
 
 #### find_last_entry_row(_start_row)
 
-Return the last row of the Window input section.
+Return the last usable row of the Window input section: the last one PHPP calculates.
 
 | Arg | Type | Description |
 |-----|------|-------------|

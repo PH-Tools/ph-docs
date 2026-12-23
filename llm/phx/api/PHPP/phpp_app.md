@@ -158,6 +158,8 @@ Write all of the window surfaces from a PhxProject to the PHPP 'Windows' workshe
 
 #### write_project_window_shading(phx_project)
 
+Write the shading data of each window on the PHPP 'Windows' worksheet to the 'Shading' worksheet.
+
 | Arg | Type | Description |
 |-----|------|-------------|
 | `phx_project` | — | — |

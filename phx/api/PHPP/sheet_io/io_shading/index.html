@@ -219,7 +219,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>header_row</code></td><td>—</td><td>The row number for the Window entry ‘Header’.</td></tr><tr><td><code>entry_row_start</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_row_end</code></td><td>—</td><td>—</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>header_row</code></td><td>—</td><td>The row number for the Window entry ‘Header’.</td></tr><tr><td><code>entry_row_start</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_row_end</code></td><td>—</td><td>The last usable row of the shading entry block.</td></tr><tr><td><code>row_capacity</code></td><td>—</td><td>Return the number of shading rows on the open worksheet, including rows the user added.</td></tr></tbody></table>
 <h3 id="methods">Methods</h3>
 <h4 id="find_header_row_row_start-_row_end">find_header_row(_row_start, _row_end)</h4>
 
@@ -267,7 +272,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_start_row</code></td><td>—</td><td>—</td></tr><tr><td><code>_read_length</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="find_entry_block_end_start_row-_read_length">find_entry_block_end(_start_row, _read_length)</h4>
-<p>Return the ending row for the window data entry block.</p>
+<p>Return the last usable row of the shading entry block: the last one PHPP calculates.</p>
 
 
 

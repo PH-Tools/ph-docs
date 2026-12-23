@@ -298,7 +298,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>section_header_row</code></td><td>—</td><td>Return the row number of the ‘Area input’ section header.</td></tr><tr><td><code>section_first_entry_row</code></td><td>—</td><td>Return the row number of the very first user-input entry row in the ‘Area input’ section.</td></tr><tr><td><code>section_last_entry_row</code></td><td>—</td><td>Return the row number of the last user-input entry row in the ‘Area input’ section.</td></tr><tr><td><code>all_surface_rows</code></td><td>—</td><td>Return a generator of all the row_nums and surface rows in the Areas worksheet.</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>section_header_row</code></td><td>—</td><td>Return the row number of the ‘Area input’ section header.</td></tr><tr><td><code>section_first_entry_row</code></td><td>—</td><td>Return the row number of the very first user-input entry row in the ‘Area input’ section.</td></tr><tr><td><code>section_last_entry_row</code></td><td>—</td><td>Return the row number of the last user-input entry row in the ‘Area input’ section.</td></tr><tr><td><code>row_capacity</code></td><td>—</td><td>Return the number of surface rows on the open worksheet, including rows the user added.</td></tr><tr><td><code>all_surface_rows</code></td><td>—</td><td>Return a generator of all the row_nums and surface rows in the Areas worksheet.</td></tr></tbody></table>
 <h3 id="methods-1">Methods</h3>
 <h4 id="find_section_header_row_row_start-_row_end">find_section_header_row(_row_start, _row_end)</h4>
 <p>Return the row number of the ‘Area input’ section header.</p>
@@ -414,7 +419,17 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>section_header_row</code></td><td>—</td><td>—</td></tr><tr><td><code>section_first_entry_row</code></td><td>—</td><td>—</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>section_header_row</code></td><td>—</td><td>—</td></tr><tr><td><code>section_first_entry_row</code></td><td>—</td><td>—</td></tr><tr><td><code>section_last_entry_row</code></td><td>—</td><td>Return the row number of the last user-input entry row in the ‘Thermal Bridge input’ section.</td></tr><tr><td><code>row_capacity</code></td><td>—</td><td>Return the number of thermal bridge rows on the open worksheet, including rows the user added.</td></tr></tbody></table>
 <h3 id="methods-2">Methods</h3>
 <h4 id="find_section_header_row_row_start-_row_end-1">find_section_header_row(_row_start, _row_end)</h4>
 <p>Return the row number of the ‘Thermal Bridge input’ section header.</p>
@@ -441,6 +456,8 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_row_start</code></td><td>—</td><td>—</td></tr><tr><td><code>_row_end</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="find_section_first_entry_row-1">find_section_first_entry_row()</h4>
 <p>Return the row number of the very first user-input entry row in the ‘Thermal Bridge input’ section.</p>
+<h4 id="find_section_last_entry_row">find_section_last_entry_row()</h4>
+<p>Return the row number of the last user-input entry row in the ‘Thermal Bridge input’ section.</p>
 <hr>
 <h2 id="areas">Areas</h2>
 <p>IO Controller for the PHPP Areas worksheet.</p>
@@ -483,7 +500,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>xl</code></td><td>—</td><td>—</td></tr><tr><td><code>shape</code></td><td>—</td><td>—</td></tr><tr><td><code>group_type_exposures</code></td><td><code>get_group_type_exposures</code></td><td>—</td></tr><tr><td><code>surfaces</code></td><td><code>Surfaces</code></td><td>—</td></tr><tr><td><code>thermal_bridges</code></td><td><code>ThermalBridges</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-3">Methods</h3>
 <h4 id="write_thermal_bridges_tbs">write_thermal_bridges(_tbs)</h4>
-<p>Write all of the the thermal bridge data to the PHPP Areas worksheet.</p>
+<p>Write the thermal bridge data to the PHPP Areas worksheet.</p>
 
 
 
@@ -501,7 +518,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_tbs</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="write_surfaces_surfaces">write_surfaces(_surfaces)</h4>
-<p>Write all of the the surface data to the PHPP Areas worksheet.</p>
+<p>Write the surface data to the PHPP Areas worksheet.</p>
 
 
 

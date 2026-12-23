@@ -53,6 +53,7 @@ Reads and writes surface data to the PHPP 'Areas' worksheet.
 | `section_header_row` | — | Return the row number of the 'Area input' section header. |
 | `section_first_entry_row` | — | Return the row number of the very first user-input entry row in the 'Area input' section. |
 | `section_last_entry_row` | — | Return the row number of the last user-input entry row in the 'Area input' section. |
+| `row_capacity` | — | Return the number of surface rows on the open worksheet, including rows the user added. |
 | `all_surface_rows` | — | Return a generator of all the row_nums and surface rows in the Areas worksheet. |
 
 ### Methods
@@ -110,6 +111,8 @@ Reads and writes thermal bridge data to the PHPP 'Areas' worksheet.
 |----------|------|-------------|
 | `section_header_row` | — | — |
 | `section_first_entry_row` | — | — |
+| `section_last_entry_row` | — | Return the row number of the last user-input entry row in the 'Thermal Bridge input' section. |
+| `row_capacity` | — | Return the number of thermal bridge rows on the open worksheet, including rows the user added. |
 
 ### Methods
 
@@ -125,6 +128,10 @@ Return the row number of the 'Thermal Bridge input' section header.
 #### find_section_first_entry_row()
 
 Return the row number of the very first user-input entry row in the 'Thermal Bridge input' section.
+
+#### find_section_last_entry_row()
+
+Return the row number of the last user-input entry row in the 'Thermal Bridge input' section.
 
 ---
 
@@ -146,7 +153,7 @@ IO Controller for the PHPP Areas worksheet.
 
 #### write_thermal_bridges(_tbs)
 
-Write all of the the thermal bridge data to the PHPP Areas worksheet.
+Write the thermal bridge data to the PHPP Areas worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -154,7 +161,7 @@ Write all of the the thermal bridge data to the PHPP Areas worksheet.
 
 #### write_surfaces(_surfaces)
 
-Write all of the the surface data to the PHPP Areas worksheet.
+Write the surface data to the PHPP Areas worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|

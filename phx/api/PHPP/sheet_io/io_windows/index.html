@@ -244,7 +244,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>header_row</code></td><td>—</td><td>The row number for the Window entry ‘Header’.</td></tr><tr><td><code>first_entry_row</code></td><td>—</td><td>Return the starting row for the window data entry block.</td></tr><tr><td><code>last_entry_row</code></td><td>—</td><td>Return the ending row for the window data entry block.</td></tr><tr><td><code>entry_range_start</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_range_end</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_range</code></td><td>—</td><td>Return the range for the window data entry block.</td></tr><tr><td><code>windows_row_numbers</code></td><td>—</td><td>Return a list of all the window row numbers.</td></tr><tr><td><code>used_window_row_numbers</code></td><td>—</td><td>—</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>header_row</code></td><td>—</td><td>The row number for the Window entry ‘Header’.</td></tr><tr><td><code>first_entry_row</code></td><td>—</td><td>Return the starting row for the window data entry block.</td></tr><tr><td><code>last_entry_row</code></td><td>—</td><td>Return the last usable row of the window data entry block.</td></tr><tr><td><code>row_capacity</code></td><td>—</td><td>Return the number of window rows on the open worksheet, including rows the user added.</td></tr><tr><td><code>entry_range_start</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_range_end</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_range</code></td><td>—</td><td>Return the range for the window data entry block.</td></tr><tr><td><code>windows_row_numbers</code></td><td>—</td><td>Return a list of all the window row numbers.</td></tr><tr><td><code>used_window_row_numbers</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h3 id="methods">Methods</h3>
 <h4 id="find_header_row_row_start-_read_length">find_header_row(_row_start, _read_length)</h4>
 <p>Return the row number for the Window entry section ‘Header’</p>
@@ -293,7 +298,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_start_row</code></td><td>—</td><td>—</td></tr><tr><td><code>_read_length</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="find_last_entry_row_start_row">find_last_entry_row(_start_row)</h4>
-<p>Return the last row of the Window input section.</p>
+<p>Return the last usable row of the Window input section: the last one PHPP calculates.</p>
 
 
 

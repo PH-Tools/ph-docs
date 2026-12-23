@@ -23,7 +23,8 @@ IO Controller Class for PHPP "Shading" worksheet.
 |----------|------|-------------|
 | `header_row` | — | The row number for the Window entry 'Header'. |
 | `entry_row_start` | — | — |
-| `entry_row_end` | — | — |
+| `entry_row_end` | — | The last usable row of the shading entry block. |
+| `row_capacity` | — | Return the number of shading rows on the open worksheet, including rows the user added. |
 
 ### Methods
 
@@ -45,7 +46,7 @@ Return the starting row for the window data entry block.
 
 #### find_entry_block_end(_start_row, _read_length)
 
-Return the ending row for the window data entry block.
+Return the last usable row of the shading entry block: the last one PHPP calculates.
 
 | Arg | Type | Description |
 |-----|------|-------------|
