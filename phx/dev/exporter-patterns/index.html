@@ -527,7 +527,9 @@ which is a quieter failure than <code>None-</code> because the ID <em>looks</em>
 frame or glazing name with different values, and both get a row. So <code>Windows</code>
 takes the ID from the row its own window type was written to
 (<code>PHPPConnection._component_ids_by_window_type</code>), not from the name. PHPP itself
-finds the entry by the prefix alone.</p>
+finds the entry by the prefix alone. Ventilators follow the same rule: a unit on
+<code>Addl vent</code> takes the ID from the <code>Components</code> row of its own ventilator, and a
+Space takes its unit number from the unit row of its own ventilator.</p>
 </li>
 <li>
 <p><strong>A list writer measures its block before writing.</strong> Users extend an entry
