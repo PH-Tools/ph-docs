@@ -12,19 +12,6 @@ Enumeration of allowable pipe material types.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-COPPER_M"` | Copper type M. |
-| `"2-COPPER_L"` | Copper type L (default). |
-| `"3-COPPER_K"` | Copper type K. |
-| `"4-CPVC_CTS_SDR"` | CPVC CTS SDR. |
-| `"5-CPVC_SCH_40"` | CPVC Schedule 40. |
-| `"6-PEX"` | PEX tubing. |
-| `"7-PE"` | Polyethylene tubing. |
-| `"8-PEX_CTS_SDR"` | PEX CTS SDR. |
-
 ---
 
 ## PhHvacPipeInsulationQuality
@@ -32,14 +19,6 @@ Enumeration of allowable pipe material types.
 Enumeration of allowable pipe-mounting/fixing insulation-quality types.
 
 **Inherits from**: `enumerables.CustomEnum`
-
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-NONE"` | — |
-| `"2-MODERATE"` | — |
-| `"3-GOOD"` | — |
 
 ---
 

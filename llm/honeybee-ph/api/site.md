@@ -22,7 +22,7 @@ A set of 12 monthly climate values (temperature, radiation, etc.).
 
 | Property | Type | Description |
 |----------|------|-------------|
-| `values` | `List[float]` | — |
+| `values` | `List[float]` | The twelve values, January first, as a copy that refuses changes. |
 
 ---
 

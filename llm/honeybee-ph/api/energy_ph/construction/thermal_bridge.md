@@ -12,29 +12,6 @@ Classification of thermal bridge geometry types for PH certification.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `""` | — |
-| `"15-Ambient"` | Thermal bridge at ambient boundary. |
-| `"16-Perimeter"` | Thermal bridge at perimeter/slab edge. |
-| `"17-FS/BC"` | Thermal bridge at floor slab / boundary condition. |
-
 ---
 
 ## PhThermalBridge

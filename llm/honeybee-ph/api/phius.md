@@ -12,21 +12,6 @@ Phius building certification program type enumeration.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-Default"` | Default (unspecified) certification program. |
-| `"2-PHIUS 2015"` | — |
-| `"3-PHIUS 2018"` | — |
-| `"4-Italian"` | Italian certification standard. |
-| `"5-PHIUS 2018 CORE"` | — |
-| `"6-PHIUS 2018 ZERO"` | — |
-| `"7-PHIUS 2021 CORE"` | — |
-| `"8-PHIUS 2021 ZERO"` | — |
-| `"9-PHIUS 2024 CORE"` | — |
-| `"10-PHIUS 2024 ZERO"` | — |
-
 ---
 
 ## PhiusBuildingCategoryType
@@ -34,13 +19,6 @@ Phius building certification program type enumeration.
 Phius building category type enumeration.
 
 **Inherits from**: `enumerables.CustomEnum`
-
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-RESIDENTIAL BUILDING"` | — |
-| `"2-NON-RESIDENTIAL BUILDING"` | — |
 
 ---
 
@@ -50,18 +28,6 @@ Phius building use type enumeration.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-RESIDENTIAL"` | Residential use. |
-| `""` | — |
-| `""` | — |
-| `"4-OFFICE/ADMINISTRATIVE BUILDING"` | — |
-| `"5-SCHOOL"` | School use. |
-| `"6-OTHER"` | Other use type. |
-| `"7-UNDEFINED/UNFINISHED"` | Undefined or unfinished use type. |
-
 ---
 
 ## PhiusBuildingStatus
@@ -70,14 +36,6 @@ Phius building status enumeration.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-IN_PLANNING"` | Building is in the planning phase. |
-| `"2-UNDER_CONSTRUCTION"` | Building is under construction. |
-| `"3-COMPLETE"` | Building is complete. |
-
 ---
 
 ## PhiusBuildingType
@@ -85,14 +43,6 @@ Phius building status enumeration.
 Phius building type enumeration.
 
 **Inherits from**: `enumerables.CustomEnum`
-
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-NEW_CONSTRUCTION"` | New construction project. |
-| `"2-RETROFIT"` | Retrofit of an existing building. |
-| `"3-MIXED"` | Mixed new construction and retrofit. |
 
 ---
 

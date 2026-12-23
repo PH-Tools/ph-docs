@@ -26,14 +26,6 @@ Enumeration of hot water fixture effectiveness selections.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-STANDARD_FLOW"` | Standard-flow fixtures. |
-| `"2-LOW_FLOW"` | Low-flow (EPA WaterSense) fixtures (default). |
-| `"3-USER_DEFINED"` | The number given by ``fixture_effectiveness_value``. |
-
 ---
 
 ## PhHwUnitsOrFloors
@@ -41,13 +33,6 @@ Enumeration of hot water fixture effectiveness selections.
 Enumeration of the 'Count of units or floors' selection.
 
 **Inherits from**: `enumerables.CustomEnum`
-
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-PH_CASE"` | Use the PH case setting. |
-| `"2-USER_DEFINED"` | Each drawn Pipe Trunk carries its own count (default). |
 
 ---
 

@@ -12,15 +12,6 @@ Summer heat-recovery mode for the ventilation system.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-None"` | No summer heat recovery. |
-| `"2-Temperature Controlled"` | — |
-| `"3-Enthalpy Controlled"` | — |
-| `"4-Always"` | Heat recovery always on in summer. |
-
 ---
 
 ## PhWindExposureType
@@ -29,18 +20,6 @@ Wind exposure classification for infiltration calculations.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-SEVERAL_SIDES_EXPOSED_NO_SCREENING"` | Multiple exposed sides, no screening. |
-| `"2-SEVERAL_SIDES_EXPOSED_MODERATE_SCREENING"` | Multiple exposed sides, moderate screening. |
-| `"3-SEVERAL_SIDES_EXPOSED_HIGH_SCREENING"` | Multiple exposed sides, high screening. |
-| `"4-ONE_SIDE_EXPOSED_NO_SCREENING"` | One exposed side, no screening. |
-| `"5-ONE_SIDE_EXPOSED_MODERATE_SCREENING"` | One exposed side, moderate screening. |
-| `"6-USER_DEFINED"` | User-defined wind exposure coefficient. |
-| `"7-ONE_SIDE_EXPOSED_HIGH_SCREENING"` | One exposed side, high screening. |
-
 ---
 
 ## PhSummerVentilationExtractSystemControl
@@ -48,13 +27,6 @@ Wind exposure classification for infiltration calculations.
 Control mode for summer nighttime extract ventilation system.
 
 **Inherits from**: `enumerables.CustomEnum`
-
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-TEMPERATURE_CONTROLLED"` | Controlled by temperature setpoint. |
-| `"2-HUMIDITY_CONTROLLED"` | Controlled by humidity setpoint. |
 
 ---
 

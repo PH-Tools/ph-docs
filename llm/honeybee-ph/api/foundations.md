@@ -12,16 +12,6 @@ Classification of foundation types for PH certification.
 
 **Inherits from**: `enumerables.CustomEnum`
 
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-HEATED_BASEMENT"` | Fully conditioned basement. |
-| `"2-UNHEATED_BASEMENT"` | Unconditioned basement below thermal envelope. |
-| `"3-SLAB_ON_GRADE"` | Foundation slab directly on soil. |
-| `"4-VENTED_CRAWLSPACE"` | Ventilated crawlspace below floor. |
-| `"5-NONE"` | No foundation modeled. |
-
 ---
 
 ## PhSlabEdgeInsulationPosition
@@ -29,14 +19,6 @@ Classification of foundation types for PH certification.
 Position of perimeter slab edge insulation.
 
 **Inherits from**: `enumerables.CustomEnum`
-
-### Values
-
-| Value | Meaning |
-|-------|---------|
-| `"1-UNDEFINED"` | Undefined or not specified. |
-| `"2-HORIZONTAL"` | Horizontal insulation extending outward from slab edge. |
-| `"3-VERTICAL"` | Vertical insulation extending downward from slab edge. |
 
 ---
 
