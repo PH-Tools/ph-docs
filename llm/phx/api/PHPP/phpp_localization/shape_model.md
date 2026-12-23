@@ -748,6 +748,14 @@ No description available.
 
 ---
 
+## ElectricityDryerInputRow
+
+The clothes dryer rows. A gas dryer enters its gas use on a row of its own.
+
+**Inherits from**: `ElectricityInputRow`
+
+---
+
 ## ElectricityInputRows
 
 No description available.
@@ -773,6 +781,14 @@ No description available.
 ## ElectricityOtherDevices
 
 PHPP's 'Other devices' block.
+
+**Inherits from**: `BaseModel`
+
+---
+
+## ElectricitySIInputs
+
+Inputs that an IP edition calculates from its SI worksheet and not from the visible one.
 
 **Inherits from**: `BaseModel`
 

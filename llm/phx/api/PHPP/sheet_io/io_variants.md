@@ -101,20 +101,38 @@ Write a new assembly layer to the Variants worksheet.
 | `_assembly_name` | — | — |
 | `_assembly_num` | — | — |
 
+#### get_window_type_slots(_rows)
+
+Return the (ID letter, row number) of every slot in the Window Types input section, in order.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_rows` | — | — |
+
 #### write_window_type(_window_type_name, _window_type_num)
 
-Write a new Window Type name to the Variants worksheet.
+Write a Window Type name to one slot on the Variants worksheet, counting slots from 0.
 
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_window_type_name` | — | — |
 | `_window_type_num` | — | — |
 
+#### write_window_types(_window_type_names)
+
+Write each distinct Window Type name to its own slot on the Variants worksheet.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_window_type_names` | — | The names to write. Repeats are written once, and blank names are ignored. |
+
+#### get_window_type_phpp_ids()
+
+Return the PHPP ID of every Window Type now on the Variants worksheet, keyed by name.
+
 #### get_assembly_layer_phpp_ids()
 
 Return a list of the Variants PHPP-ids for all assembly layers.
-
-#### get_window_type_phpp_ids()
 
 #### get_variant_results_data(_num_variants)
 

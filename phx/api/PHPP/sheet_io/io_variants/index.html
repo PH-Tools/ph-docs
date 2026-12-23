@@ -374,8 +374,26 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_assembly_name</code></td><td>—</td><td>—</td></tr><tr><td><code>_assembly_num</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="get_window_type_slots_rows">get_window_type_slots(_rows)</h4>
+<p>Return the (ID letter, row number) of every slot in the Window Types input section, in order.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_rows</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="write_window_type_window_type_name-_window_type_num">write_window_type(_window_type_name, _window_type_num)</h4>
-<p>Write a new Window Type name to the Variants worksheet.</p>
+<p>Write a Window Type name to one slot on the Variants worksheet, counting slots from 0.</p>
 
 
 
@@ -397,9 +415,28 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_window_type_name</code></td><td>—</td><td>—</td></tr><tr><td><code>_window_type_num</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="write_window_types_window_type_names">write_window_types(_window_type_names)</h4>
+<p>Write each distinct Window Type name to its own slot on the Variants worksheet.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_window_type_names</code></td><td>—</td><td>The names to write. Repeats are written once, and blank names are ignored.</td></tr></tbody></table>
+<h4 id="get_window_type_phpp_ids">get_window_type_phpp_ids()</h4>
+<p>Return the PHPP ID of every Window Type now on the Variants worksheet, keyed by name.</p>
 <h4 id="get_assembly_layer_phpp_ids">get_assembly_layer_phpp_ids()</h4>
 <p>Return a list of the Variants PHPP-ids for all assembly layers.</p>
-<h4 id="get_window_type_phpp_ids">get_window_type_phpp_ids()</h4>
 <h4 id="get_variant_results_data_num_variants">get_variant_results_data(_num_variants)</h4>
 <p>Return the data from the Variants worksheet.</p>
 
