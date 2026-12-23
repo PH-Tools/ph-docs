@@ -88,7 +88,7 @@ Write the variant's weather-station data to the PHPP 'Climate' worksheet.
 
 #### check_project_constructions(phx_project)
 
-Refuse, before anything is written, a project with more Assemblies than the 'U-Values' worksheet holds.
+Refuse, before anything is written, a project in which a surface would get no U-value.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -286,7 +286,7 @@ Write out all of the Occupancy patterns to the "IHG non-res" Worksheet.
 
 #### activate_variant_assemblies()
 
-Remove all existing U-Value information and link assemblies to the Variants worksheet.
+Link the Assemblies to the Variants worksheet, in place of their own layers.
 
 #### activate_variant_windows()
 

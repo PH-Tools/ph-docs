@@ -56,9 +56,25 @@ Reads through the U-Values worksheet and finds each of the constructor 'start' (
 | `_row_start` | — | (int) default=1 |
 | `_row_end` | — | (int) default=1730 |
 
+#### get_constructor_phpp_id_by_row_num(_start_row)
+
+Return the PHPP ID ("01ud-Exterior Wall") of the constructor block that starts at '_start_row'.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_start_row` | — | — |
+
+#### get_constructor_phpp_id(_phx_construction)
+
+Return the PHPP ID of an Assembly written by 'write_constructor_blocks'.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_phx_construction` | — | — |
+
 #### get_constructor_phpp_id_by_name(_name, _row_start, _row_end, _use_cache)
 
-Returns the full PHPP-style value for the constructor with a specified name.
+Returns the full PHPP-style value for the first constructor with a specified name.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -69,7 +85,7 @@ Returns the full PHPP-style value for the constructor with a specified name.
 
 #### get_used_constructor_names()
 
-Return a list of the used construction names.
+Return a sorted list of the used construction names.
 
 #### get_constructor_r_si_type(_row_num)
 
@@ -182,14 +198,13 @@ Connect all the links to make the 'Variants' page drive the input values.
 |-----|------|-------------|
 | `_assembly_phpp_ids` | — | — |
 
-#### write_surface_resistance_selectors(_row_num, _assembly_name)
+#### write_surface_resistance_selectors(_row_num)
 
 Write the Rsi / Rse selectors for a single constructor block.
 
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_row_num` | — | — |
-| `_assembly_name` | — | — |
 
 #### get_all_envelope_assemblies()
 

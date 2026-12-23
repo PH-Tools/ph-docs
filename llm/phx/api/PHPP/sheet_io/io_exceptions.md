@@ -78,6 +78,21 @@ Raised when a project has more Assemblies than the PHPP 'U-Values' worksheet has
 
 ---
 
+## SurfaceAssemblyException
+
+Raised when a surface uses an Assembly that is not in the project, so it would get no U-value.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `surface_names` | — | — |
+| `msg` | — | — |
+
+---
+
 ## VentilatorCapacityException
 
 Raised when a project has more ventilators than a PHPP worksheet has rows for.

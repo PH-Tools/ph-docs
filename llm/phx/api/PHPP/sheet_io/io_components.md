@@ -72,7 +72,7 @@ Return the first empty row in the glazing input section.
 
 #### get_glazing_phpp_id_by_name(_name, _use_cache)
 
-Return the PHPP Glazing ID for the given name.
+Return the PHPP ID of the first glazing with this name in the entry section, or None if there is none.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -147,7 +147,7 @@ Return the first empty row in the frames input section.
 
 #### get_frame_phpp_id_by_name(_name, _row_start, _row_end, _use_cache)
 
-Return the PHPP ID of a Frame component by name.
+Return the PHPP ID of the first frame with this name.
 
 | Arg | Type | Description |
 |-----|------|-------------|
