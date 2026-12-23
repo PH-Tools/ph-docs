@@ -547,19 +547,23 @@ rows below the last row that has formulas; the last entry row is the one with
 formulas (152 window rows on a standard blank). A window whose host surface did
 not fit is left out too. <code>Windows</code> and <code>Shading</code> take their rows from one
 ordered list in <code>PHPPConnection</code>, never from names read back off the worksheet.
-A <code>Components</code> block ends above PHPP’s own entries (see below). A window whose
-frame or glazing did not fit there uses the row of a type with the same name and
-values, or is written without it, with a warning.</p>
+A <code>Components</code> block ends above PHPP’s own entries (see below). A window type
+that did not fit there uses the row of a type with the same name and values.</p>
 </li>
 <li>
 <p><strong>A project the workbook cannot hold at all is refused before the first write.</strong>
 <code>write_phx_project_to_phpp</code> runs its <code>check_project_*</code> steps first: more than
 one Foundation (<code>GroundExportError</code>), more Assemblies than <code>U-Values</code> has
-blocks (<code>UValuesCapacityException</code>), and more ventilators than <code>Components</code> or
-<code>Addl vent</code> has rows (<code>VentilatorCapacityException</code>). Assemblies are refused
+blocks (<code>UValuesCapacityException</code>), windows that would get no frame or glazing
+because <code>Components</code> has too few rows (<code>WindowTypeCapacityException</code>), and more
+ventilators than <code>Components</code> or <code>Addl vent</code> has rows
+(<code>VentilatorCapacityException</code>). Assemblies are refused
 rather than truncated because every surface that uses a missing one would lose
 its U-value. Ventilators are refused because PHPP counts the airflow of a room
-only through its unit, so the ventilation heat loss would be too low.
+only through its unit, so the ventilation heat loss would be too low. Window
+types are refused because a warning about a window with no frame is easy to miss.
+A type that no window uses, or that matches a type with a row, is not a reason to
+refuse.
 A check may only read; one that reads a formula cell must allow for it being an
 error before the climate is set.</p>
 </li>

@@ -94,6 +94,23 @@ Raised when a project has more ventilators than a PHPP worksheet has rows for.
 
 ---
 
+## WindowTypeCapacityException
+
+Raised when windows would be written without a frame or glazing, because the PHPP list is too short.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `required` | — | — |
+| `available` | — | — |
+| `without_row` | — | — |
+| `msg` | — | — |
+
+---
+
 ## PHPPDataMissingException
 
 Raised when a required PHPP field returns None.

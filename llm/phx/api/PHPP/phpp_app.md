@@ -102,6 +102,14 @@ Write all of the opaque constructions to the PHPP 'U-Values' worksheet.
 |-----|------|-------------|
 | `phx_project` | — | — |
 
+#### check_project_window_types(phx_project)
+
+Refuse, before anything is written, a project with windows that would get no frame or glazing.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `phx_project` | — | — |
+
 #### write_project_window_components(phx_project)
 
 Write all of the frame and glass constructions from a PhxProject to the PHPP 'Components' worksheet.
@@ -290,7 +298,7 @@ Set the ACH, Ventilation type to link to the Variants worksheet.
 
 #### activate_variant_additional_vent()
 
-Set the Ventilator, duct length and insulation to link to the Variants worksheet.
+Link the ventilator of the 'Additional Vent' unit to the Variants worksheet, if there is only one unit.
 
 #### calculate()
 

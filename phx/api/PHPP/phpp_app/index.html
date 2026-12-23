@@ -450,6 +450,24 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>phx_project</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="check_project_window_typesphx_project">check_project_window_types(phx_project)</h4>
+<p>Refuse, before anything is written, a project with windows that would get no frame or glazing.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>phx_project</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="write_project_window_componentsphx_project">write_project_window_components(phx_project)</h4>
 <p>Write all of the frame and glass constructions from a PhxProject to the PHPP ‘Components’ worksheet.</p>
 
@@ -852,7 +870,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <h4 id="activate_variant_ventilation">activate_variant_ventilation()</h4>
 <p>Set the ACH, Ventilation type to link to the Variants worksheet.</p>
 <h4 id="activate_variant_additional_vent">activate_variant_additional_vent()</h4>
-<p>Set the Ventilator, duct length and insulation to link to the Variants worksheet.</p>
+<p>Link the ventilator of the ‘Additional Vent’ unit to the Variants worksheet, if there is only one unit.</p>
 <h4 id="calculate">calculate()</h4>
 <p>Recalculate all the worksheets in the PHPP file.</p>
 <hr> </article> <footer class="site-footer"> <div class="site-footer__left"> <span>PH-TOOLS</span> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX">GitHub</a> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX/issues">Issues</a> </div> <div class="site-footer__right"> <span>docs.passivehousetools.com</span> </div> </footer> </div> </div>  </main>  <div class="modal-scrim" id="searchScrim" aria-hidden="true"> <div class="search-modal" role="dialog" aria-label="Search all PH-Tools docs" id="searchModal"> <div class="search-input-wrap"> <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <input class="search-input" id="searchInput" type="text" placeholder="Search all PH-Tools docs..." autocomplete="off" spellcheck="false"> <button class="esc" id="closeSearch">ESC</button> </div> <div class="search-results" id="searchResults"></div> <div class="search-footer" id="searchFooter" style="display:none;"> <div class="search-footer__kbds"> <span><span class="k">&uarr;&darr;</span> Navigate</span> <span><span class="k">&crarr;</span> Open</span> <span><span class="k">&#x2318;K</span> Toggle</span> </div> <div id="searchMeta"></div> </div> </div> </div> <script>

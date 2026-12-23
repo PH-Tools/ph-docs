@@ -210,7 +210,7 @@ Write VentDuctRow objects to the PHPP Additional Vent worksheet.
 
 #### activate_variants(variants_worksheet_name, vent_unit_range)
 
-Link the Vent unit to the Variants worksheet.
+Link the ventilation unit to the Variants worksheet, if there is only one unit.
 
 | Arg | Type | Description |
 |-----|------|-------------|

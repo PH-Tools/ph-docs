@@ -107,6 +107,14 @@ An Excel connection Facade / Interface.
 
 ### Methods
 
+#### forget_column_reads(_sheet_name)
+
+Read this sheet's columns from Excel again next time, because a user can have changed them by hand.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_sheet_name` | — | — |
+
 #### activate_new_workbook()
 
 Create a new blank workbook and set as the 'Active' book. Returns the new book.

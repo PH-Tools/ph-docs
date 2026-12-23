@@ -62,6 +62,10 @@ Return the last row of the glazing input section.
 |-----|------|-------------|
 | `_start_row` | — | — |
 
+#### measure_row_capacity()
+
+Return 'row_capacity' after locating the section again, because a user can add rows between two exports.
+
 #### find_first_empty_row()
 
 Return the first empty row in the glazing input section.
@@ -132,6 +136,10 @@ Return the last row of the Frames input section.
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_start_row` | — | — |
+
+#### measure_row_capacity()
+
+Return 'row_capacity' after locating the section again, because a user can add rows between two exports.
 
 #### find_first_empty_row()
 
