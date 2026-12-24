@@ -74,6 +74,18 @@ No description available.
 
 ### Methods
 
+#### *classmethod* order_pe_factors(v)
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `v` | — | — |
+
+#### *classmethod* order_co2_factors(v)
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `v` | — | — |
+
 #### set_standard_pe_factors(PH_CertificateCriteriaNum)
 
 Set the PE-Factors from the Standards-Library based on the PH_CertificateCriteria.
