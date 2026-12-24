@@ -540,7 +540,7 @@ cell of each block.</p>
 block by inserting rows (PHPP’s Tools workbook), so capacity is
 <code>last_entry_row - first_entry_row + 1</code> on the workbook actually open, never a
 constant. Locate both rows before the first write (a locator run after an
-overflowing write measures the damage), warn through <code>xl.output</code> with the
+overflowing write measures the damage), warn through <code>xl.warn</code> with the
 section, the count and the capacity, and truncate at the last entry row: rows
 past a block sit outside the workbook’s own <code>SUMIF</code> ranges and overwrite the
 labels below it. <code>sheet_io/_row_capacity.py::rows_that_fit</code> does the check for
@@ -578,6 +578,26 @@ A check may only read; one that reads a formula cell must allow for it being an
 error before the climate is set.</p>
 </li>
 </ol>
+<h3 id="messages-and-failures">Messages and failures</h3>
+<p>The export runs in its own process, so what the user must know crosses to the
+Grasshopper component as text on stdout.</p>
+<ul>
+<li><strong><code>xl.warn(text)</code></strong> is for anything the user must see: an entry left out, a choice
+PHPP cannot hold, a stale row. <code>xl.output(text)</code> is for progress (“Reading”,
+“Writing”). Without a <code>warn</code> function on <code>XLConnection</code>, warnings go to <code>output</code>.</li>
+<li><strong><code>hbjson_to_phpp.py</code> prints each warning as one marked line</strong>,
+<code>PHX-MESSAGE {"level": "warning", "text": "..."}</code>. Conversion warnings from Python
+<code>logging</code> take the same route. <code>PHX/_phpp_messages.py</code> writes and reads these lines.</li>
+<li><strong>A failed export exits with 1 and prints one <code>error</code> message.</strong> It says that nothing was
+written, or that the export stopped part-way and the workbook should be closed
+without saving. A traceback goes to stderr, except for PHX’s own refusals.</li>
+<li><strong><code>run.py</code> decides failure from the exit code only</strong>, and raises <code>PHPPExportError</code>
+with that message. Text on stderr is not a failure. It takes the code from
+<code>process.wait()</code>, because IronPython on macOS leaves <code>returncode</code> at <code>None</code>.
+On macOS this does not apply yet: the launcher returns before the export ends (issue #62, stage 2).</li>
+<li><strong><code>before_first_write</code></strong> of <code>write_phx_project_to_phpp</code> is called after the checks. The
+command line unprotects the worksheets there, so a refused workbook keeps its protection.</li>
+</ul>
 <h3 id="rows-left-by-an-earlier-longer-export">Rows left by an earlier, longer export</h3>
 <p>PHX writes over an open workbook, so a shorter second export leaves rows of the first one below
 its own, and PHPP still counts them. Every list writer checks the rows below the ones it wrote with

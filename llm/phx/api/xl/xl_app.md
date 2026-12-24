@@ -338,6 +338,14 @@ Used to set the output method. Default is None (silent).
 |-----|------|-------------|
 | `_input` | — | The string to output. |
 
+#### warn(_message)
+
+Report something the user must see, such as an entry that did not fit.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_message` | — | — |
+
 #### unprotect_all_sheets()
 
 Walk through all the sheets and unprotect them all.
