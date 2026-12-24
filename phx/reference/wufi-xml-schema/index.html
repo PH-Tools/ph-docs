@@ -561,11 +561,14 @@ graph LR
 <span class="line"><span>    ├── U_Value_Glazing [W/m²K]</span></span>
 <span class="line"><span>    ├── MeanEmissivity (glazing emissivity)</span></span>
 <span class="line"><span>    ├── g_Value / SHGC_Hemispherical (solar heat gain)</span></span>
-<span class="line"><span>    ├── U_Value_Frame [W/m²K] (overall frame U-value)</span></span>
+<span class="line"><span>    ├── U_Value_Frame [W/m²K] (overall frame U-value; can be blank)</span></span>
 <span class="line"><span>    ├── Frame_Width_{Left,Right,Top,Bottom} [m]</span></span>
 <span class="line"><span>    ├── Frame_Psi_{Left,Right,Top,Bottom} [W/mK] (install psi)</span></span>
 <span class="line"><span>    ├── Frame_U_{Left,Right,Top,Bottom} [W/m²K]</span></span>
 <span class="line"><span>    └── Glazing_Psi_{Left,Right,Top,Bottom} [W/mK] (spacer psi)</span></span></code></pre>
+<p>WUFI can leave out the <code>Right</code>, <code>Top</code> or <code>Bottom</code> element of a frame value when it is the same as the side before it.
+When <code>U_Value_Frame</code> is blank, the PHX importer keeps the side values and uses their mean as the overall frame U-value.
+It stops, and names the window type and the field, if a side is blank too.</p>
 <h4 id="solarprotectiontypes">SolarProtectionTypes</h4>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>SolarProtectionTypes</span></span>
 <span class="line"><span>└── SolarProtectionType</span></span>

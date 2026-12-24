@@ -32,6 +32,12 @@ An unheated (unconditioned) basement below the thermal envelope.
 
 **Inherits from**: `PhxFoundation`
 
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `floor_slab_area_m2` | — | Area of the basement floor slab [m2]. The ceiling area until a slab area is set. |
+
 ---
 
 ## PhxSlabOnGrade

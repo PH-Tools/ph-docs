@@ -957,6 +957,10 @@ Variant and Foundation identifier. A PHPP whose <code>Ground</code> layout is no
 them apply there. <code>H48</code> (phase shift) is never written.</p>
 <p>WUFI XML writes every foundation once, under <code>PH_Building</code> (no count limit is enforced). METr JSON writes them in <code>lFoundPH</code> on
 the heated zone; an attached zone’s <code>lFoundPH</code> is empty.</p>
+<p><code>PhxUnHeatedBasement</code> holds the slab area (<code>floor_slab_area_m2</code>) apart from the ceiling area (<code>floor_ceiling_area_m2</code>).
+WUFI XML and METr JSON write each to its own field, and the WUFI import reads both. Until a slab area is set it equals
+the ceiling area: Honeybee-PH has no slab area for an unheated basement. A blank slab area in a WUFI file stays blank;
+one with no element equals the ceiling area.</p>
 <p><strong>Program composition:</strong> HB stores loads and schedules separately. PHX pairs them: <code>PhxProgramVentilation</code> = <code>PhxLoadVentilation</code> + <code>PhxScheduleVentilation</code>.</p>
 <p><strong>HVAC disaggregation:</strong> HB uses high-level <code>IdealAirSystem</code>. PHX disaggregates into specific device types (ventilators, heaters, heat pumps, hot water tanks, piping) with usage profiles specifying coverage percentages.</p>
 <p><strong>Ventilation absence:</strong> A Honeybee Room with no PH ventilation system becomes
