@@ -28,7 +28,7 @@ WUFI-Passive plugin configuration for a variant.
 
 ## PhxVariant
 
-A single design variant within a PHX project.
+One building segment of a PHX project, as certified: not a design option.
 
 ### Properties
 
