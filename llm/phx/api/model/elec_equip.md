@@ -17,6 +17,7 @@ Base class for all PHX electrical equipment (dishwashers, laundry, lighting, etc
 | `reference_quantity` | — | The reference quantity used for energy-demand normalization. |
 | `reference_energy_norm` | — | The reference energy normalization standard for the device. |
 | `quantity` | — | The number of this device in the zone. |
+| `comment_or_display_name` | — | The comment, or the display name when the comment is blank, for targets with no device name field. |
 
 ### Methods
 
