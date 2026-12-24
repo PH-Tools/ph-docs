@@ -460,6 +460,16 @@ graph LR
 <span class="line"><span>        │       │   ├── DHW_Parameters (CoverageWithinSystem, Unit, Selection)</span></span>
 <span class="line"><span>        │       │   ├── Heating_Parameters (CoverageWithinSystem, Unit, Selection)</span></span>
 <span class="line"><span>        │       │   └── Cooling_Parameters (CoverageWithinSystem, Unit, Selection)</span></span>
+<span class="line"><span>        │       ├── (wood boilers only:)</span></span>
+<span class="line"><span>        │       │   └── PH_Parameters (EnergySourceBoilerType, MaximalBoilerPower,</span></span>
+<span class="line"><span>        │       │       UsefulHeatOutputBasicCycle — useful heat per basic cycle, kWh,</span></span>
+<span class="line"><span>        │       │       AveragePowerOutputHeatGenerator — kW,</span></span>
+<span class="line"><span>        │       │       PowerConsumptionStationarRun — stationary run, W, etc.)</span></span>
+<span class="line"><span>        │       ├── (district heat only:)</span></span>
+<span class="line"><span>        │       │   └── PH_Parameters (EnergyCarrierDistrictHeat — see below,</span></span>
+<span class="line"><span>        │       │       SolarFractionDistrictHSpaceHeating,</span></span>
+<span class="line"><span>        │       │       UtilizationFactorHeatTransferStation, AuxiliaryEnergy,</span></span>
+<span class="line"><span>        │       │       AuxiliaryEnergyDHW, InConditionedSpace)</span></span>
 <span class="line"><span>        │       ├── (user defined heaters only:)</span></span>
 <span class="line"><span>        │       │   └── PH_Parameters (PerformanceRatioHeatGenerator,</span></span>
 <span class="line"><span>        │       │       PrimaryEnergyFactor, CO2EmissionFactor, AnnualCoolingCOP,</span></span>
@@ -651,6 +661,37 @@ graph LR
 
 
 <table><thead><tr><th>HPType</th><th>Description</th><th>Key fields</th></tr></thead><tbody><tr><td>2</td><td>Combined</td><td>(minimal params)</td></tr><tr><td>3</td><td>Annual COP</td><td><code>AnnualCOP</code>, <code>TotalSystemPerformanceRatioHeatGenerator</code></td></tr><tr><td>4</td><td>Monthly (two-point)</td><td><code>RatedCOP1</code>, <code>RatedCOP2</code>, <code>AmbientTemperature1</code>, <code>AmbientTemperature2</code></td></tr><tr><td>5</td><td>Hot water only</td><td><code>AnnualCOP</code>, <code>HPWH_EF</code>, <code>TotalSystemPerformanceRatioHeatGenerator</code></td></tr></tbody></table>
+<p>District heat <code>EnergyCarrierDistrictHeat</code> codes (<code>PhxDistrictHeatEnergyCarrier</code>): 1 is none.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Fuel</th><th>70% cogeneration (CGS)</th><th>35% cogeneration (CGS)</th><th>Heating station (HS)</th></tr></thead><tbody><tr><td>Hard coal</td><td>2</td><td>3</td><td>4</td></tr><tr><td>Gas</td><td>5</td><td>6</td><td>7</td></tr><tr><td>Oil</td><td>8</td><td>9</td><td>10</td></tr></tbody></table>
 <h3 id="section-size-estimates-typical-large-multifamily-78000-lines">Section Size Estimates (typical large multifamily, ~78,000 lines)</h3>
 
 

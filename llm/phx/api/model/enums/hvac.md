@@ -23,6 +23,29 @@ Fuel type for combustion-based heating equipment.
 
 ---
 
+## PhxDistrictHeatEnergyCarrier
+
+Energy carrier of a district heat connection, by its number in WUFI-Passive.
+
+**Inherits from**: `Enum`
+
+### Values
+
+| Member | Value | Meaning |
+|--------|-------|---------|
+| `NONE` | `1` | No carrier. |
+| `HARD_COAL_CGS_70_PHC` | `2` | Hard coal, 70% cogeneration. |
+| `HARD_COAL_CGS_35_PHC` | `3` | Hard coal, 35% cogeneration. |
+| `HARD_COAL_HS_0_PHC` | `4` | Hard coal, heating station. |
+| `GAS_CGS_70_PHC` | `5` | Gas, 70% cogeneration. |
+| `GAS_CGS_35_PHC` | `6` | Gas, 35% cogeneration. |
+| `GAS_HS_0_PHC` | `7` | Gas, heating station. |
+| `OIL_CGS_70_PHC` | `8` | Oil, 70% cogeneration. |
+| `OIL_CGS_35_PHC` | `9` | Oil, 35% cogeneration. |
+| `OIL_HS_0_PHC` | `10` | Oil, heating station. |
+
+---
+
 ## SystemType
 
 Classification of mechanical system types in the energy model.

@@ -65,6 +65,8 @@ Performance parameters for a wood-fired boiler (log, pellet).
 | Property | Type | Description |
 |----------|------|-------------|
 | `fuel` | — | — |
+| `useful_heat_output` | — | — |
+| `avg_power_output` | — | — |
 
 ---
 
@@ -86,7 +88,7 @@ A wood-fired boiler (log or pellet) for space heating and/or DHW.
 
 ## PhxHeaterDistrictHeatParams
 
-Parameters for a district heat connection (no additional fields beyond base).
+Parameters for a district heat connection. The base's 'solar_fraction' is its space heating's.
 
 **Inherits from**: `_base.PhxMechanicalDeviceParams`
 
