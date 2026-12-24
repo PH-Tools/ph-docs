@@ -173,11 +173,63 @@ Copy URL
 <p>PHX (Passive House Exchange) is an in-memory intermediate representation of Passive House building data. Models are created from source formats (HBJSON, WUFI XML) and consumed by exporters (WUFI XML, PHPP, PPP, METr JSON). PHX models are never serialized directly.</p>
 <hr>
 <h2 id="object-graph">Object Graph</h2>
+<div class="mermaid" data-pagefind-ignore="">
+graph TD
+    P["Project"]:::project
+
+    P -->|"0..* in each library"| LIB
+    P -->|"1"| PD["Project Data"]:::meta
+    P -->|"0..*"| V["Variant"]:::variant
+
+    V -->|"1 of each"| SITE["Site&#x3C;br/>Phius and PHI&#x3C;br/>Certification"]:::meta
+    V -->|"1"| B["Building"]:::env
+    V -->|"0..*"| M["Mechanical System&#x3C;br/>Collection"]:::mech
+
+    B -->|"0..*"| C["Component"]:::env
+    B -->|"0..*"| Z["Zone"]:::env
+    C -->|"0..*"| AP["Aperture"]:::env
+    Z -->|"0..*"| SP["Space"]:::env
+    M -->|"0..*"| D["Device"]:::mech
+
+    subgraph LIB[" "]
+        A["Assembly"]:::lib
+        W["Window Type"]:::lib
+        S["Shade Type"]:::lib
+        U["Utilization Pattern"]:::lib
+    end
+
+    C -.->|"1"| A
+    AP -.->|"1"| W
+    W -.->|"0..1"| S
+    SP -.->|"3"| U
+    SP -.->|"0..1 ventilator"| D
+
+    classDef project fill:#2d3748,color:#e2e8f0,stroke:#4a5568,font-weight:bold
+    classDef meta fill:#edf2f7,color:#2d3748,stroke:#a0aec0
+    classDef lib fill:#fefcbf,color:#744210,stroke:#d69e2e
+    classDef variant fill:#bee3f8,color:#2a4365,stroke:#3182ce,stroke-width:2px,font-weight:bold
+    classDef env fill:#c6f6d5,color:#22543d,stroke:#48bb78
+    classDef mech fill:#fed7e2,color:#702459,stroke:#ed64a6
+</div>
+<p>Solid lines show ownership. Dashed lines show references to an object owned elsewhere in the graph. The
+label counts the objects at the arrowhead: <code>0..*</code> is a list or dictionary, which can be empty, and <code>0..1</code> is a
+reference that can be unset.</p>
+<ul>
+<li>A Space refers to three Utilization Patterns through its Programs: ventilation, occupancy and lighting. The
+Project has a separate library for each.</li>
+<li>An object with nothing assigned holds a default that is in no library: the Assembly of a shading Component, or
+the lighting pattern of a Space with no lighting data.</li>
+<li>A new Variant starts with one Mechanical System Collection.</li>
+</ul>
+<p>Left out for readability: the parts of each library type, Aperture Elements and polygons, everything in a Zone
+except its Spaces, everything in a Mechanical System Collection except its Devices, and the references by ID number
+to Zones (from Components, Apertures and Zone Coverage) and from ducts to ventilators. The tree below has the owned
+objects with their classes and field names.</p>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>PhxProject</span></span>
 <span class="line"><span>├── assembly_types: dict[str, PhxConstructionOpaque]</span></span>
 <span class="line"><span>│   └── layers: list[PhxLayer]</span></span>
 <span class="line"><span>│       ├── material: PhxMaterial</span></span>
-<span class="line"><span>│       └── divisions: PhxLayerDivisionGrid (optional, for composite layers)</span></span>
+<span class="line"><span>│       └── divisions: PhxLayerDivisionGrid (no cells unless the layer is composite)</span></span>
 <span class="line"><span>│           └── cells: list[PhxLayerDivisionCell]</span></span>
 <span class="line"><span>├── window_types: dict[str, PhxConstructionWindow]</span></span>
 <span class="line"><span>│   ├── frame_top/right/bottom/left: PhxWindowFrameElement</span></span>
@@ -193,6 +245,7 @@ Copy URL
 <span class="line"><span>│   ├── designer: ProjectData_Agent</span></span>
 <span class="line"><span>│   └── project_date: PhxProjectDate</span></span>
 <span class="line"><span>└── variants: list[PhxVariant]</span></span>
+<span class="line"><span>    ├── plugin: WufiPlugin (optional)</span></span>
 <span class="line"><span>    ├── building: PhxBuilding</span></span>
 <span class="line"><span>    │   ├── _components: list[PhxComponentOpaque]</span></span>
 <span class="line"><span>    │   │   ├── assembly → PhxConstructionOpaque (ref by identifier)</span></span>
@@ -202,7 +255,8 @@ Copy URL
 <span class="line"><span>    │   │       ├── window_type → PhxConstructionWindow (ref by identifier)</span></span>
 <span class="line"><span>    │   │       └── elements: list[PhxApertureElement]</span></span>
 <span class="line"><span>    │   │           ├── polygon: PhxPolygonRectangular | PhxPolygon | None</span></span>
-<span class="line"><span>    │   │           └── shading_dimensions: PhxApertureShadingDimensions</span></span>
+<span class="line"><span>    │   │           ├── shading_dimensions: PhxApertureShadingDimensions</span></span>
+<span class="line"><span>    │   │           └── install_psi: PhxApertureElementPsiInstall (optional)</span></span>
 <span class="line"><span>    │   └── zones: list[PhxZone]</span></span>
 <span class="line"><span>    │       ├── spaces: list[PhxSpace]</span></span>
 <span class="line"><span>    │       │   ├── ventilation: PhxProgramVentilation (load + schedule)</span></span>
@@ -211,11 +265,12 @@ Copy URL
 <span class="line"><span>    │       ├── _thermal_bridges: dict[str, PhxComponentThermalBridge]</span></span>
 <span class="line"><span>    │       ├── elec_equipment_collection: PhxElectricDeviceCollection</span></span>
 <span class="line"><span>    │       │   └── _devices: dict[str, PhxElectricalDevice subclass]</span></span>
-<span class="line"><span>    │       └── exhaust_ventilator_collection: PhxExhaustVentilatorCollection</span></span>
+<span class="line"><span>    │       ├── exhaust_ventilator_collection: PhxExhaustVentilatorCollection</span></span>
+<span class="line"><span>    │       └── process_loads: list[PhxProcessLoad]</span></span>
 <span class="line"><span>    ├── site: PhxSite</span></span>
 <span class="line"><span>    │   ├── location: PhxLocation</span></span>
 <span class="line"><span>    │   ├── climate: PhxClimate</span></span>
-<span class="line"><span>    │   │   └── peak_heating/cooling: PhxClimatePeakLoad</span></span>
+<span class="line"><span>    │   │   └── peak_heating_1/_2, peak_cooling_1/_2: PhxClimatePeakLoad</span></span>
 <span class="line"><span>    │   ├── ground: PhxGround</span></span>
 <span class="line"><span>    │   ├── phpp_codes: PhxPHPPCodes</span></span>
 <span class="line"><span>    │   └── energy_factors: PhxSiteEnergyFactors</span></span>
@@ -233,15 +288,19 @@ Copy URL
 <span class="line"><span>    ├── phi_cert: PhxPhiCertification</span></span>
 <span class="line"><span>    │   └── phi_certification_settings: PhxPhiCertificationSettings</span></span>
 <span class="line"><span>    └── _mech_collections: list[PhxMechanicalSystemCollection]</span></span>
+<span class="line"><span>        ├── zone_coverage: PhxZoneCoverage</span></span>
 <span class="line"><span>        ├── _devices: dict[str, AnyMechDevice]</span></span>
 <span class="line"><span>        │   (PhxDeviceVentilator, PhxHeater*, PhxHeatPump*, PhxHotWaterTank)</span></span>
+<span class="line"><span>        ├── _distribution_hw_recirculation_params: PhxRecirculationParameters</span></span>
 <span class="line"><span>        ├── _distribution_piping_trunks: dict[str, PhxPipeTrunk]</span></span>
+<span class="line"><span>        │   ├── pipe_element: PhxPipeElement</span></span>
 <span class="line"><span>        │   └── branches: list[PhxPipeBranch]</span></span>
+<span class="line"><span>        │       ├── pipe_element: PhxPipeElement</span></span>
 <span class="line"><span>        │       └── fixtures: list[PhxPipeElement]</span></span>
-<span class="line"><span>        │           └── segments: dict[str, PhxPipeSegment]</span></span>
+<span class="line"><span>        │           └── _segments: dict[str, PhxPipeSegment]</span></span>
 <span class="line"><span>        ├── _distribution_piping_recirc: dict[str, PhxPipeElement]</span></span>
-<span class="line"><span>        ├── _distribution_ducting: dict[str, PhxDuctElement]</span></span>
-<span class="line"><span>        │   └── segments: dict[str, PhxDuctSegment]</span></span>
+<span class="line"><span>        ├── _distribution_ducting: dict[tuple[int, str], PhxDuctElement]</span></span>
+<span class="line"><span>        │   └── _segments: dict[str, PhxDuctSegment]</span></span>
 <span class="line"><span>        ├── supportive_devices: PhxSupportiveDeviceCollection</span></span>
 <span class="line"><span>        │   └── _devices: dict[str, PhxSupportiveDevice]</span></span>
 <span class="line"><span>        └── renewable_devices: PhxRenewableDeviceCollection</span></span>
