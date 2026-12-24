@@ -735,10 +735,11 @@ independently-computed expectation catches it.</p>
 </ul>
 </li>
 <li>
-<p><strong>Schema functions</strong> (<code>ppp_schemas.py</code>) return <code>list[PppSection]</code> and cover: meta, EBF, surfaces, thermal bridges, windows, shading, ventilation, U-values, user components, and overbuilt sections. The module also defines slot-limit constants (<code>MAX_SURFACES=100</code>, <code>MAX_WINDOWS=152</code>, etc.) and cross-reference map type aliases (<code>AssemblyMap</code>, <code>GlazingMap</code>, <code>FrameMap</code>, <code>SurfaceIndexMap</code>).</p>
+<p><strong>Schema functions</strong> (<code>ppp_schemas.py</code>) return <code>list[PppSection]</code> and cover: meta, EBF, surfaces, thermal bridges, windows, shading, ventilation, U-values, user components, and overbuilt sections. The module also defines the row count of each table (<code>MAX_SURFACES=100</code>, <code>MAX_WINDOWS=152</code>, etc.) and cross-reference map type aliases (<code>AssemblyMap</code>, <code>GlazingMap</code>, <code>FrameMap</code>, <code>SurfaceIndexMap</code>).</p>
 </li>
 <li>
-<p><strong>Builder</strong> (<code>ppp_builder.py</code>): <code>build_ppp_file(project: PhxProject) -> PppFile</code> builds four cross-reference maps (assembly, glazing, frame, surface-index) mapping identifiers to PPP slot indices, then calls each schema function in sequence to produce the <code>PppFile</code>.</p>
+<p><strong>Builder</strong> (<code>ppp_builder.py</code>): <code>build_ppp_file(project: PhxProject) -> PppFile</code> builds four cross-reference maps (assembly, glazing, frame, surface-index) mapping identifiers to PPP slot indices, checks that the model fits, then calls each schema function in sequence to produce the <code>PppFile</code>.</p>
+<p>A PPP table has a fixed number of rows. A model with too many items is refused with one <code>PppCapacityError</code>, which names every table that does not fit, before any section is built. The usable limits are 99 surfaces, 99 Thermal Bridges and 151 windows (the end marker takes the last name of these three tables), 17 Assemblies, 99 glazing types and 99 frame types. All of the Project’s Assemblies are written, so all of them count. <code>hbjson_to_ppp.py</code> ends with exit code 1 and only this message on stderr, and <code>PHX/run.py</code> raises it to the Grasshopper component.</p>
 </li>
 <li>
 <p><strong>File writer</strong> (<code>ppp_txt_to_file.py</code>): <code>write_ppp_file(_filepath, _ppp_file)</code> writes UTF-16LE encoded text with no BOM.</p>

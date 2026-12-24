@@ -1364,7 +1364,16 @@ authored, because it is honeybee-ph’s default, so PHX reads that pair as “no
 
 
 
-<table><thead><tr><th>Field Key</th><th>Label (<code>locator_string</code>)</th><th>Locator Col</th><th>Input Col</th><th>Row Offset</th><th>Unit</th><th>Options</th></tr></thead><tbody><tr><td><code>vent_type</code></td><td>Type of ventilation</td><td>I</td><td>K</td><td></td><td></td><td>From <code>sys_type</code>: <code>1</code> = “1-Balanced PH ventilation with HR”, <code>2</code> = “2-Extract air unit”, <code>3</code> = “3-Only window ventilation”. One type for the whole workbook: if the ventilators differ, balanced is written with a warning</td></tr><tr><td><code>wind_coeff_e</code></td><td>Wind protection coefficient, e</td><td>I</td><td>J</td><td></td><td></td><td></td></tr><tr><td><code>wind_coeff_f</code></td><td>Wind protection coefficient, f</td><td>I</td><td>J</td><td></td><td></td><td></td></tr><tr><td><code>airtightness_n50</code></td><td>Air change rate from pressurisation test</td><td>I</td><td>M</td><td></td><td></td><td></td></tr><tr><td><code>airtightness_Vn50</code></td><td>Net air volume for pressurisation test</td><td>I</td><td>M</td><td></td><td>M3</td><td></td></tr><tr><td><code>multi_unit_on</code></td><td>’Addl vent’ worksheet</td><td>I</td><td>K</td><td></td><td></td><td></td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field Key</th><th>Label (<code>locator_string</code>)</th><th>Locator Col</th><th>Input Col</th><th>Row Offset</th><th>Unit</th><th>Options</th></tr></thead><tbody><tr><td><code>vent_type</code></td><td>Type of ventilation</td><td>I</td><td>K</td><td></td><td></td><td>From <code>sys_type</code>: <code>1</code> = “1-Balanced PH ventilation with HR”, <code>2</code> = “2-Extract air unit”, <code>3</code> = “3-Only window ventilation”. One type for the whole workbook: if the ventilators differ, balanced is written with a warning</td></tr><tr><td><code>wind_protection_class</code></td><td>Wind protection coefficient, e</td><td>I</td><td>K</td><td></td><td></td><td><code>0.1</code> = “1-No protection”, <code>0.07</code> = “2-Moderate protection”, <code>0.04</code> = “3-High protection”, from the screening level of the wind exposure. PHPP only has the “several sides exposed” classes: “one side exposed” gets the class of the same screening level and “user defined” gets class 1, both with a warning</td></tr><tr><td><code>wind_coeff_e</code></td><td>Wind protection coefficient, e</td><td>I</td><td>N</td><td></td><td></td><td>PHPP 9 only, in place of the class: the coefficient itself</td></tr><tr><td><code>wind_coeff_f</code></td><td>Wind protection coefficient, f</td><td>I</td><td>N</td><td></td><td></td><td>PHPP 9 only. PHPP 10 fixes it at 15</td></tr><tr><td><code>airtightness_n50</code></td><td>Air change rate from pressurisation test</td><td>I</td><td>M</td><td></td><td></td><td></td></tr><tr><td><code>airtightness_Vn50</code></td><td>Net air volume for pressurisation test</td><td>I</td><td>M</td><td></td><td>M3</td><td></td></tr><tr><td><code>multi_unit_on</code></td><td>’Addl vent’ worksheet</td><td>I</td><td>K</td><td></td><td></td><td></td></tr></tbody></table>
 <p><strong>Configuration:</strong></p>
 <ul>
 <li><code>variants_col</code>: <code>D</code></li>

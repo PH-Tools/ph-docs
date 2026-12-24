@@ -26,7 +26,8 @@ General building-level data used by both PHI and Phius certification paths.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| `wind_coefficient_e` | — | Wind pressure coefficient E, used for calculating infiltration due to wind pressure. |
+| `wind_protection_class` | — | The "several sides exposed" type that PHPP and PPP are given for this building's exposure. |
+| `wind_coefficient_e` | — | Wind pressure coefficient E of the wind protection class, used for infiltration due to wind pressure. |
 
 ### Methods
 
