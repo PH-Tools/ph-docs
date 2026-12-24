@@ -72,6 +72,14 @@ Return True if the PHX PHI Certification Version and the PHPP Version match.
 |-----|------|-------------|
 | `_phx_variant` | — | — |
 
+#### check_project_variants(phx_project)
+
+Refuse, before anything is written, a project with more than one Variant.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `phx_project` | — | — |
+
 #### write_certification_config(phx_project)
 
 | Arg | Type | Description |

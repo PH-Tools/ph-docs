@@ -559,13 +559,15 @@ activated, an Assembly past the last slot is not linked and keeps its own layers
 <li>
 <p><strong>A project the workbook cannot hold at all is refused before the first write.</strong>
 <code>write_phx_project_to_phpp</code> runs its <code>check_project_*</code> steps first: more than
-one Foundation, or one whose type or values PHPP cannot use, such as a heated
+one Variant (<code>SeveralVariantsException</code>), more than one Foundation, or one whose type or values PHPP cannot use, such as a heated
 basement with no wall below grade (<code>GroundExportError</code>), more Assemblies than <code>U-Values</code> has
 blocks (<code>UValuesCapacityException</code>), a surface whose Assembly is not in the project
 (<code>SurfaceAssemblyException</code>), windows that would get no frame or glazing
 because <code>Components</code> has too few rows (<code>WindowTypeCapacityException</code>), and more
 ventilators than <code>Components</code> or <code>Addl vent</code> has rows
-(<code>VentilatorCapacityException</code>). Assemblies are refused
+(<code>VentilatorCapacityException</code>). Several Variants are refused because a PHPP
+describes one building: its lists would hold every Variant, and single cells such as
+the treated floor area only the last one. Assemblies are refused
 rather than truncated because every surface that uses a missing one would lose
 its U-value. Ventilators are refused because PHPP counts the airflow of a room
 only through its unit, so the ventilation heat loss would be too low. Window

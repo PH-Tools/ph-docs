@@ -126,6 +126,21 @@ Raised when windows would be written without a frame or glazing, because the PHP
 
 ---
 
+## SeveralVariantsException
+
+Raised when a project has more than one Variant: a PHPP describes one building.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `variant_names` | — | — |
+| `msg` | — | — |
+
+---
+
 ## PHPPDataMissingException
 
 Raised when a required PHPP field returns None.
