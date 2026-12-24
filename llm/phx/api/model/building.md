@@ -41,6 +41,14 @@ Add a new PhxComponentThermalBridge (or list of Bridges) to the PhxZone.
 
 Clear all of the PhxComponentThermalBridge objects from the PhxZone.
 
+#### space_floor_area_fraction(_space)
+
+Return a Space's share (0-1) of the total weighted floor area (iCFA/TFA) of the Zone's Spaces.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_space` | — | — |
+
 #### merge_thermal_bridges()
 
 Merge together all the Thermal Bridges in the Zone if they have the same 'unique_key' attribute.

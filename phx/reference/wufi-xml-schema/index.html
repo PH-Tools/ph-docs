@@ -335,10 +335,11 @@ graph LR
 <span class="line"><span>│       ├── Name, IdentNrUtilizationPattern</span></span>
 <span class="line"><span>│       ├── ChoiceActivityPersons</span></span>
 <span class="line"><span>│       ├── NumberOccupants</span></span>
-<span class="line"><span>│       └── FloorAreaUtilizationZone [m²]</span></span>
+<span class="line"><span>│       └── FloorAreaUtilizationZone [m²] (weighted: iCFA/TFA)</span></span>
 <span class="line"><span>├── LoadsLightingsPH (lighting loads per space)</span></span>
 <span class="line"><span>│   └── LoadsLighting</span></span>
 <span class="line"><span>│       ├── Name, RoomCategory</span></span>
+<span class="line"><span>│       ├── FractionTreatedFloorArea (the Space's share of the zone's weighted floor area, 0-1)</span></span>
 <span class="line"><span>│       ├── InstalledLightingPower [W/m²]</span></span>
 <span class="line"><span>│       └── LightingFullLoadHours [hrs/yr]</span></span>
 <span class="line"><span>├── GrossVolume_Selection, GrossVolume [m³]</span></span>
