@@ -346,6 +346,14 @@ Report something the user must see, such as an entry that did not fit.
 |-----|------|-------------|
 | `_message` | — | — |
 
+#### get_workbook_file()
+
+Return the file of the workbook, or None if it was never saved or is open from a web address.
+
+#### has_unsaved_changes()
+
+Return True if Excel would ask to save the workbook. A recalculation alone is enough for that.
+
 #### unprotect_all_sheets()
 
 Walk through all the sheets and unprotect them all.

@@ -114,7 +114,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
         <button aria-expanded="false"><span class="num">05</span>API Reference<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
         <ul class="children"><li><a class="" href="/phx/api/conversion/">conversion</a></li><li><a class="" href="/phx/api/hbjson_to_metr_json/">hbjson_to_metr_json</a></li><li><a class="" href="/phx/api/hbjson_to_phpp/">hbjson_to_phpp</a></li><li><a class="" href="/phx/api/hbjson_to_ppp/">hbjson_to_ppp</a></li><li><a class="" href="/phx/api/hbjson_to_wufi_xml/">hbjson_to_wufi_xml</a></li><li><a class="" href="/phx/api/run/">run</a></li><li class="group">
         <button aria-expanded="false">PHPP<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
-        <ul class="children"><li><a class="" href="/phx/api/PHPP/phpp_app/">phpp_app</a></li><li class="group">
+        <ul class="children"><li><a class="" href="/phx/api/PHPP/phpp_app/">phpp_app</a></li><li><a class="" href="/phx/api/PHPP/workbook_copy/">workbook_copy</a></li><li class="group">
         <button aria-expanded="false">phpp_localization<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
         <ul class="children"><li><a class="" href="/phx/api/PHPP/phpp_localization/load/">load</a></li><li><a class="" href="/phx/api/PHPP/phpp_localization/shape_model/">shape_model</a></li></ul>
       </li><li class="group">
@@ -603,6 +603,12 @@ an <code>error</code> message, if the window does not start the export within 60
 window. An export that starts after the launcher gave up stops before it does anything.</li>
 <li><strong><code>before_first_write</code></strong> of <code>write_phx_project_to_phpp</code> is called after the checks. The
 command line unprotects the worksheets there, so a refused workbook keeps its protection.</li>
+<li><strong>The workbook file is copied first.</strong> Before the first write, the command line copies the
+saved file beside itself, as <code>&#x3C;name> (before PHX export &#x3C;date> &#x3C;time>).xlsx</code>, and reports it as a
+<code>remark</code> message (<code>PHPP/workbook_copy.py</code>). It keeps the newest three copies of each
+workbook, never deletes a copy that somebody has edited, and never overwrites a file. The message adds that unsaved changes are not in the copy when Excel reports
+any; a recalculation alone counts as one, so it is not a warning. If there is no file to copy, the export goes on with a warning. <code>--no-copy</code>
+turns this off.</li>
 </ul>
 <h3 id="rows-left-by-an-earlier-longer-export">Rows left by an earlier, longer export</h3>
 <p>PHX writes over an open workbook, so a shorter second export leaves rows of the first one below

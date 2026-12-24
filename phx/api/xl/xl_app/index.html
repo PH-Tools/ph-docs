@@ -114,7 +114,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
         <button aria-expanded="true"><span class="num">05</span>API Reference<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
         <ul class="children"><li><a class="" href="/phx/api/conversion/">conversion</a></li><li><a class="" href="/phx/api/hbjson_to_metr_json/">hbjson_to_metr_json</a></li><li><a class="" href="/phx/api/hbjson_to_phpp/">hbjson_to_phpp</a></li><li><a class="" href="/phx/api/hbjson_to_ppp/">hbjson_to_ppp</a></li><li><a class="" href="/phx/api/hbjson_to_wufi_xml/">hbjson_to_wufi_xml</a></li><li><a class="" href="/phx/api/run/">run</a></li><li class="group">
         <button aria-expanded="false">PHPP<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
-        <ul class="children"><li><a class="" href="/phx/api/PHPP/phpp_app/">phpp_app</a></li><li class="group">
+        <ul class="children"><li><a class="" href="/phx/api/PHPP/phpp_app/">phpp_app</a></li><li><a class="" href="/phx/api/PHPP/workbook_copy/">workbook_copy</a></li><li class="group">
         <button aria-expanded="false">phpp_localization<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m3 2 4 3-4 3" /></svg></button>
         <ul class="children"><li><a class="" href="/phx/api/PHPP/phpp_localization/load/">load</a></li><li><a class="" href="/phx/api/PHPP/phpp_localization/shape_model/">shape_model</a></li></ul>
       </li><li class="group">
@@ -908,6 +908,10 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_message</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="get_workbook_file">get_workbook_file()</h4>
+<p>Return the file of the workbook, or None if it was never saved or is open from a web address.</p>
+<h4 id="has_unsaved_changes">has_unsaved_changes()</h4>
+<p>Return True if Excel would ask to save the workbook. A recalculation alone is enough for that.</p>
 <h4 id="unprotect_all_sheets">unprotect_all_sheets()</h4>
 <p>Walk through all the sheets and unprotect them all.</p>
 <h4 id="write_xl_item_xl_item-_transpose">write_xl_item(_xl_item, _transpose)</h4>

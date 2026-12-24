@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T04:50:32Z",
+  "generated": "2026-12-24T05:07:38Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -564,6 +564,12 @@
           "title": "phpp_app",
           "path": "/phx/api/PHPP/phpp_app/",
           "raw_path": "/llm/phx/api/PHPP/phpp_app.md",
+          "section": "PHPP"
+        },
+        {
+          "title": "workbook_copy",
+          "path": "/phx/api/PHPP/workbook_copy/",
+          "raw_path": "/llm/phx/api/PHPP/workbook_copy.md",
           "section": "PHPP"
         },
         {
