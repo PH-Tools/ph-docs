@@ -483,6 +483,7 @@ the writer, taken from the target’s own saves (<code>context/METR.md</code> §
 </li>
 <li>
 <p><strong>Localization</strong> (<code>phpp_localization/</code>) provides shape-file JSON that maps logical field names to cell addresses for a given PHPP version. Currently ships with <strong>English-only</strong> shape files for PHPP v9 (9.6A, 9.7IP) and v10 (10.3, 10.4A, 10.4IP, 10.6, 10.6IP). The version detection code recognizes German (DE) and Spanish (ES) worksheet names for navigation, but no DE/ES shape files are provided.</p>
+<p>The <code>unit</code> of a field is the unit PHPP calculates with, which is not always the one on its label. PHPP 9.7 IP labels the four psi-install cells on <code>Windows</code> BTU/hr.ft°F but uses them as W/(mK), so PHX writes W/(mK) there and warns.</p>
 <p>PHX carries version-specific PHI certification enums because the PHPP 9 and 10 drop-down keys differ. The PHPP 10 builder <code>set_phx_phpp10_settings</code> deliberately leaves building category, occupancy type, and EnerPHit type on their PHPP 9 enum members; the PHPP 10 localization options accept those retained keys.</p>
 </li>
 <li>
@@ -552,7 +553,8 @@ formulas (152 window rows on a standard blank). A window whose host surface did
 not fit is left out too. <code>Windows</code> and <code>Shading</code> take their rows from one
 ordered list in <code>PHPPConnection</code>, never from names read back off the worksheet.
 A <code>Components</code> block ends above PHPP’s own entries (see below). A window type
-that did not fit there uses the row of a type with the same name and values.
+that did not fit there uses the row of a type with the same name and values. The psi
+average on that row is weighted with the edge lengths of every type that uses it.
 <code>Variants</code> has 26 Assembly slots and 26 window type slots. When Variants are
 activated, an Assembly past the last slot is not linked and keeps its own layers.</p>
 </li>
