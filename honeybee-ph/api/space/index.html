@@ -563,12 +563,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-
-
-
-
-
-<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>avg_ceiling_height</code></td><td><code>float</code></td><td>Average clear ceiling height in the same coordinate units as the Space geometry. Default: 2.5.</td></tr><tr><td><code>floor</code></td><td><code>SpaceFloor</code></td><td>The floor level for this volume.</td></tr><tr><td><code>geometry</code></td><td><code>List[LBFace3D]</code></td><td>The enclosing 3D face geometry.</td></tr></tbody></table>
+<table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>avg_ceiling_height</code></td><td><code>float</code></td><td>Average clear ceiling height in the same coordinate units as the Space geometry. Default: 2.5.</td></tr><tr><td><code>floor</code></td><td><code>SpaceFloor</code></td><td>The floor level for this volume.</td></tr></tbody></table>
 <h3 id="properties-2">Properties</h3>
 
 
@@ -620,7 +615,12 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>net_volume</code></td><td><code>float</code></td><td>The Interior Net Volume (Vn50).</td></tr><tr><td><code>weighted_floor_area</code></td><td><code>float</code></td><td>The total floor area of all floor segments in the Volume, weighted by any reduction factors (iFCA, TFA)</td></tr><tr><td><code>floor_area</code></td><td><code>float</code></td><td>The total floor area of all floor segments in the Volume, UN-weighted by any reduction factors (iFCA, TFA)</td></tr><tr><td><code>net_floor_area</code></td><td><code>float</code></td><td>The total net floor area of all floor segments in the Volume</td></tr><tr><td><code>weighted_net_floor_area</code></td><td><code>float</code></td><td>The total net floor area of all floor segments in the Volume, weighted by any reduction factors (iFCA, TFA)</td></tr><tr><td><code>reference_points</code></td><td>—</td><td>Returns the Volume’s FloorSegment reference points (center).</td></tr><tr><td><code>floor_segment_surfaces</code></td><td><code>List[Optional[LBFace3D]]</code></td><td>—</td></tr><tr><td><code>floor_segments</code></td><td><code>List[SpaceFloorSegment]</code></td><td>—</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>geometry</code></td><td><code>List[LBFace3D]</code></td><td>The enclosing 3D face geometry, as an editable list. Loaded faces are built on the first read.</td></tr><tr><td><code>net_volume</code></td><td><code>float</code></td><td>The Interior Net Volume (Vn50).</td></tr><tr><td><code>weighted_floor_area</code></td><td><code>float</code></td><td>The total floor area of all floor segments in the Volume, weighted by any reduction factors (iFCA, TFA)</td></tr><tr><td><code>floor_area</code></td><td><code>float</code></td><td>The total floor area of all floor segments in the Volume, UN-weighted by any reduction factors (iFCA, TFA)</td></tr><tr><td><code>net_floor_area</code></td><td><code>float</code></td><td>The total net floor area of all floor segments in the Volume</td></tr><tr><td><code>weighted_net_floor_area</code></td><td><code>float</code></td><td>The total net floor area of all floor segments in the Volume, weighted by any reduction factors (iFCA, TFA)</td></tr><tr><td><code>reference_points</code></td><td>—</td><td>Returns the Volume’s FloorSegment reference points (center).</td></tr><tr><td><code>floor_segment_surfaces</code></td><td><code>List[Optional[LBFace3D]]</code></td><td>—</td></tr><tr><td><code>floor_segments</code></td><td><code>List[SpaceFloorSegment]</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-2">Methods</h3>
 <h4 id="clear_volume_geometry">clear_volume_geometry()</h4>
 <p>Delete all the geometry from the SpaceVolume.</p>

@@ -203,12 +203,12 @@ A 3D volume within a PH Space, defined by a floor and ceiling height.
 |-----------|------|-------------|
 | `avg_ceiling_height` | `float` | Average clear ceiling height in the same coordinate units as the Space geometry. Default: 2.5. |
 | `floor` | `SpaceFloor` | The floor level for this volume. |
-| `geometry` | `List[LBFace3D]` | The enclosing 3D face geometry. |
 
 ### Properties
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `geometry` | `List[LBFace3D]` | The enclosing 3D face geometry, as an editable list. Loaded faces are built on the first read. |
 | `net_volume` | `float` | The Interior Net Volume (Vn50). |
 | `weighted_floor_area` | `float` | The total floor area of all floor segments in the Volume, weighted by any reduction factors (iFCA, TFA) |
 | `floor_area` | `float` | The total floor area of all floor segments in the Volume, UN-weighted by any reduction factors (iFCA, TFA) |
