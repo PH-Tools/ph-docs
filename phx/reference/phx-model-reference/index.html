@@ -762,7 +762,8 @@ first three such Spaces, each with its old host and both segments, and counts th
 <p>PHX makes no shading between segments on its own. <code>shade_between_segments</code> adds the
 exterior faces of every other segment, certified or not, to each Variant, which is right
 for parts of one site and wrong for versions of one building. The Honeybee
-model’s orphaned shades reach every Variant, as always.</p>
+model’s orphaned shades and shade meshes reach every Variant, as always. Shades and
+meshes with one display name become one shading Component.</p>
 <p>Call <code>PhxVariant.ventilation_assignment_issues()</code> to collect every invalid
 Space and duct reference, or <code>assert_ventilation_assignments_ready()</code> to raise
 one aggregate <code>VentilationAssignmentError</code>. Project-level exporters run the
@@ -1056,7 +1057,7 @@ for the file-oriented CLI workflows:</p>
 <li><code>create_hvac.py</code> — HVAC device conversion</li>
 <li><code>create_schedules.py</code> — schedule conversion</li>
 <li><code>create_elec_equip.py</code> — electrical equipment conversion</li>
-<li><code>create_shades.py</code> — orphaned shade and optional inter-Segment shading conversion</li>
+<li><code>create_shades.py</code> — orphaned shade, shade mesh and optional inter-Segment shading conversion</li>
 <li><code>create_shw_devices.py</code> — service hot water device conversion</li>
 <li><code>create_foundations.py</code> — foundation/ground conversion</li>
 <li><code>cleanup.py</code>, <code>cleanup_merge_faces.py</code> — post-conversion cleanup (vertex welding, face merging, component grouping)</li>
