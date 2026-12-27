@@ -30,7 +30,7 @@ Base Class for any types which return a value, cast to the right type.
 
 #### *classmethod* validate(v)
 
-_input: Dict[str, Any] | None | float
+_input: Dict[str, Any] | str
 
 | Arg | Type | Description |
 |-----|------|-------------|
