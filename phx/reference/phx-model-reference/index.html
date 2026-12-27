@@ -815,6 +815,9 @@ its peak design occupancy (<code>NumberOccupants</code> / <code>lPersZ[].nOcc</c
 <code>res_occupant_quantity > 0</code> (residential cases or files read from WUFI-Passive XML), both
 writers take <code>res_occupant_quantity</code> truncated to a whole number, as before. WUFI-Passive
 holds the value as an integer.</p>
+<p><code>PhxZone.process_loads</code> reads the same pre-merge Rooms, so a Room with no PH-Spaces still
+contributes its electric equipment and Process loads. The Rooms hosting PH-Spaces come first,
+in Space order, then the Rooms with none.</p>
 <p><code>PhxScheduleLighting.full_load_lighting_hours</code> is an equivalent-full-load-hours (EFLH) value:
 the schedule’s annual operating-window hours multiplied by its relative utilization factor,
 clamped to 0-8760. It is not merely the operating window. This follows the Phius non-residential
