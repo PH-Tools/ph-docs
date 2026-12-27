@@ -165,6 +165,9 @@ new files correctly.</p>
 <table><thead><tr><th>Format</th><th>Written by</th><th>In the file</th></tr></thead><tbody><tr><td>1</td><td>Honeybee-PH 1.x</td><td>No <code>format_version</code>. Building Segments are in <code>bldg_segments</code>.</td></tr><tr><td>2</td><td>Honeybee-PH 2.x</td><td><code>format_version: 2</code> in the Model’s <code>ph</code> and <code>ph_hvac</code> properties. Building Segments are in <code>building_segments</code>.</td></tr></tbody></table>
 <p>Honeybee-PH 2.x reads both formats and always writes format 2. The Python property is
 still <code>model.properties.ph.bldg_segments</code>.</p>
+<p>Inside an HB Model, a Shade or Face whose <code>ph</code> and <code>ph_hvac</code> properties hold only default
+values writes neither dict, so both keys can be absent from its <code>properties</code>. A non-zero
+<code>id_num</code> is still written, in <code>ph</code>. Every Aperture still needs its <code>ph</code> dict.</p>
 <h2 id="saved-by-a-newer-version-of-honeybee-ph">”Saved by a newer version of Honeybee-PH”</h2>
 <p>The file uses a later format than the installed version knows. Nothing was loaded and the
 file is not damaged. Update, then load it again:</p>
