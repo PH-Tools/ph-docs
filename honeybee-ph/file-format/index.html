@@ -167,7 +167,8 @@ new files correctly.</p>
 still <code>model.properties.ph.bldg_segments</code>.</p>
 <p>Inside an HB Model, a Shade or Face whose <code>ph</code> and <code>ph_hvac</code> properties hold only default
 values writes neither dict, so both keys can be absent from its <code>properties</code>. A non-zero
-<code>id_num</code> is still written, in <code>ph</code>. Every Aperture still needs its <code>ph</code> dict.</p>
+<code>id_num</code> is still written, in <code>ph</code>. An Aperture always writes its <code>ph</code> dict,
+because versions up to 2.0.7 cannot load an HB Room’s Aperture without it.</p>
 <h2 id="saved-by-a-newer-version-of-honeybee-ph">”Saved by a newer version of Honeybee-PH”</h2>
 <p>The file uses a later format than the installed version knows. Nothing was loaded and the
 file is not damaged. Update, then load it again:</p>
