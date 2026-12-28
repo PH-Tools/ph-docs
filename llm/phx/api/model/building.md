@@ -145,11 +145,11 @@ Returns the total net roof area of all the opaque components in the building.
 
 #### get_total_wall_aperture_area()
 
-Returns the total window area of all the opaque components in the building.
+Returns the total area of the windows in the building's above grade walls.
 
 #### get_total_roof_aperture_area()
 
-Returns the total skylight area of all the opaque components in the building.
+Returns the total area of the skylights in the building's roofs.
 
 #### get_total_gross_envelope_area()
 
@@ -157,7 +157,7 @@ Returns the total gross envelope area of envelope opaque components (excluding i
 
 #### scale_all_wall_aperture_components(_scale_factor)
 
-Scale all the wall-aperture component's polygons by a given factor.
+Scale the windows in the above grade walls by a given factor, and no skylight.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -165,7 +165,7 @@ Scale all the wall-aperture component's polygons by a given factor.
 
 #### scale_all_roof_aperture_components(_scale_factor)
 
-Scale all the roof-aperture component's polygons by a given factor.
+Scale the skylights in the roofs by a given factor, and no wall window.
 
 | Arg | Type | Description |
 |-----|------|-------------|

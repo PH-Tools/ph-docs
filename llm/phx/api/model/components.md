@@ -40,6 +40,7 @@ An opaque building-envelope surface (wall, roof, or floor).
 | `is_inner_partition` | — | True if this component separates the same thermal zone on both sides (idIC == idEC > 0). |
 | `aperture_ids` | — | Return a Set of all the Aperture-id numbers found in the Component's Aperture group. |
 | `aperture_elements` | — | Return a list of all the Aperture Elements found in the Component's Aperture group. |
+| `hosted_aperture_elements` | — | Return the Aperture Elements which are in this Component. |
 
 ### Methods
 
@@ -97,7 +98,7 @@ Return the total Gross area of the Component, apertures included.
 
 #### get_total_aperture_area()
 
-Return the total Gross aperture area of the Component.
+Return the total Gross area of the Aperture Elements which are in the Component.
 
 #### get_total_net_component_area()
 
