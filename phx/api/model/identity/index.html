@@ -332,6 +332,14 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <h4 id="snapshot">snapshot()</h4>
 <p>Return a deterministic diagnostic view of allocated identities.</p>
 <hr>
+<h2 id="identitycontext">IdentityContext</h2>
+<p>The allocator and owner that numbered an object, kept so that its later parts can join them.</p>
+<h3 id="methods-2">Methods</h3>
+<h4 id="classmethod-current"><em>classmethod</em> current()</h4>
+<p>Return the context which is active now.</p>
+<h4 id="entered">entered()</h4>
+<p>Number new objects in this context. A context without an allocator leaves the active one in place.</p>
+<hr>
 <h2 id="identityowningproject">IdentityOwningProject</h2>
 <p>Structural contract for projects that retain their construction allocator.</p>
 <p><strong>Inherits from</strong>: <code>Protocol</code></p>

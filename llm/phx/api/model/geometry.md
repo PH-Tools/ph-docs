@@ -217,7 +217,7 @@ Register the polygon of an opaque Component (e.g., a door) which sits inside thi
 
 #### set_vertex(_phx_vertix, index)
 
-Set a vertex at a specific index.
+Set a vertex at a specific index, and forget the kept area and center.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -275,7 +275,7 @@ A rectangular polygon with named corner vertices and edge accessors.
 
 #### set_vertex(_phx_vertix, index)
 
-Set a vertex at a specific index.
+Set a vertex at a specific index, and forget the kept center.
 
 | Arg | Type | Description |
 |-----|------|-------------|

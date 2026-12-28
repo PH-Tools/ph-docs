@@ -110,6 +110,22 @@ Return a deterministic diagnostic view of allocated identities.
 
 ---
 
+## IdentityContext
+
+The allocator and owner that numbered an object, kept so that its later parts can join them.
+
+### Methods
+
+#### *classmethod* current()
+
+Return the context which is active now.
+
+#### entered()
+
+Number new objects in this context. A context without an allocator leaves the active one in place.
+
+---
+
 ## IdentityOwningProject
 
 Structural contract for projects that retain their construction allocator.
