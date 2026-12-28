@@ -637,6 +637,9 @@ above them. PHX never writes to or clears them. Above them, only the unbroken ru
 straight below PHX’s rows is stale, so entries a user keeps below an empty row are safe.</li>
 <li><strong>An empty list still counts.</strong> With <code>clear_stale=True</code> it clears the section. With <code>False</code> it does
 not touch the worksheet at all (<code>Components</code> still reads and warns).</li>
+<li><strong>Hot water pipes are in columns, not rows.</strong> <code>io_hot_water.py</code> does the same for the columns after the
+pipes it wrote, and always looks, because PHPP goes on counting the heat losses of a pipe left there.
+It clears the length, diameter and insulation. The other inputs hold a formula or a default.</li>
 <li><strong>A row that is written again can keep old cells</strong> if its row class leaves some out. Only
 <code>VentDuctRow</code> does, so <code>clear_stale=True</code> clears those duct rows before they are written.</li>
 </ul>

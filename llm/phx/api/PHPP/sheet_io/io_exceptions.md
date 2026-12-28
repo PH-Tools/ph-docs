@@ -48,6 +48,14 @@ Raised when a value cannot be read from a PHPP worksheet cell.
 
 ---
 
+## PipeHeaderNotFoundException
+
+Raised when the 'DHW+Distribution' worksheet has no header for the branch or the circulation pipes.
+
+**Inherits from**: `Exception`
+
+---
+
 ## ResolveComponentIDException
 
 Raised when a component's PHPP ID cannot be built because its ID cell is empty.

@@ -21,6 +21,7 @@ The Recirculation Piping Section Group
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `pipe_shape` | — | The locations of the inputs in this section. |
 | `header_row` | — | — |
 
 ### Methods
@@ -49,6 +50,7 @@ The Branch Piping Section Group
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `pipe_shape` | — | The locations of the inputs in this section. |
 | `header_row` | — | — |
 
 ### Methods

@@ -240,6 +240,10 @@ Scale the polygon in-place about its centroid by the given factor.
 |-----|------|-------------|
 | `_scale_factor` | — | The scale multiplier. Default: 1.0. |
 
+#### calculate_width_and_height()
+
+Return the width and height of the polygon, as seen from straight in front of it.
+
 #### perimeter_length()
 
 Calculate the total perimeter length of the polygon.

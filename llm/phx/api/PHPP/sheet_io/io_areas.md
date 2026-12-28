@@ -88,6 +88,14 @@ Return the PHPP-Style id ("1-NorthRoofSurface", ...) when given the surface name
 | `_name` | — | — |
 | `_use_cache` | — | — |
 
+#### get_phpp_ids_in_row_order(_names)
+
+Return the PHPP ID ("1-NorthRoofSurface", ...) of each surface, from the first entry row down.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_names` | — | — |
+
 #### get_all_construction_names()
 
 Return a set of all the construction names used in the Areas worksheet.
