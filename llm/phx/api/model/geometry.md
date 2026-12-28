@@ -170,6 +170,24 @@ Create a PhxLineSegment from a length value along the X-axis.
 
 ---
 
+## OpeningFit
+
+Where an opening is in the plane of a surface, the best place for it first.
+
+**Inherits from**: `IntEnum`
+
+### Values
+
+| Member | Value | Meaning |
+|--------|-------|---------|
+| `INSIDE` | `0` | — |
+| `IN_GAP` | `1` | — |
+| `BESIDE` | `2` | — |
+| `SURROUNDED` | `3` | — |
+| `APART` | `4` | — |
+
+---
+
 ## PhxPolygon
 
 A 3D polygon surface defined by 3 or more coplanar vertices.
@@ -179,7 +197,7 @@ A 3D polygon surface defined by 3 or more coplanar vertices.
 | Property | Type | Description |
 |----------|------|-------------|
 | `area` | — | The polygon area, lazily computed from vertices using the shoelace formula. |
-| `component_area` | — | The area this polygon gives its Component: its own, less any opaque children's. |
+| `component_area` | — | The area this polygon gives its Component: its own, less any opaque children's, windows included. |
 | `center` | — | The polygon centroid, lazily computed as the average of all vertex positions. |
 | `display_name` | — | The polygon's display name, falling back to its numeric ID if unset. |
 | `vertices` | — | The ordered list of vertices defining this polygon's boundary. |
@@ -214,6 +232,14 @@ Register the polygon of an opaque Component (e.g., a door) which sits inside thi
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_child` | — | The child polygon. Its area is no longer part of this one's Component. |
+
+#### fit_of_opening(_opening)
+
+Return how well an opening fits this surface, or None if it is not in its plane or faces another way.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_opening` | — | — |
 
 #### set_vertex(_phx_vertix, index)
 
