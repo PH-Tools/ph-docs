@@ -493,7 +493,9 @@ graph LR
 <span class="line"><span>            │   ├── TemperatureRoom_WR</span></span>
 <span class="line"><span>            │   ├── DesignFlowTemperature_WR (WUFI-Passive calculates a blank as 60 °C)</span></span>
 <span class="line"><span>            │   ├── DailyRunningHoursCirculation_WR (blank: no circulation loss, with a warning)</span></span>
-<span class="line"><span>            │   ├── LengthCirculationPipes_WR, HeatLossCoefficient_WR</span></span>
+<span class="line"><span>            │   ├── LengthCirculationPipes_WR</span></span>
+<span class="line"><span>            │   ├── HeatLossCoefficient_WR (PHX import: kept within 1e-4 W/mK, at most about 1.97 with a warning;</span></span>
+<span class="line"><span>            │   │   a blank is read as 0)</span></span>
 <span class="line"><span>            │   ├── LengthIndividualPipes_WR, ExteriorPipeDiameter_WR</span></span>
 <span class="line"><span>            │   └── Truncs > Trunc</span></span>
 <span class="line"><span>            │       ├── Name, IdentNr, PipingLength, PipeMaterial, PipingDiameter</span></span>
