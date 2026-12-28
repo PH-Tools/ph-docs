@@ -197,6 +197,7 @@ A 3D polygon surface defined by 3 or more coplanar vertices.
 | Property | Type | Description |
 |----------|------|-------------|
 | `area` | — | The polygon area, lazily computed from vertices using the shoelace formula. |
+| `gap_opening_areas` | — | The area of each window which fills a gap in the outline, by polygon ID, as it was when it was added. |
 | `component_area` | — | The area this polygon gives its Component: its own, less any opaque children's, windows included. |
 | `center` | — | The polygon centroid, lazily computed as the average of all vertex positions. |
 | `display_name` | — | The polygon's display name, falling back to its numeric ID if unset. |
@@ -232,6 +233,18 @@ Register the polygon of an opaque Component (e.g., a door) which sits inside thi
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_child` | — | The child polygon. Its area is no longer part of this one's Component. |
+
+#### add_gap_opening(_opening)
+
+Record a window which fills a gap in the outline, with the corners that it has now.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_opening` | — | — |
+
+#### fill_gaps()
+
+Join the outline with the windows which fill gaps in it, and return the IDs of these windows.
 
 #### fit_of_opening(_opening)
 
