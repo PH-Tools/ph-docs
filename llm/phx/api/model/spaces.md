@@ -14,6 +14,7 @@ A single ventilation space (room) within a PHX zone.
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `load_row_quantity` | — | The number of rooms in the person and lighting rows of WUFI-Passive and METr, which have no quantity field. |
 | `peak_occupancy` | — | Returns the peak occupancy for the space (Num. of people). |
 | `has_ventilation_airflow` | — | Returns True if the space has ventilation airflow. |
 
