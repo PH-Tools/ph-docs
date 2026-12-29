@@ -174,6 +174,28 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <hr>
 <h2 id="vent_utilperiods">Vent_UtilPeriods</h2>
 <p>Collection of four ventilation operating periods at descending speed levels.</p>
+<h3 id="properties">Properties</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>values</code></td><td>—</td><td>The speeds and then the hours of the four periods, from high to minimum.</td></tr><tr><td><code>exported_values</code></td><td>—</td><td>The speeds and the hours as WUFI XML and METr JSON write them.</td></tr></tbody></table>
 <h3 id="methods">Methods</h3>
 <h4 id="force_max_hours_max_hours-_tol">force_max_hours(_max_hours, _tol)</h4>
 <p>Round the periods and give high speed the rest, so that together they are the maximum hours.</p>
@@ -201,6 +223,23 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <hr>
 <h2 id="phxscheduleventilation">PhxScheduleVentilation</h2>
 <p>Fresh-air ventilation utilization schedule with multi-speed operating periods.</p>
+<h3 id="properties-1">Properties</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>exported_values</code></td><td>—</td><td>The operating days, weeks, speeds and hours as WUFI XML and METr JSON write them.</td></tr></tbody></table>
 <h3 id="methods-1">Methods</h3>
 <h4 id="force_max_utilization_hours_max_hours-_tol">force_max_utilization_hours(_max_hours, _tol)</h4>
 <p>Round the periods and give high speed the rest. See ‘Vent_UtilPeriods.force_max_hours’.</p>
