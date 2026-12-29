@@ -26,11 +26,11 @@ Fresh-air ventilation utilization schedule with multi-speed operating periods.
 
 #### force_max_utilization_hours(_max_hours, _tol)
 
-Clamp total daily operating hours to a maximum by adjusting the high-speed period.
+Round the periods and give high speed the rest, so that together they are the maximum hours.
 
 | Arg | Type | Description |
 |-----|------|-------------|
-| `_max_hours` | — | Maximum allowed total daily hours. Default: 24.0. |
+| `_max_hours` | — | Total daily hours of the four periods. Default: 24.0. |
 | `_tol` | — | Rounding precision (decimal places). Default: 2. |
 
 ---
