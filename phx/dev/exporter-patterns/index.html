@@ -279,6 +279,8 @@ at the annual level:</p>
 <code>0.313927</code> carry the same annual utilization. Ventilation follows the same PH-style-versus-HB-style
 branching pattern but uses its existing four-part Honeybee fallback because ventilation needs
 daily operating periods rather than a single annual mean.</p>
+<p>A Honeybee <code>ScheduleFixedInterval</code> never has PH periods, so it always takes the fallback. PHX reads it
+at its own timestep. Hours that its values do not cover get the schedule’s <code>placeholder_value</code>.</p>
 <p>Lighting full-load hours are then calculated as the lighting schedule’s annual operating-window
 hours multiplied by its relative utilization factor. This is EFLH (the sum of hourly load
 fractions), not the raw window. The convention comes from the 2021 Phius non-residential loads
