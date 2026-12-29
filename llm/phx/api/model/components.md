@@ -200,7 +200,7 @@ A transparent building-envelope component (window or door) with one or more sash
 | `install_depth` | — | Return the installation depth of the Aperture. |
 | `average_shading_d_reveal` | — | The average shading 'reveal' distance of the Aperture's Elements from the glass. |
 | `default_monthly_shading_correction_factor` | — | Return the default monthly shading correction factor. |
-| `shade_type_id_num` | — | Return the ID-Number of the Component Construction's Shade-Type, or -1 if None. |
+| `shade_type_id_num` | — | Return the ID-Number of the Aperture's Shade-Type (its own, or else its Window-Type's), or -1 if None. |
 | `window_type_id_num` | — | ID number of the assigned window construction type. |
 | `polygons` | — | Collected polygons from all child elements that have geometry assigned. |
 | `polygon_ids` | — | Return a Set of all the Polygon-id numbers found in the Component's Polygon group. |
