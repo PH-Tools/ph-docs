@@ -269,18 +269,19 @@ Keep PPP independent unless it gains a concrete numeric-reference contract.</p>
 <p><code>from_HBJSON/create_schedules.py</code> supports both schedule representations that occur in source
 models. When a schedule has explicit Passive House <code>daily_operating_periods</code>, PHX preserves the
 PH-style start/end windows, operating days, and relative utilization factor. When those periods
-are absent, PHX derives an HB-style fallback from the Honeybee hourly schedule instead of
+are absent, PHX derives an HB-style fallback from the Honeybee schedule instead of
 exporting an all-zero utilization factor.</p>
 <p>For occupancy and lighting, the fallback is a <code>0 / 24 / 365</code> pattern whose relative utilization
-factor is the annual mean of the hourly Honeybee values. The two representations are equivalent
+factor is the annual mean of the Honeybee values. The two representations are equivalent
 at the annual level:</p>
 <pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>annual utilization = operating-window hours / 8760 * relative utilization factor</span></span></code></pre>
 <p>Thus a PH-style <code>7-18</code>, 250-day pattern at factor <code>1.0</code> and a <code>0-24</code>, 365-day pattern at factor
 <code>0.313927</code> carry the same annual utilization. Ventilation follows the same PH-style-versus-HB-style
 branching pattern but uses its existing four-part Honeybee fallback because ventilation needs
 daily operating periods rather than a single annual mean.</p>
-<p>A Honeybee <code>ScheduleFixedInterval</code> never has PH periods, so it always takes the fallback. PHX reads it
-at its own timestep. Hours that its values do not cover get the schedule’s <code>placeholder_value</code>.</p>
+<p>The fallback reads a schedule at the timestep that shows each of its changes, so a change at 08:30 counts
+from 08:30. A Honeybee <code>ScheduleFixedInterval</code> never has PH periods, so it always takes the fallback.
+Hours that its values do not cover get the schedule’s <code>placeholder_value</code>.</p>
 <p>Lighting full-load hours are then calculated as the lighting schedule’s annual operating-window
 hours multiplied by its relative utilization factor. This is EFLH (the sum of hourly load
 fractions), not the raw window. The convention comes from the 2021 Phius non-residential loads
