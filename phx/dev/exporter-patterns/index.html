@@ -283,7 +283,9 @@ daily operating periods rather than a single annual mean.</p>
 from 08:30. A Honeybee <code>ScheduleFixedInterval</code> never has PH periods, so it always takes the fallback.
 Hours that its values do not cover get the schedule’s <code>placeholder_value</code>.</p>
 <p>The hours of the four ventilation periods are rounded to 0.01 h, the precision of the exports, and high speed gets
-the rest of the 24 h. If the rounding leaves nothing for high speed, the longest period gives up the excess.</p>
+the rest of the 24 h. If the rounding leaves nothing for high speed, the longest period gives up the excess.
+A PH-style schedule on a certified Room whose standard, basic and minimum periods are more than 24 h (plus a tolerance
+of 0.001 h) is refused before conversion (<code>create_schedules.check_ph_style_ventilation_hours</code>).</p>
 <p>Lighting full-load hours are then calculated as the lighting schedule’s annual operating-window
 hours multiplied by its relative utilization factor. This is EFLH (the sum of hourly load
 fractions), not the raw window. The convention comes from the 2021 Phius non-residential loads
