@@ -6,6 +6,24 @@ Controller Class for the PHPP Windows worksheet.
 
 ---
 
+## WindowInRow
+
+The window that an entry row holds, as far as the worksheet shows it.
+
+**Inherits from**: `NamedTuple`
+
+### Methods
+
+#### is_same_window(_other)
+
+Return True if a later export has the same window here. In doubt, return False.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_other` | — | — |
+
+---
+
 ## Windows
 
 IO Controller Class for PHPP "Windows" worksheet.
@@ -85,6 +103,14 @@ Write a list of WindowRow objects to the Windows worksheet.
 | Arg | Type | Description |
 |-----|------|-------------|
 | `_window_rows` | — | — |
+
+#### get_windows_in_rows(_row_count)
+
+Return the window in each entry row, or None for an empty row.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_row_count` | — | — |
 
 #### get_all_window_names()
 

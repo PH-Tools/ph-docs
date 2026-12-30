@@ -171,8 +171,66 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <hr>
 <h2 id="shadingrow">ShadingRow</h2>
 <p>Model class for a single Window’s Shading entry row.</p>
+<h3 id="properties">Properties</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>values</code></td><td>—</td><td>The value of each input PHX writes, by its field name in the shape file. None if the model has none.</td></tr></tbody></table>
 <h3 id="methods">Methods</h3>
-<h4 id="create_xl_items_sheet_name-_row_num">create_xl_items(_sheet_name, _row_num)</h4>
+<h4 id="classmethod-from_aperture_element_shape-_element"><em>classmethod</em> from_aperture_element(_shape, _element)</h4>
+<p>Create the row of a window. Its installation depth is the reveal, if none is authored.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_shape</code></td><td>—</td><td>—</td></tr><tr><td><code>_element</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="reveal_from_earlier_export_cells">reveal_from_earlier_export(_cells)</h4>
+<p>Return the reveal fields, if the cells hold the reveal that is now left out. PHX wrote them, not the user.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_cells</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="create_xl_items_sheet_name-_row_num-_leave">create_xl_items(_sheet_name, _row_num, _leave)</h4>
 <p>Returns a list of the XL Items to write for this Surface Entry</p>
 
 
@@ -194,7 +252,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_sheet_name</code></td><td>—</td><td>(str) The name of the worksheet to write to.</td></tr><tr><td><code>_row_num</code></td><td>—</td><td>(int) The row number to build the XlItems for</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_sheet_name</code></td><td>—</td><td>(str) The name of the worksheet to write to.</td></tr><tr><td><code>_row_num</code></td><td>—</td><td>(int) The row number to build the XlItems for</td></tr><tr><td><code>_leave</code></td><td>—</td><td>(Collection[str]) The fields whose cells must stay as they are.</td></tr></tbody></table>
 <hr> </article> <footer class="site-footer"> <div class="site-footer__left"> <span>PH-TOOLS</span> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX">GitHub</a> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX/issues">Issues</a> </div> <div class="site-footer__right"> <span>docs.passivehousetools.com</span> </div> </footer> </div> </div>  </main>  <div class="modal-scrim" id="searchScrim" aria-hidden="true"> <div class="search-modal" role="dialog" aria-label="Search all PH-Tools docs" id="searchModal"> <div class="search-input-wrap"> <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <input class="search-input" id="searchInput" type="text" placeholder="Search all PH-Tools docs..." autocomplete="off" spellcheck="false"> <button class="esc" id="closeSearch">ESC</button> </div> <div class="search-results" id="searchResults"></div> <div class="search-footer" id="searchFooter" style="display:none;"> <div class="search-footer__kbds"> <span><span class="k">&uarr;&darr;</span> Navigate</span> <span><span class="k">&crarr;</span> Open</span> <span><span class="k">&#x2318;K</span> Toggle</span> </div> <div id="searchMeta"></div> </div> </div> </div> <script>
 (function () {
   // ---------- Modal open / close ----------

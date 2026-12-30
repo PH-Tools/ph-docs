@@ -169,6 +169,29 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <p>Controller Class for the PHPP Windows worksheet.</p>
 <p><strong>Source</strong>: <code>PHX/io_windows.py</code></p>
 <hr>
+<h2 id="windowinrow">WindowInRow</h2>
+<p>The window that an entry row holds, as far as the worksheet shows it.</p>
+<p><strong>Inherits from</strong>: <code>NamedTuple</code></p>
+<h3 id="methods">Methods</h3>
+<h4 id="is_same_window_other">is_same_window(_other)</h4>
+<p>Return True if a later export has the same window here. In doubt, return False.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_other</code></td><td>—</td><td>—</td></tr></tbody></table>
+<hr>
 <h2 id="windows">Windows</h2>
 <p>IO Controller Class for PHPP “Windows” worksheet.</p>
 <h3 id="attributes">Attributes</h3>
@@ -250,7 +273,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>header_row</code></td><td>—</td><td>The row number for the Window entry ‘Header’.</td></tr><tr><td><code>first_entry_row</code></td><td>—</td><td>Return the starting row for the window data entry block.</td></tr><tr><td><code>last_entry_row</code></td><td>—</td><td>Return the last usable row of the window data entry block.</td></tr><tr><td><code>row_capacity</code></td><td>—</td><td>Return the number of window rows on the open worksheet, including rows the user added.</td></tr><tr><td><code>entry_range_start</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_range_end</code></td><td>—</td><td>—</td></tr><tr><td><code>entry_range</code></td><td>—</td><td>Return the range for the window data entry block.</td></tr><tr><td><code>windows_row_numbers</code></td><td>—</td><td>Return a list of all the window row numbers.</td></tr><tr><td><code>used_window_row_numbers</code></td><td>—</td><td>—</td></tr></tbody></table>
-<h3 id="methods">Methods</h3>
+<h3 id="methods-1">Methods</h3>
 <h4 id="find_header_row_row_start-_read_length">find_header_row(_row_start, _read_length)</h4>
 <p>Return the row number for the Window entry section ‘Header’</p>
 
@@ -384,6 +407,24 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_window_rows</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="get_windows_in_rows_row_count">get_windows_in_rows(_row_count)</h4>
+<p>Return the window in each entry row, or None for an empty row.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_row_count</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h4 id="get_all_window_names">get_all_window_names()</h4>
 <p>Return a list of all the window names found in the worksheet.</p>
 <h4 id="get_total_window_area_tolerance">get_total_window_area(_tolerance)</h4>
