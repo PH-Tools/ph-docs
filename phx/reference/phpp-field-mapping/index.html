@@ -1293,6 +1293,9 @@ honeybee-ph’s default of 0.1016 m. PHPP has one reveal for both sides of a win
 the left and right frames. A window with authored factors gets no such reveal: PHPP multiplies the two, and the factors
 of honeybee-ph’s radiation component already hold the reveal. PHPP takes the reveal above the glazing as an overhang,
 and PHX does not write that one from the installation depth.</p>
+<p>PHX does not write <code>temp_z</code> and <code>regulated</code>. If a window of the model has a movable shade, the export warns and names
+the shade. The <code>reduction_factor</code> of a <code>PhxWindowShade</code> is not PHPP’s <code>z</code>: from an HBJSON file it is the solar
+transmittance of the shade material, and from a WUFI file it is WUFI’s own reduction factor.</p>
 <h3 id="shading_rows_end">shading_rows_end</h3>
 <ul>
 <li>Header locator: col <code>T</code>, string <code>"Shading"</code></li>
