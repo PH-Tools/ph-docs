@@ -88,7 +88,7 @@ Refuse, before anything is written, a project with more than one Variant.
 
 #### write_climate_data(phx_project)
 
-Write the variant's weather-station data to the PHPP 'Climate' worksheet.
+Select the variant's climate on the PHPP 'Climate' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|

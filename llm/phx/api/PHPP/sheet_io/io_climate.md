@@ -36,9 +36,17 @@ IO Controller for the PHPP Climate Worksheet.
 | `_region_code` | — | — |
 | `_dataset_name` | — | — |
 
+#### write_site_elevation(_active_climate)
+
+Write the elevation of the building, and leave the selected climate as it is.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_active_climate` | — | — |
+
 #### try_library_codes(_active_climate)
 
-Select valid cascading PHPP library codes, or report fallback/unsupported.
+Select the model's climate from the PHPP library, if its codes are in the PHPP lists.
 
 | Arg | Type | Description |
 |-----|------|-------------|

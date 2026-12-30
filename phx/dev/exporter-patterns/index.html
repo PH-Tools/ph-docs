@@ -702,12 +702,19 @@ tries the model’s <code>PhxPHPPCodes</code>: write the country, recalculate, c
 its validation list; then the region; then check the data-set name. Each list is
 recomputed from the selectors above it, so every check needs the recalculation
 before it. A valid triple selects the library data set and writes no user-defined
-block. Any miss writes the block, names it through the <code>Klimadaten_Muster</code> /
+block. Any miss puts back the selection the workbook had, and warns with the codes.</p>
+<p>If the codes are blank or not found, and the model has monthly climate data, the
+export writes the block, names it through the <code>Klimadaten_Muster</code> /
 <code>Klimadaten_Muster_Quelle</code> defined names, and selects it with the shape’s
-<code>user_defined_selectors</code> literals and <code>ud---00-&#x3C;display_name></code>. Validation ranges
-and selector literals are per-shape data (<code>library_validation_ranges</code>,
-<code>user_defined_selectors</code>), not Python constants. A blank Site <code>display_name</code> fails
-PHPP export readiness, because <code>ud---00-</code> selects nothing.</p>
+<code>user_defined_selectors</code> literals and <code>ud---00-&#x3C;name></code>. The name is
+<code>PhxSite.climate_name</code>: the climate’s name, or the Site’s if the climate has none.
+PHPP looks up only the first seven characters of the selector, so any name works.
+A blank Site <code>display_name</code> still fails PHPP export readiness.</p>
+<p>If the model has no monthly climate data (honeybee-ph’s default is zero for every
+month), the export selects nothing and warns. It still writes the site elevation if
+the model has one, because that belongs to the building and corrects any climate.</p>
+<p>Validation ranges and selector literals are per-shape data
+(<code>library_validation_ranges</code>, <code>user_defined_selectors</code>), not Python constants.</p>
 <p>Rule 2 matters because the failure is silent end-to-end. PHPP reports <code>#N/A</code> on
 a sheet most users never open, the dependent result cell shows a clean <code>0</code>, and
 the resulting energy demand stays plausible — only a comparison against an

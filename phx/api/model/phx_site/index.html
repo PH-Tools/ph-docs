@@ -233,13 +233,52 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>max_temperature_air</code></td><td>—</td><td>The maximum air temperature in the dataset.</td></tr><tr><td><code>min_temperature_air</code></td><td>—</td><td>The minimum air temperature in the dataset.</td></tr><tr><td><code>max_air_temperature_amplitude</code></td><td>—</td><td>The absolute difference between the maximum and minimum air temperature.</td></tr><tr><td><code>average_temperature_amplitude</code></td><td>—</td><td>The Average between the maximum and minimum air temperature.</td></tr><tr><td><code>monthly_hours</code></td><td>—</td><td>The a ordered (Jan-Dec) list of tuples containing the month-name and the number of hours in that month.</td></tr><tr><td><code>monthly_values</code></td><td>—</td><td>A generator that yields the monthly values one at a time for the climate data.</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>has_monthly_data</code></td><td>—</td><td>True if any monthly value is not zero. A honeybee-ph Climate that nobody filled in has only zeros.</td></tr><tr><td><code>max_temperature_air</code></td><td>—</td><td>The maximum air temperature in the dataset.</td></tr><tr><td><code>min_temperature_air</code></td><td>—</td><td>The minimum air temperature in the dataset.</td></tr><tr><td><code>max_air_temperature_amplitude</code></td><td>—</td><td>The absolute difference between the maximum and minimum air temperature.</td></tr><tr><td><code>average_temperature_amplitude</code></td><td>—</td><td>The Average between the maximum and minimum air temperature.</td></tr><tr><td><code>monthly_hours</code></td><td>—</td><td>The a ordered (Jan-Dec) list of tuples containing the month-name and the number of hours in that month.</td></tr><tr><td><code>monthly_values</code></td><td>—</td><td>A generator that yields the monthly values one at a time for the climate data.</td></tr></tbody></table>
 <hr>
 <h2 id="phxphppcodes">PhxPHPPCodes</h2>
 <p>PHPP climate dataset selection codes for country, region, and dataset.</p>
+<h3 id="properties-1">Properties</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>is_blank</code></td><td>—</td><td>True if the model names no PHPP library climate at all.</td></tr></tbody></table>
 <hr>
 <h2 id="phxsite">PhxSite</h2>
 <p>Top-level container for a building’s site location, climate, and energy factors.</p>
+<h3 id="properties-2">Properties</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>climate_name</code></td><td>—</td><td>The name of the Climate, or of the Site if the Climate has none.</td></tr></tbody></table>
 <hr> </article> <footer class="site-footer"> <div class="site-footer__left"> <span>PH-TOOLS</span> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX">GitHub</a> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX/issues">Issues</a> </div> <div class="site-footer__right"> <span>docs.passivehousetools.com</span> </div> </footer> </div> </div>  </main>  <div class="modal-scrim" id="searchScrim" aria-hidden="true"> <div class="search-modal" role="dialog" aria-label="Search all PH-Tools docs" id="searchModal"> <div class="search-input-wrap"> <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <input class="search-input" id="searchInput" type="text" placeholder="Search all PH-Tools docs..." autocomplete="off" spellcheck="false"> <button class="esc" id="closeSearch">ESC</button> </div> <div class="search-results" id="searchResults"></div> <div class="search-footer" id="searchFooter" style="display:none;"> <div class="search-footer__kbds"> <span><span class="k">&uarr;&darr;</span> Navigate</span> <span><span class="k">&crarr;</span> Open</span> <span><span class="k">&#x2318;K</span> Toggle</span> </div> <div id="searchMeta"></div> </div> </div> </div> <script>
 (function () {
   // ---------- Modal open / close ----------

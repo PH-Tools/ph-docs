@@ -56,6 +56,7 @@ Monthly climate dataset for the building location.
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `has_monthly_data` | — | True if any monthly value is not zero. A honeybee-ph Climate that nobody filled in has only zeros. |
 | `max_temperature_air` | — | The maximum air temperature in the dataset. |
 | `min_temperature_air` | — | The minimum air temperature in the dataset. |
 | `max_air_temperature_amplitude` | — | The absolute difference between the maximum and minimum air temperature. |
@@ -69,10 +70,22 @@ Monthly climate dataset for the building location.
 
 PHPP climate dataset selection codes for country, region, and dataset.
 
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `is_blank` | — | True if the model names no PHPP library climate at all. |
+
 ---
 
 ## PhxSite
 
 Top-level container for a building's site location, climate, and energy factors.
+
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `climate_name` | — | The name of the Climate, or of the Site if the Climate has none. |
 
 ---
