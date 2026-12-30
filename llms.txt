@@ -104,6 +104,7 @@ Passive House Exchange data model & file I/O. Convert between WUFI XML, PHPP Exc
 - [PHPP: workbook_copy](https://docs.passivehousetools.com/llm/phx/api/PHPP/workbook_copy.md)
 - [phpp_localization: load](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_localization/load.md)
 - [phpp_localization: shape_model](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_localization/shape_model.md)
+- [phpp_model: areas_custom_groups](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/areas_custom_groups.md)
 - [phpp_model: areas_data](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/areas_data.md)
 - [phpp_model: areas_surface](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/areas_surface.md)
 - [phpp_model: areas_thermal_bridges](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/areas_thermal_bridges.md)

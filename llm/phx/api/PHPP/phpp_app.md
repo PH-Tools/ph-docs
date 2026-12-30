@@ -140,6 +140,14 @@ Write the ventilators that serve a Space to the PHPP 'Components' worksheet.
 |-----|------|-------------|
 | `phx_project` | — | — |
 
+#### check_project_custom_groups(phx_project)
+
+Refuse, before anything is written, a project that needs more custom area groups than PHPP has.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `phx_project` | — | — |
+
 #### write_project_opaque_surfaces(phx_project)
 
 Write all of the opaque surfaces from a PhxProject to the PHPP 'Areas' worksheet.

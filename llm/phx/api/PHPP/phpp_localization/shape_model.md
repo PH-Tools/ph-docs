@@ -260,6 +260,14 @@ No description available.
 
 ---
 
+## AreasTemperatureFactors
+
+The columns of the user-defined temperature reduction factors. PHPP 9 has one factor, and no such block.
+
+**Inherits from**: `BaseModel`
+
+---
+
 ## AreasSummaryRows
 
 No description available.

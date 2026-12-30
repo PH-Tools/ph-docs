@@ -185,7 +185,7 @@ Write the VerificationInputItem item out to the PHPP Areas Worksheet.
 
 #### write_custom_group_summaries(_groups)
 
-Write temp zone letters and descriptions for custom groups in the summary section.
+Write the temperature zone, description and reduction factors of the custom area groups (12-14) in use.
 
 | Arg | Type | Description |
 |-----|------|-------------|
