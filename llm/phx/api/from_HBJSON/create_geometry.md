@@ -10,7 +10,7 @@ Functions for building PHX-Geometry from Ladybug / Honeybee Geometry.
 
 Raised when a face cannot be converted to a PhxPolygonRectangular.
 
-**Inherits from**: `Exception`
+**Inherits from**: `ModelRefusedError`
 
 ### Attributes
 

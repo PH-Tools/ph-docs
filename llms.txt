@@ -193,6 +193,7 @@ Passive House Exchange data model & file I/O. Convert between WUFI XML, PHPP Exc
 - [model: identity_validation](https://docs.passivehousetools.com/llm/phx/api/model/identity_validation.md)
 - [model: phx_site](https://docs.passivehousetools.com/llm/phx/api/model/phx_site.md)
 - [model: project](https://docs.passivehousetools.com/llm/phx/api/model/project.md)
+- [model: refusal](https://docs.passivehousetools.com/llm/phx/api/model/refusal.md)
 - [model: shades](https://docs.passivehousetools.com/llm/phx/api/model/shades.md)
 - [model: spaces](https://docs.passivehousetools.com/llm/phx/api/model/spaces.md)
 - [model: transforms](https://docs.passivehousetools.com/llm/phx/api/model/transforms.md)

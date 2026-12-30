@@ -10,7 +10,7 @@ Functions for importing / converting Honeybee Models into PHX Models
 
 Raised when an HBJSON file contains a non-Model object type.
 
-**Inherits from**: `Exception`
+**Inherits from**: `ModelRefusedError`
 
 ### Attributes
 

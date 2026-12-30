@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T18:35:28Z",
+  "generated": "2026-12-30T19:03:46Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -1128,6 +1128,12 @@
           "title": "project",
           "path": "/phx/api/model/project/",
           "raw_path": "/llm/phx/api/model/project.md",
+          "section": "model"
+        },
+        {
+          "title": "refusal",
+          "path": "/phx/api/model/refusal/",
+          "raw_path": "/llm/phx/api/model/refusal.md",
           "section": "model"
         },
         {
