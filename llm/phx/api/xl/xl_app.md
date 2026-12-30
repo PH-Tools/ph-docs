@@ -90,6 +90,20 @@ Raised when the specified Excel file cannot be found on disk.
 
 ---
 
+## ExcelSettingsError
+
+Raised when Excel does not take back its settings after an export.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `msg` | — | — |
+
+---
+
 ## XLConnection
 
 An Excel connection Facade / Interface.

@@ -614,6 +614,12 @@ PHPP cannot hold, a stale row. <code>xl.output(text)</code> is for progress (“
 <li><strong>A failed export exits with 1 and prints one <code>error</code> message.</strong> It says that nothing was
 written, or that the export stopped part-way and the workbook should be closed
 without saving. A traceback goes to stderr, except for PHX’s own refusals.</li>
+<li><strong>An export that is told to stop puts Excel’s settings back first.</strong> The calculation setting belongs to Excel
+and not to the workbook, so a workbook that is closed and opened again keeps manual calculation. The command line
+turns the first SIGHUP (the user closed the Terminal window), SIGTERM or SIGINT into an exception, so that silent
+mode ends normally, and ignores the ones that follow. That exception is no <code>Exception</code>, so code between the signal
+and <code>main</code> must not use a bare <code>except:</code>. On Windows, SIGBREAK is included, but the system ends the process soon
+after a console closes.</li>
 <li><strong><code>run.py</code> decides failure from the exit code only</strong>, and raises <code>PHPPExportError</code>
 with that message. Text on stderr is not a failure. It takes the code from
 <code>process.wait()</code>, because IronPython on macOS leaves <code>returncode</code> at <code>None</code>.</li>
@@ -734,7 +740,7 @@ independently-computed expectation catches it.</p>
 <span class="line"><span style="color:#E1E4E8">    phpp_conn.write_project_vent_ducting(phx_project)</span></span>
 <span class="line"><span style="color:#E1E4E8">    phpp_conn.write_project_spaces(phx_project)</span></span>
 <span class="line"><span style="color:#6A737D">    # ... remaining project writes ...</span></span></code></pre>
-<p><code>in_silent_mode()</code> is a context manager on <code>XLConnection</code> that disables screen updating, display alerts, and sets calculation to manual on enter. On exit it turns the first two back on, puts back the calculation setting it found, and recalculates if PHX changed any cells since the last recalculation.</p>
+<p><code>in_silent_mode()</code> is a context manager on <code>XLConnection</code> that disables screen updating, display alerts, and sets calculation to manual on enter. On exit it turns the first two back on, puts back the calculation setting it found, and recalculates if PHX changed any cells since the last recalculation. A step that fails does not skip the others: it raises <code>ExcelSettingsError</code> at the end, or warns if the export itself failed.</p>
 <hr>
 <h2 id="ppp-exporter-to_ppp">PPP Exporter (<code>to_PPP/</code>)</h2>
 <p><strong>Pattern:</strong> Section-based text serialization</p>
