@@ -33,4 +33,13 @@ Return the XlItems for the foundation, located relative to the 'Floor slab type'
 | `_sheet_name` | — | The name of the worksheet to write to. |
 | `_header_row` | — | The worksheet row of the located 'Floor slab type' header. |
 
+#### list_mislabelled(_xl_items, _header_row)
+
+Return each cell that got a value in another unit than the one PHPP shows beside it.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_xl_items` | — | — |
+| `_header_row` | — | — |
+
 ---
