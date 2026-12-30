@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T18:10:37Z",
+  "generated": "2026-12-30T08:47:06Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -413,6 +413,12 @@
           "title": "read_only",
           "path": "/honeybee-ph/api/utils/read_only/",
           "raw_path": "/llm/honeybee-ph/api/utils/read_only.md",
+          "section": "utils"
+        },
+        {
+          "title": "schedule_values",
+          "path": "/honeybee-ph/api/utils/schedule_values/",
+          "raw_path": "/llm/honeybee-ph/api/utils/schedule_values.md",
           "section": "utils"
         },
         {

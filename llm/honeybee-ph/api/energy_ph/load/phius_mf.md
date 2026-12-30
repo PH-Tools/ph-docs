@@ -103,7 +103,7 @@ Returns a new PhiusNonResProgram object with attributes based on an HBE-Room.
 
 | Arg | Type | Description |
 |-----|------|-------------|
-| `_hb_room` | `Room` | — |
+| `_hb_room` | `Room` | The HB-Room to get the program and loads from. |
 
 **Returns**: `PhiusNonResProgram`
 

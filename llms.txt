@@ -77,6 +77,7 @@ Grasshopper-native Passive House modeling. Build PH-compliant models inside Rhin
 - [utils: polygon2d_tools](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/polygon2d_tools.md)
 - [utils: preview](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/preview.md)
 - [utils: read_only](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/read_only.md)
+- [utils: schedule_values](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/schedule_values.md)
 - [utils: schedules](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/schedules.md)
 - [utils: sky_matrix](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/sky_matrix.md)
 - [utils: validation](https://docs.passivehousetools.com/llm/honeybee-ph/api/utils/validation.md)
