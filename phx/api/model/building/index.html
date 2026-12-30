@@ -169,6 +169,10 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <p>PHX Building Classes</p>
 <p><strong>Source</strong>: <code>PHX/building.py</code></p>
 <hr>
+<h2 id="attachedzonefactors">AttachedZoneFactors</h2>
+<p>The temperature reduction factors of an attached Zone, one for each heat balance of PHPP 10.</p>
+<p><strong>Inherits from</strong>: <code>NamedTuple</code></p>
+<hr>
 <h2 id="phxzone">PhxZone</h2>
 <p>A single thermal zone within a PHX building model.</p>
 <h3 id="properties">Properties</h3>
@@ -202,7 +206,12 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>occupant_quantity</code></td><td>—</td><td>The whole number of occupants WUFI-Passive and METr take for the zone.</td></tr><tr><td><code>thermal_bridges</code></td><td>—</td><td>Return all of the PhxComponentThermalBridge objects in the PhxZone.</td></tr><tr><td><code>ventilated_spaces</code></td><td>—</td><td>Return a list of all the spaces in the PhxZone which have some amount of ventilation airflow.</td></tr><tr><td><code>ventilated_spaces_grouped_by_erv</code></td><td>—</td><td>Return the ventilated spaces as one list per ERV ID, without those of quantity 0 (they stand for no room).</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>attached_zone_factors</code></td><td>—</td><td>The five temperature reduction factors of an attached zone, with none left out.</td></tr><tr><td><code>occupant_quantity</code></td><td>—</td><td>The whole number of occupants WUFI-Passive and METr take for the zone.</td></tr><tr><td><code>thermal_bridges</code></td><td>—</td><td>Return all of the PhxComponentThermalBridge objects in the PhxZone.</td></tr><tr><td><code>ventilated_spaces</code></td><td>—</td><td>Return a list of all the spaces in the PhxZone which have some amount of ventilation airflow.</td></tr><tr><td><code>ventilated_spaces_grouped_by_erv</code></td><td>—</td><td>Return the ventilated spaces as one list per ERV ID, without those of quantity 0 (they stand for no room).</td></tr></tbody></table>
 <h3 id="methods">Methods</h3>
 <h4 id="add_thermal_bridge_thermal_bridge">add_thermal_bridge(_thermal_bridge)</h4>
 <p>Add a new PhxComponentThermalBridge to the PhxZone.</p>

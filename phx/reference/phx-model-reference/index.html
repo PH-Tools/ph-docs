@@ -1064,7 +1064,10 @@ the ceiling area: Honeybee-PH has no slab area for an unheated basement. A blank
 one with no element equals the ceiling area.</p>
 <p><strong>Attached zones:</strong> each Variant gets one attached <code>PhxZone</code> per distinct <code>PhAdditionalZone</code> identifier on the Faces of its
 HB Rooms. Two different definitions under one identifier, on any HB Room of the model, are refused before conversion
-(<code>create_building.check_attached_zone_identifiers</code>). <code>zone_id_num</code> may differ.</p>
+(<code>create_building.check_attached_zone_identifiers</code>). <code>zone_id_num</code> may differ. The Zone carries the five reduction factors
+that honeybee-ph resolves (<code>PhxZone.attached_zone_factors</code>). WUFI and METr get only the heating demand factor,
+<code>attached_zone_reduction_factor</code>. A Zone read from WUFI has no other, so all five have its value. PHX does not turn
+<code>adjacent_zone_temperature_c</code> into factors: the conversion warns if a Zone has a temperature and every factor is 1.0.</p>
 <p><strong>Program composition:</strong> HB stores loads and schedules separately. PHX pairs them: <code>PhxProgramVentilation</code> = <code>PhxLoadVentilation</code> + <code>PhxScheduleVentilation</code>.</p>
 <p><strong>HVAC disaggregation:</strong> HB uses high-level <code>IdealAirSystem</code>. PHX disaggregates into specific device types (ventilators, heaters, heat pumps, hot water tanks, piping) with usage profiles specifying coverage percentages.</p>
 <p><strong>Ventilation absence:</strong> A Honeybee Room with no PH ventilation system becomes

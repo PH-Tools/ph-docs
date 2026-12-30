@@ -6,6 +6,14 @@ PHX Building Classes
 
 ---
 
+## AttachedZoneFactors
+
+The temperature reduction factors of an attached Zone, one for each heat balance of PHPP 10.
+
+**Inherits from**: `NamedTuple`
+
+---
+
 ## PhxZone
 
 A single thermal zone within a PHX building model.
@@ -14,6 +22,7 @@ A single thermal zone within a PHX building model.
 
 | Property | Type | Description |
 |----------|------|-------------|
+| `attached_zone_factors` | — | The five temperature reduction factors of an attached zone, with none left out. |
 | `occupant_quantity` | — | The whole number of occupants WUFI-Passive and METr take for the zone. |
 | `thermal_bridges` | — | Return all of the PhxComponentThermalBridge objects in the PhxZone. |
 | `ventilated_spaces` | — | Return a list of all the spaces in the PhxZone which have some amount of ventilation airflow. |
