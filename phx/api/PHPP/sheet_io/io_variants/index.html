@@ -209,6 +209,9 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 <table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>phpp_id</code></td><td>—</td><td>—</td></tr></tbody></table>
 <hr>
+<h2 id="variantslot">VariantSlot</h2>
+<p>One slot for an Assembly or a Window Type, as it is on the Variants worksheet.</p>
+<hr>
 <h2 id="variants">Variants</h2>
 <p>IO Controller for the PHPP “Variants” worksheet.</p>
 <h3 id="attributes">Attributes</h3>
@@ -374,6 +377,24 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_assembly_name</code></td><td>—</td><td>—</td></tr><tr><td><code>_assembly_num</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="write_assembly_layers_assembly_names">write_assembly_layers(_assembly_names)</h4>
+<p>Write the Assembly names to the Variants worksheet. A name that is already there keeps its slot.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_assembly_names</code></td><td>—</td><td>The name of every Assembly. Two that share a name get two slots.</td></tr></tbody></table>
 <h4 id="get_window_type_slots_rows">get_window_type_slots(_rows)</h4>
 <p>Return the (ID letter, row number) of every slot in the Window Types input section, in order.</p>
 

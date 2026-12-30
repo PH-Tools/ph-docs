@@ -576,7 +576,13 @@ A <code>Components</code> block ends above PHPP’s own entries (see below). A w
 that did not fit there uses the row of a type with the same name and values. The psi
 average on that row is weighted with the edge lengths of every type that uses it.
 <code>Variants</code> has 26 Assembly slots and 26 window type slots. When Variants are
-activated, an Assembly past the last slot is not linked and keeps its own layers.</p>
+activated, an Assembly past the last slot is not linked and keeps its own layers.
+Users type the values of each slot beside its name, and PHPP finds them by the slot
+letter alone. So a second export leaves every name in its slot
+(<code>Variants._assign_names</code>), and new names take the free slots. An unused name with
+typed values stays, with a warning, also with <code>clear_stale</code>: PHX did not write those
+values. An unused name with none makes room. Two Assemblies that share a name get two
+slots, matched from the top down, because nothing on the worksheet tells them apart.</p>
 </li>
 <li>
 <p><strong>A project the workbook cannot hold at all is refused before the first write.</strong>

@@ -30,6 +30,12 @@ Variants Window Type PHPP ID.
 
 ---
 
+## VariantSlot
+
+One slot for an Assembly or a Window Type, as it is on the Variants worksheet.
+
+---
+
 ## Variants
 
 IO Controller for the PHPP "Variants" worksheet.
@@ -100,6 +106,14 @@ Write a new assembly layer to the Variants worksheet.
 |-----|------|-------------|
 | `_assembly_name` | — | — |
 | `_assembly_num` | — | — |
+
+#### write_assembly_layers(_assembly_names)
+
+Write the Assembly names to the Variants worksheet. A name that is already there keeps its slot.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_assembly_names` | — | The name of every Assembly. Two that share a name get two slots. |
 
 #### get_window_type_slots(_rows)
 
