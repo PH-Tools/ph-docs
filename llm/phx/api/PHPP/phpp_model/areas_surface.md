@@ -15,7 +15,7 @@ A single Areas/Surface entry row.
 | Property | Type | Description |
 |----------|------|-------------|
 | `phpp_group_number_format` | — | Return the correct PHPP 'Group Format' depending on the PHPP version. |
-| `phpp_group_number_int` | — | Return the raw PHPP group number as an integer, based on face type and exposure. |
+| `phpp_group_number_int` | — | Return the raw PHPP group number as an integer, based on face type, exposure and exterior door flag. |
 | `phpp_group_number` | — | Return the PHPP group number as a version-formatted string (e.g. '12-' for v10, '12' for v9). |
 
 ### Methods

@@ -653,6 +653,9 @@ not touch the worksheet at all (<code>Components</code> still reads and warns).<
 <li><strong>Hot water pipes are in columns, not rows.</strong> <code>io_hot_water.py</code> does the same for the columns after the
 pipes it wrote, and always looks, because PHPP goes on counting the heat losses of a pipe left there.
 It clears the length, diameter and insulation. The other inputs hold a formula or a default.</li>
+<li><strong>Hot water tanks are in columns too</strong>, and PHPP counts the standby losses of each tank unless its type is
+“0-No storage tank”. An unused column has a default text for the type and the location, so a clear writes
+those two texts back and empties the other four cells. PHX never writes to or clears the buffer tank column.</li>
 <li><strong>A row that is written again can keep old cells</strong> if its row class leaves some out. Only
 <code>VentDuctRow</code> does, so <code>clear_stale=True</code> clears those duct rows before they are written.</li>
 </ul>
