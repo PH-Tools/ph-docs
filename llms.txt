@@ -23,6 +23,7 @@ Grasshopper-native Passive House modeling. Build PH-compliant models inside Rhin
 - [Getting Started: Thermal Bridges](https://docs.passivehousetools.com/llm/honeybee-ph/thermal-bridges.md)
 - [Getting Started: Building Segments](https://docs.passivehousetools.com/llm/honeybee-ph/building-segments.md)
 - [Getting Started: Foundations](https://docs.passivehousetools.com/llm/honeybee-ph/foundations.md)
+- [Getting Started: Phius Multifamily Calculator rows](https://docs.passivehousetools.com/llm/honeybee-ph/phius-multifamily.md)
 - [Getting Started: File Format Versions](https://docs.passivehousetools.com/llm/honeybee-ph/file-format.md)
 - [Packages: Packages](https://docs.passivehousetools.com/llm/honeybee-ph/packages.md)
 - [API Reference: _base](https://docs.passivehousetools.com/llm/honeybee-ph/api/_base.md)

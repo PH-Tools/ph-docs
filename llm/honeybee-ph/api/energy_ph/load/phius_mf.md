@@ -91,9 +91,20 @@ A Phius non-residential program type with lighting and MEL intensities.
 
 ### Methods
 
+#### has_same_loads(_other, _tolerance)
+
+Return True if the other program has the same values in its Phius MF Calculator program row.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_other` | `PhiusNonResProgram` | The program to compare with. |
+| `_tolerance` | `float` | The relative difference to ignore, for rounding. Default: 1e-6. |
+
+**Returns**: `bool`
+
 #### to_phius_mf_workbook()
 
-Returns a text block formatted to match the Phius MF Calculator.
+Return the five Phius MF Calculator columns with commas in the program name replaced by semicolons.
 
 **Returns**: `str`
 
@@ -127,8 +138,8 @@ Adds a new PhiusNonResProgram to the collection.
 
 | Arg | Type | Description |
 |-----|------|-------------|
-| `_program` | `PhiusNonResProgram` | — |
-| `_key` | `str | None` | — |
+| `_program` | `PhiusNonResProgram` | The program to add. Its name may change. |
+| `_key` | `str | None` | Optional key to store the program with. The program then replaces any program with that key, and is not renamed. Default: None (use the program name). |
 
 **Returns**: `None`
 
@@ -169,7 +180,7 @@ A single non-residential space for the Phius MF Calculator.
 
 #### to_phius_mf_workbook()
 
-Returns a string representation that matches the Phius MF Calculator.
+Return the eight Phius MF Calculator columns with commas in both names replaced by semicolons.
 
 **Returns**: `str`
 

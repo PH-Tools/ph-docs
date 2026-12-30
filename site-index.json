@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T08:47:06Z",
+  "generated": "2026-12-30T15:06:33Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -89,6 +89,12 @@
           "title": "Foundations",
           "path": "/honeybee-ph/foundations/",
           "raw_path": "/llm/honeybee-ph/foundations.md",
+          "section": "Getting Started"
+        },
+        {
+          "title": "Phius Multifamily Calculator rows",
+          "path": "/honeybee-ph/phius-multifamily/",
+          "raw_path": "/llm/honeybee-ph/phius-multifamily.md",
           "section": "Getting Started"
         },
         {
