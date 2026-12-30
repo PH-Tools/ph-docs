@@ -16,6 +16,7 @@ A single U-Value/Constructor entry block.
 |----------|------|-------------|
 | `r_si_selector` | — | Return the PHPP orientation-selector string (Rsi) for the block's face-type. |
 | `r_se_selector` | — | Return the PHPP adjacency-selector string (Rse) for the block's exterior exposure. |
+| `combines_materials` | — | Return True if the sections of a PHPP block cannot describe the divided layers of the Assembly. |
 
 ### Methods
 

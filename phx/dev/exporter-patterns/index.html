@@ -552,7 +552,12 @@ Space takes its unit number from the unit row of its own ventilator.
 A surface on <code>Areas</code> takes the ID of the <code>U-Values</code> block its own Assembly was
 written to (<code>UValues.get_constructor_phpp_id</code>). On <code>U-Values</code> the layer names are
 in the same column as the Assembly names, so a search by name reads only the name
-cell of each block.</p>
+cell of each block.
+A <code>U-Values</code> block has one share per area section for all its layers. An Assembly
+whose divided layers have different shares, or with more than three materials in a
+layer, does not fit. Each of its divided layers is written as one material with an
+equivalent conductivity (<code>ConstructorBlock._equivalent_conductivities</code>), and the
+export warns. The average by area alone gives a U-value that is too high.</p>
 </li>
 <li>
 <p><strong>A list writer measures its block before writing.</strong> Users extend an entry
