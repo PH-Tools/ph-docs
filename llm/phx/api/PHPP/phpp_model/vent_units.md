@@ -10,6 +10,12 @@ Model class for a single PHPP Addition Vent / Unit-Entry row.
 
 Model class for a single Ventilation Unit entry row.
 
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `is_exhaust` | — | Return True if the unit stands for exhaust devices, and not for a ventilator. |
+
 ### Methods
 
 #### create_xl_items(_sheet_name, _row_num)

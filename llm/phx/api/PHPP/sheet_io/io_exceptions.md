@@ -117,6 +117,20 @@ Raised when a project has more ventilators than a PHPP worksheet has rows for.
 
 ---
 
+## ExhaustUnitCapacityException
+
+Raised when the exhaust devices of a project do not fit on 'Additional Vent' with their duct rows.
+
+**Inherits from**: `Exception`
+
+### Attributes
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `msg` | — | — |
+
+---
+
 ## WindowTypeCapacityException
 
 Raised when windows would be written without a frame or glazing, because the PHPP list is too short.

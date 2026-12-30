@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T22:28:51Z",
+  "generated": "2026-12-30T23:03:18Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -654,6 +654,12 @@
           "title": "electricity_item",
           "path": "/phx/api/PHPP/phpp_model/electricity_item/",
           "raw_path": "/llm/phx/api/PHPP/phpp_model/electricity_item.md",
+          "section": "phpp_model"
+        },
+        {
+          "title": "exhaust_vent",
+          "path": "/phx/api/PHPP/phpp_model/exhaust_vent/",
+          "raw_path": "/llm/phx/api/PHPP/phpp_model/exhaust_vent.md",
           "section": "phpp_model"
         },
         {

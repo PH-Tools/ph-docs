@@ -166,6 +166,10 @@ Return the row number of the very last user-input entry row in the 'Ducts' secti
 
 #### find_section_shape()
 
+#### count_entry_rows()
+
+Return the number of duct rows on the worksheet, including rows the user added.
+
 ---
 
 ## AddnlVent
@@ -186,7 +190,7 @@ IO Controller for the PHPP Additional Vent worksheet.
 
 #### write_spaces(_spaces)
 
-Write VentSpaceRow objects to the PHPP Additional Vent worksheet.
+Write VentSpaceRow and ExhaustVentRow objects to the Additional Vent worksheet. Return how many fit.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -202,7 +206,7 @@ Write VentUnitRow objects to the PHPP Additional Vent worksheet.
 
 #### write_vent_ducts(_vent_ducts)
 
-Write VentDuctRow objects to the PHPP Additional Vent worksheet.
+Write VentDuctRow objects to the PHPP Additional Vent worksheet, and any ExhaustDuctRow in the last rows.
 
 | Arg | Type | Description |
 |-----|------|-------------|

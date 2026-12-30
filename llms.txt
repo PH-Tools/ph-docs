@@ -114,6 +114,7 @@ Passive House Exchange data model & file I/O. Convert between WUFI XML, PHPP Exc
 - [phpp_model: component_vent](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/component_vent.md)
 - [phpp_model: elec_non_res](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/elec_non_res.md)
 - [phpp_model: electricity_item](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/electricity_item.md)
+- [phpp_model: exhaust_vent](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/exhaust_vent.md)
 - [phpp_model: ground_data](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/ground_data.md)
 - [phpp_model: hot_water_piping](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/hot_water_piping.md)
 - [phpp_model: hot_water_tank](https://docs.passivehousetools.com/llm/phx/api/PHPP/phpp_model/hot_water_tank.md)

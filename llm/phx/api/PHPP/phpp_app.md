@@ -128,7 +128,7 @@ Write all of the frame and glass constructions from a PhxProject to the PHPP 'Co
 
 #### write_project_ventilation_components(phx_project)
 
-Write the ventilators that serve a Space to the PHPP 'Components' worksheet.
+Write the ventilators that serve a Space, and the exhaust units, to the PHPP 'Components' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -206,7 +206,7 @@ Refuse, before anything is written, a project with more ventilators than PHPP ha
 
 #### write_project_ventilators(phx_project)
 
-Write all of the used Ventilator Units from a PhxProject to the PHPP 'Additional Vent' worksheet.
+Write the used Ventilator Units and the exhaust units of a PhxProject to the 'Additional Vent' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -222,7 +222,7 @@ Write duct sections between ventilation units and the thermal envelope to PHPP.
 
 #### write_project_spaces(phx_project)
 
-Write all of the PH-Spaces from a PhxProject to the PHPP 'Additional Vent' worksheet.
+Write the PH-Spaces of a PhxProject, and a row for each exhaust unit, to the 'Additional Vent' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|

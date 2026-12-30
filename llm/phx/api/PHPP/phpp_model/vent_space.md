@@ -28,3 +28,20 @@ Returns a list of the XL Items to write for this Surface Entry
 | `_row_num` | — | (int) The row number to build the XlItems for |
 
 ---
+
+## ExhaustVentRow
+
+The Room row of an exhaust unit. PHPP takes the airflow of a unit from its Room rows only.
+
+### Methods
+
+#### create_xl_items(_sheet_name, _row_num)
+
+Return the XL Items of the row. It fills the same columns as a Space, so nothing of an earlier one is left.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_sheet_name` | — | — |
+| `_row_num` | — | — |
+
+---
