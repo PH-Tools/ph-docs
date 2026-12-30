@@ -349,9 +349,13 @@ Hide (collapse) all the 'Groups' on the specified worksheet.
 |-----|------|-------------|
 | `_sheet_name` | — | — |
 
-#### in_silent_mode()
+#### in_silent_mode(_calculation_after)
 
 Context Manager which turns off screen-refresh and auto-calc in the
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_calculation_after` | — | (str | None) The calculation setting to put back at the end, such as "automatic". Default is None, for the one found now. |
 
 #### output(_input)
 

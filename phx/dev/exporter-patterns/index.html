@@ -620,6 +620,17 @@ turns the first SIGHUP (the user closed the Terminal window), SIGTERM or SIGINT 
 mode ends normally, and ignores the ones that follow. That exception is no <code>Exception</code>, so code between the signal
 and <code>main</code> must not use a bare <code>except:</code>. On Windows, SIGBREAK is included, but the system ends the process soon
 after a console closes.</li>
+<li><strong>An export that is killed leaves a record.</strong> <code>PHX/_phpp_export_guard.py</code> keeps the calculation setting to put back in
+a small file, from before silent mode until Excel has the setting again. The next export uses it, and says so in a
+<code>remark</code>, if it finds the same Excel (process number and start time) still in manual mode. In any other mode somebody
+changed the setting since, and the record is dropped. PHX cannot tell manual mode that the user chose after the
+export was killed from the manual mode that the export left.</li>
+<li><strong>One export at a time.</strong> The command line takes a lock before it converts the model, and refuses with <code>ExportRunningError</code>
+if another export of the same user holds it. The operating system holds the lock, so it ends with its process.
+Calculation is a setting of all of Excel, so two exports to different workbooks are refused too.</li>
+<li><strong>The lock and the record are in one folder per user</strong>: <code>~/Library/Application Support/PHX</code> on macOS,
+<code>%LOCALAPPDATA%\PHX</code> on Windows. Only the command line uses them, not <code>XLConnection</code>. A problem with either one never
+stops an export.</li>
 <li><strong><code>run.py</code> decides failure from the exit code only</strong>, and raises <code>PHPPExportError</code>
 with that message. Text on stderr is not a failure. It takes the code from
 <code>process.wait()</code>, because IronPython on macOS leaves <code>returncode</code> at <code>None</code>.</li>
@@ -740,7 +751,7 @@ independently-computed expectation catches it.</p>
 <span class="line"><span style="color:#E1E4E8">    phpp_conn.write_project_vent_ducting(phx_project)</span></span>
 <span class="line"><span style="color:#E1E4E8">    phpp_conn.write_project_spaces(phx_project)</span></span>
 <span class="line"><span style="color:#6A737D">    # ... remaining project writes ...</span></span></code></pre>
-<p><code>in_silent_mode()</code> is a context manager on <code>XLConnection</code> that disables screen updating, display alerts, and sets calculation to manual on enter. On exit it turns the first two back on, puts back the calculation setting it found, and recalculates if PHX changed any cells since the last recalculation. A step that fails does not skip the others: it raises <code>ExcelSettingsError</code> at the end, or warns if the export itself failed.</p>
+<p><code>in_silent_mode()</code> is a context manager on <code>XLConnection</code> that disables screen updating, display alerts, and sets calculation to manual on enter. On exit it turns the first two back on, puts back the calculation setting it found (or the one it is given), and recalculates if PHX changed any cells since the last recalculation. A step that fails does not skip the others: it raises <code>ExcelSettingsError</code> at the end, or warns if the export itself failed.</p>
 <hr>
 <h2 id="ppp-exporter-to_ppp">PPP Exporter (<code>to_PPP/</code>)</h2>
 <p><strong>Pattern:</strong> Section-based text serialization</p>
