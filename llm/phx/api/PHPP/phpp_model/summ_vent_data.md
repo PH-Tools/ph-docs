@@ -1,6 +1,6 @@
 # summ_vent_data
 
-Model class for the PHPP 'SummVent' summer heat-recovery mode.
+Model classes for the PHPP 'SummVent' summer heat-recovery mode and window ventilation.
 
 **Source**: `PHX/summ_vent_data.py`
 
@@ -28,5 +28,38 @@ Return the four checkbox XlItems located relative to the section header row.
 |-----|------|-------------|
 | `_sheet_name` | — | — |
 | `_header_row` | — | — |
+
+---
+
+## WindowAirChange
+
+A window ventilation air change rate for one PHPP 'SummVent' input cell.
+
+### Properties
+
+| Property | Type | Description |
+|----------|------|-------------|
+| `is_modeled` | — | — |
+
+### Methods
+
+#### create_xl_item(_sheet_name, _row)
+
+Return the XlItem with the modeled air change rate.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_sheet_name` | — | — |
+| `_row` | — | — |
+
+#### create_empty_phpp_xl_item(_sheet_name, _row, _result_row)
+
+Return the XlItem with what an empty PHPP of this version has: a link to PHPP's own result, or 0.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_sheet_name` | — | — |
+| `_row` | — | — |
+| `_result_row` | — | — |
 
 ---

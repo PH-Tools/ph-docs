@@ -564,6 +564,22 @@ No description available.
 
 ---
 
+## SummVentPhppResult
+
+The cell with PHPP's own result, in 'column' of the row that has the label.
+
+**Inherits from**: `BaseModel`
+
+---
+
+## SummVentWindowInputItem
+
+A window air change rate. An empty PHPP links the input to 'phpp_result', or holds 0 if there is none.
+
+**Inherits from**: `BaseModel`
+
+---
+
 ## ColSummVent
 
 No description available.

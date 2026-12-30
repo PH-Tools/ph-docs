@@ -1760,6 +1760,37 @@ and are never overwritten by PHX.</p>
 <li><code>option_row_offsets</code>: <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code></li>
 <li><code>options</code>: <code>1</code> → index <code>0</code>; <code>2</code> → index <code>1</code>; <code>3</code> → index <code>2</code>; <code>4</code> → index <code>3</code></li>
 </ul>
+<h3 id="columnswindow_ach_day-and-columnswindow_ach_night">columns.window_ach_day and columns.window_ach_night</h3>
+<p>PHPP 10 only. PHX writes the modeled window air change rate (1/h), and only when it is above zero.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field Key</th><th>Label (<code>locator_string</code>)</th><th>Locator Col</th><th>Input Col</th><th>PHPP’s own result (<code>phpp_result</code>)</th></tr></thead><tbody><tr><td><code>window_ach_day</code></td><td>Window ventilation air change rate:</td><td>J</td><td>L</td><td>column AI of the row <code>Result: Air change rate</code> in col Z</td></tr><tr><td><code>window_ach_night</code></td><td>Night ventilation rate</td><td>N</td><td>O</td><td>column AI of the row <code>Result: Night ventilation rates</code> in col Z</td></tr></tbody></table>
+<p>An empty SI edition links each input to PHPP’s own result. An empty IP edition holds 0, so its shape file has no
+<code>phpp_result</code>.</p>
 <hr>
 <h2 id="cooling-units">Cooling units</h2>
 <p>Worksheet key: <code>COOLING_UNITS</code></p>

@@ -166,7 +166,7 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
       </li></ul>
       </li></ul> </aside> <script type="module">document.querySelectorAll(".nav-tree .group > button").forEach(e=>{e.addEventListener("click",()=>{const t=e.parentElement.classList.toggle("is-open");e.setAttribute("aria-expanded",String(t))})});</script>  </div> <div> <!-- Regular content page: simple breadcrumb header -->
         <header class="content-head"> <div class="content-head__crumb">  <span>API Reference</span> <span class="sep">&rsaquo;</span>  <span class="current">summ_vent_data</span> </div> </header>  <article class="article" data-pagefind-body data-pagefind-meta="library:PHX"> <h1 id="summ_vent_data">summ_vent_data</h1>
-<p>Model class for the PHPP ‘SummVent’ summer heat-recovery mode.</p>
+<p>Model classes for the PHPP ‘SummVent’ summer heat-recovery mode and window ventilation.</p>
 <p><strong>Source</strong>: <code>PHX/summ_vent_data.py</code></p>
 <hr>
 <h2 id="summventexporterror">SummVentExportError</h2>
@@ -199,6 +199,78 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 <table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_sheet_name</code></td><td>—</td><td>—</td></tr><tr><td><code>_header_row</code></td><td>—</td><td>—</td></tr></tbody></table>
+<hr>
+<h2 id="windowairchange">WindowAirChange</h2>
+<p>A window ventilation air change rate for one PHPP ‘SummVent’ input cell.</p>
+<h3 id="properties">Properties</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>is_modeled</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h3 id="methods-1">Methods</h3>
+<h4 id="create_xl_item_sheet_name-_row">create_xl_item(_sheet_name, _row)</h4>
+<p>Return the XlItem with the modeled air change rate.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_sheet_name</code></td><td>—</td><td>—</td></tr><tr><td><code>_row</code></td><td>—</td><td>—</td></tr></tbody></table>
+<h4 id="create_empty_phpp_xl_item_sheet_name-_row-_result_row">create_empty_phpp_xl_item(_sheet_name, _row, _result_row)</h4>
+<p>Return the XlItem with what an empty PHPP of this version has: a link to PHPP’s own result, or 0.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arg</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>_sheet_name</code></td><td>—</td><td>—</td></tr><tr><td><code>_row</code></td><td>—</td><td>—</td></tr><tr><td><code>_result_row</code></td><td>—</td><td>—</td></tr></tbody></table>
 <hr> </article> <footer class="site-footer"> <div class="site-footer__left"> <span>PH-TOOLS</span> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX">GitHub</a> <span>&middot;</span> <a href="https://github.com/PH-Tools/PHX/issues">Issues</a> </div> <div class="site-footer__right"> <span>docs.passivehousetools.com</span> </div> </footer> </div> </div>  </main>  <div class="modal-scrim" id="searchScrim" aria-hidden="true"> <div class="search-modal" role="dialog" aria-label="Search all PH-Tools docs" id="searchModal"> <div class="search-input-wrap"> <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"> <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path> </svg> <input class="search-input" id="searchInput" type="text" placeholder="Search all PH-Tools docs..." autocomplete="off" spellcheck="false"> <button class="esc" id="closeSearch">ESC</button> </div> <div class="search-results" id="searchResults"></div> <div class="search-footer" id="searchFooter" style="display:none;"> <div class="search-footer__kbds"> <span><span class="k">&uarr;&darr;</span> Navigate</span> <span><span class="k">&crarr;</span> Open</span> <span><span class="k">&#x2318;K</span> Toggle</span> </div> <div id="searchMeta"></div> </div> </div> </div> <script>
 (function () {
   // ---------- Modal open / close ----------

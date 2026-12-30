@@ -230,7 +230,7 @@ Write the ventilation type (balanced, extract air or window) to the PHPP 'Ventil
 
 #### write_project_summer_ventilation(phx_project)
 
-Write each Variant's summer heat-recovery mode to the PHPP 'SummVent' worksheet.
+Write each Variant's summer heat-recovery mode and window ventilation to the PHPP 'SummVent' worksheet.
 
 | Arg | Type | Description |
 |-----|------|-------------|

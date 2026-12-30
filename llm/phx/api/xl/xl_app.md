@@ -290,6 +290,15 @@ Return a single value from the Excel document.
 | `_sheet_name` | — | (str) The name of the worksheet to read from. |
 | `_range` | — | (str) The cell range to read from to (ie: "A1") |
 
+#### get_formula(_sheet_name, _range)
+
+Return the content of a single cell as typed: "=..." for a formula, or the text of a constant.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_sheet_name` | — | — |
+| `_range` | — | — |
+
 #### get_data_by_columns(_sheet_name, _range_address)
 
 Returns a List of column data, each column in a list.

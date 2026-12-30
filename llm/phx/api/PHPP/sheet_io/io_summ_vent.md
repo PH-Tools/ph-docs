@@ -52,4 +52,12 @@ Write one selected summer heat-recovery mode and clear its three siblings.
 |-----|------|-------------|
 | `_phpp_model_obj` | — | — |
 
+#### write_window_air_change(_phpp_model_obj)
+
+Write a modeled window air change rate. Without one, leave the cell to PHPP.
+
+| Arg | Type | Description |
+|-----|------|-------------|
+| `_phpp_model_obj` | — | — |
+
 ---
