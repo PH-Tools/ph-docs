@@ -404,6 +404,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>water_connection</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h3 id="methods-1">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-1">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply the annual kWh per dishwasher by quantity. A legacy zero counts as one.</p>
 
 
 
@@ -486,6 +487,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>water_connection</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h3 id="methods-2">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-2">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply the annual kWh per clothes washer by quantity. A legacy zero counts as one.</p>
 
 
 
@@ -573,7 +575,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>dryer_type</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h3 id="methods-3">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-3">annual_energy_kWh(*args, **kwargs)</h4>
-<p>Returns the annual energy use (kWh) of the equipment.</p>
+<p>Calculate annual drying energy (kWh) from occupancy and CEF, independent of dryer quantity.</p>
 
 
 
@@ -619,6 +621,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>display_name</code></td><td><code>str</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-4">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-4">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply daily kWh per refrigerator by 365 and quantity. A legacy zero counts as one.</p>
 
 
 
@@ -664,6 +667,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>display_name</code></td><td><code>str</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-5">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-5">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply daily kWh per freezer by 365 and quantity. A legacy zero counts as one.</p>
 
 
 
@@ -709,6 +713,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>display_name</code></td><td><code>str</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-6">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-6">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply daily kWh per fridge/freezer by 365 and quantity. A legacy zero counts as one.</p>
 
 
 
@@ -781,7 +786,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>cooktop_type</code></td><td>—</td><td>—</td></tr></tbody></table>
 <h3 id="methods-7">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-7">annual_energy_kWh(*args, **kwargs)</h4>
-<p>Return annual energy consumption [kWh] for a single dwelling.</p>
+<p>Calculate annual cooking energy (kWh) from meals per occupant, independent of cooktop quantity.</p>
 
 
 
@@ -1036,6 +1041,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>display_name</code></td><td><code>str</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-12">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-12">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply the annual kWh per electric load by quantity, including zero.</p>
 
 
 
@@ -1081,6 +1087,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>display_name</code></td><td><code>str</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-13">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-13">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply the annual kWh per lighting load by quantity, including zero.</p>
 
 
 
@@ -1126,6 +1133,7 @@ Library · Honeybee-PH </a> <ul class="nav-tree"><li class="group">
 <table><thead><tr><th>Attribute</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>display_name</code></td><td><code>str</code></td><td>—</td></tr></tbody></table>
 <h3 id="methods-14">Methods</h3>
 <h4 id="annual_energy_kwhargs-kwargs-14">annual_energy_kWh(*args, **kwargs)</h4>
+<p>Multiply the annual kWh per MEL by quantity, including zero.</p>
 
 
 

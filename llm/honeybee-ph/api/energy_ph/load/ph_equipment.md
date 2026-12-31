@@ -126,6 +126,8 @@ PH kitchen dishwasher appliance.
 
 #### annual_energy_kWh(*args, **kwargs)
 
+Multiply the annual kWh per dishwasher by quantity. A legacy zero counts as one.
+
 | Arg | Type | Description |
 |-----|------|-------------|
 | `*args` | `*Any` | — |
@@ -160,6 +162,8 @@ PH laundry clothes washer appliance.
 ### Methods
 
 #### annual_energy_kWh(*args, **kwargs)
+
+Multiply the annual kWh per clothes washer by quantity. A legacy zero counts as one.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -197,7 +201,7 @@ PH laundry clothes dryer appliance.
 
 #### annual_energy_kWh(*args, **kwargs)
 
-Returns the annual energy use (kWh) of the equipment.
+Calculate annual drying energy (kWh) from occupancy and CEF, independent of dryer quantity.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -224,6 +228,8 @@ PH kitchen refrigerator (standalone, no freezer).
 
 #### annual_energy_kWh(*args, **kwargs)
 
+Multiply daily kWh per refrigerator by 365 and quantity. A legacy zero counts as one.
+
 | Arg | Type | Description |
 |-----|------|-------------|
 | `*args` | `*Any` | — |
@@ -249,6 +255,8 @@ PH kitchen standalone freezer.
 
 #### annual_energy_kWh(*args, **kwargs)
 
+Multiply daily kWh per freezer by 365 and quantity. A legacy zero counts as one.
+
 | Arg | Type | Description |
 |-----|------|-------------|
 | `*args` | `*Any` | — |
@@ -273,6 +281,8 @@ PH kitchen combination refrigerator/freezer.
 ### Methods
 
 #### annual_energy_kWh(*args, **kwargs)
+
+Multiply daily kWh per fridge/freezer by 365 and quantity. A legacy zero counts as one.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -307,7 +317,7 @@ PH kitchen cooktop/range appliance.
 
 #### annual_energy_kWh(*args, **kwargs)
 
-Return annual energy consumption [kWh] for a single dwelling.
+Calculate annual cooking energy (kWh) from meals per occupant, independent of cooktop quantity.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -447,6 +457,8 @@ User-defined annual electric equipment load.
 
 #### annual_energy_kWh(*args, **kwargs)
 
+Multiply the annual kWh per electric load by quantity, including zero.
+
 | Arg | Type | Description |
 |-----|------|-------------|
 | `*args` | `*Any` | — |
@@ -472,6 +484,8 @@ User-defined annual lighting load.
 
 #### annual_energy_kWh(*args, **kwargs)
 
+Multiply the annual kWh per lighting load by quantity, including zero.
+
 | Arg | Type | Description |
 |-----|------|-------------|
 | `*args` | `*Any` | — |
@@ -496,6 +510,8 @@ User-defined annual miscellaneous electric load.
 ### Methods
 
 #### annual_energy_kWh(*args, **kwargs)
+
+Multiply the annual kWh per MEL by quantity, including zero.
 
 | Arg | Type | Description |
 |-----|------|-------------|
