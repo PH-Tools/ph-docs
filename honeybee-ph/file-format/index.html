@@ -188,7 +188,8 @@ message. Save an HB Model to share work between versions.</p>
 <h2 id="applying-properties-to-an-existing-model">Applying properties to an existing Model</h2>
 <p>To load an edited, reordered, or duplicate-identifier HBJSON dictionary, construct a fresh
 Model with <code>Model.from_dict(data)</code> and keep the original Model until loading succeeds.</p>
-<p>Direct calls to <code>model.properties.ph.apply_properties_from_dict(data)</code> are supported only
+<p>Direct calls to <code>model.properties.ph.apply_properties_from_dict(data)</code> and
+<code>model.properties.ph_hvac.apply_properties_from_dict(data)</code> are supported only
 when <code>data</code> matches the host Model’s geometry hierarchy, record types, counts, order, and
 Model-wide unique identifiers per host kind across Rooms, Faces, Apertures, Doors, and
 Shades. Mismatched geometry order, missing or duplicate identifiers, wrong record types, or
