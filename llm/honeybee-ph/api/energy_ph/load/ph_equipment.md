@@ -23,7 +23,7 @@ Base class for PH appliances with common energy and scheduling attributes.
 | `reference_quantity` | — | WUFI 'Reference Quantity' selector value. Initialized from the subclass's ``DEFAULT_REFERENCE_QUANTITY``. |
 | `quantity` | `int` | Number of this appliance installed. Default: 1. |
 | `in_conditioned_space` | `bool` | Whether the appliance is inside the thermal envelope. Default: True. |
-| `reference_energy_norm` | `int` | Code for what 'energy_demand' is given per. Its meaning depends on the type: 2 is year for a dishwasher, but CEF for a clothes dryer. Default: 2, or 1 (use) for a cooktop. |
+| `reference_energy_norm` | `int` | Code for what 'energy_demand' is given per. Its meaning depends on the type: 2 is year for a dishwasher, but CEF for a clothes dryer. Defaults to 1 for refrigeration (day) and cooktops (use), otherwise 2. |
 | `energy_demand` | `float` | Energy demand (kWh) of one unit, per year, day or use: see 'reference_energy_norm'. Always kWh/use for a cooktop. |
 | `energy_demand_per_use` | `float` | Energy per use cycle (kWh/use). |
 | `combined_energy_factor` | `float` | Combined energy factor (CEF). |
@@ -222,13 +222,14 @@ PH kitchen refrigerator (standalone, no freezer).
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
+| `reference_energy_norm` | `int` | — |
 | `display_name` | `str` | — |
 
 ### Methods
 
 #### annual_energy_kWh(*args, **kwargs)
 
-Multiply daily kWh per refrigerator by 365 and quantity. A legacy zero counts as one.
+Return annual kWh for all refrigerators. Norm 1 is daily, norm 2 yearly. A legacy zero counts as one.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -249,13 +250,14 @@ PH kitchen standalone freezer.
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
+| `reference_energy_norm` | `int` | — |
 | `display_name` | `str` | — |
 
 ### Methods
 
 #### annual_energy_kWh(*args, **kwargs)
 
-Multiply daily kWh per freezer by 365 and quantity. A legacy zero counts as one.
+Return annual kWh for all freezers. Norm 1 is daily, norm 2 yearly. A legacy zero counts as one.
 
 | Arg | Type | Description |
 |-----|------|-------------|
@@ -276,13 +278,14 @@ PH kitchen combination refrigerator/freezer.
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
+| `reference_energy_norm` | `int` | — |
 | `display_name` | `str` | — |
 
 ### Methods
 
 #### annual_energy_kWh(*args, **kwargs)
 
-Multiply daily kWh per fridge/freezer by 365 and quantity. A legacy zero counts as one.
+Return annual kWh for all fridge/freezers. Norm 1 is daily, norm 2 yearly. A legacy zero counts as one.
 
 | Arg | Type | Description |
 |-----|------|-------------|

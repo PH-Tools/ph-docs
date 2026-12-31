@@ -165,7 +165,13 @@ climate derived from a caller-supplied EPW</li>
 </ul>
 <p><a href="https://github.com/PH-Tools/honeybee_ph/tree/main/honeybee_phhvac">Source</a></p>
 <h2 id="honeybee_energy_ph">honeybee_energy_ph</h2>
-<p>Extensions to Honeybee-Energy for PH-style constructions, materials, and window frames.</p>
+<p>Extensions to Honeybee-Energy for PH-style constructions, materials, window frames and PH Equipment.</p>
+<p>For refrigerators, freezers and combined fridge/freezers, enter the rating
+per appliance. Set <code>reference_energy_norm</code> to <code>1</code> for kWh/day (the default)
+or <code>2</code> for kWh/year. Earlier versions always multiplied the rating by 365,
+even when they saved <code>2</code>. If an older model stores a daily value with <code>2</code>,
+change the setting to <code>1</code> before regenerating the loads. Keep <code>2</code> for a
+yearly value.</p>
 <blockquote>
 <p><strong>Note:</strong> Most HVAC functionality has migrated to <code>honeybee_phhvac</code>. This package
 is maintained for construction and material extensions.</p>
