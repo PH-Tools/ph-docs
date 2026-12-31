@@ -529,8 +529,9 @@ whole building. <code>ExhaustDuctRow</code> marks every unit after the ventilato
 and no duct. An exhaust unit that an earlier export left on the worksheet so keeps its marks. A ventilator has the same
 rule, but gets no such rows, because the result depends on its ducts: <code>PHPPVentDuctWarning</code> names the ventilators with
 too few rows. PHPP 9.6 has the rule too, and then calculates with a default heat recovery of 75 %.</li>
-<li><strong>The unit needs an average airflow.</strong> A device with no run time has the same effect as missing duct rows, so it is
-left out, with a warning. Grasshopper asks for the run time of user-defined devices only.</li>
+<li><strong>The unit needs an average airflow.</strong> A device with no run time has the same effect as missing duct rows.
+Grasshopper asks for the run time of user-defined devices only. So a hood with none gets PHI’s 0.5 h/day, and the
+warning names it. A dryer or user-defined device with none is left out, with a warning, because PHI has no value for it.</li>
 <li><strong>The unit needs a limit temperature</strong> for frost protection, or its row shows an error message.</li>
 </ul>
 <p><code>SummVent</code> takes the average airflow and heat recovery from <code>Ventilation</code>, so it includes these units. Do not add them
