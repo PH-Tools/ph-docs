@@ -169,8 +169,8 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 <p>Data-entry constructor for the U-Values Worksheet.</p>
 <p><strong>Source</strong>: <code>PHX/uvalues_constructor.py</code></p>
 <hr>
-<h2 id="constructorblock">ConstructorBlock</h2>
-<p>A single U-Value/Constructor entry block.</p>
+<h2 id="layerrow">LayerRow</h2>
+<p>One layer row of a block, with the (name, conductivity, share of the area) of each section.</p>
 <h3 id="properties">Properties</h3>
 
 
@@ -187,6 +187,11 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>resistance</code></td><td>—</td><td>Return the resistance (m2K/W) of a row with one section, or 0 with no conductivity, as PHPP does.</td></tr></tbody></table>
+<hr>
+<h2 id="constructorblock">ConstructorBlock</h2>
+<p>A single U-Value/Constructor entry block.</p>
+<h3 id="properties-1">Properties</h3>
 
 
 
@@ -197,7 +202,32 @@ Library · PHX </a> <ul class="nav-tree"><li class="group">
 
 
 
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>r_si_selector</code></td><td>—</td><td>Return the PHPP orientation-selector string (Rsi) for the block’s face-type.</td></tr><tr><td><code>r_se_selector</code></td><td>—</td><td>Return the PHPP adjacency-selector string (Rse) for the block’s exterior exposure.</td></tr><tr><td><code>combines_materials</code></td><td>—</td><td>Return True if the sections of a PHPP block cannot describe the divided layers of the Assembly.</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>r_si_selector</code></td><td>—</td><td>Return the PHPP orientation-selector string (Rsi) for the block’s face-type.</td></tr><tr><td><code>r_se_selector</code></td><td>—</td><td>Return the PHPP adjacency-selector string (Rse) for the block’s exterior exposure.</td></tr><tr><td><code>max_layers</code></td><td>—</td><td>Return the number of layer rows in a block.</td></tr><tr><td><code>combines_layers</code></td><td>—</td><td>Return True if the Assembly has more layers than a PHPP block has rows.</td></tr><tr><td><code>combines_materials</code></td><td>—</td><td>Return True if the sections of a PHPP block cannot describe the divided layers of the Assembly.</td></tr></tbody></table>
 <h3 id="methods">Methods</h3>
 <h4 id="is_mass_material_layer">is_mass_material(_layer)</h4>
 <p>Return True if the Layer is an SD ‘Mass’ Layer.</p>
