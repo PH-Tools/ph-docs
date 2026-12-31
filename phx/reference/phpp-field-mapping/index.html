@@ -1569,7 +1569,8 @@ multiplies that column by the area for the ventilated volume Vv, so the room’s
 <table><thead><tr><th>Field</th><th>Column</th><th>Unit</th></tr></thead><tbody><tr><td><code>quantity</code></td><td>D</td><td></td></tr><tr><td><code>display_name</code></td><td>E</td><td></td></tr><tr><td><code>unit_selected</code></td><td>F</td><td></td></tr><tr><td><code>oda_sup_pa</code></td><td>K</td><td>PA</td></tr><tr><td><code>eta_eha_pa</code></td><td>L</td><td>PA</td></tr><tr><td><code>addnl_pa</code></td><td>M</td><td>PA</td></tr><tr><td><code>ext_location</code></td><td>Q</td><td></td></tr><tr><td><code>subsoil_hr</code></td><td>X</td><td></td></tr><tr><td><code>frost_protection_type</code></td><td>Z</td><td></td></tr><tr><td><code>temperature_below_defrost_used</code></td><td>AA</td><td>C</td></tr></tbody></table>
 <h3 id="ducts">ducts</h3>
 <ul>
-<li>Header locator: col <code>E</code>, string <code>"Round"</code></li>
+<li>Header locator: col <code>E</code>, string <code>"Round"</code>, in a row without a number in col <code>C</code>. The rows of the Spaces and units
+have their names in col <code>E</code> and a number in col <code>C</code>.</li>
 <li>Header search: starts with rows <code>1:300</code>, then continues in 300-row blocks up to row
 <code>10000</code> when inserted room rows push the Ducts section down (PHPP 10.6 default header:
 row <code>86</code>)</li>
