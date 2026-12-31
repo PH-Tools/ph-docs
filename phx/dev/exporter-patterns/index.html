@@ -728,10 +728,11 @@ It clears the length, diameter and insulation. The other inputs hold a formula o
 those two texts back and empties the other four cells. PHX never writes to or clears the buffer tank column.</p>
 </li>
 <li>
-<p><strong>A row that is written again can keep old cells</strong> if its row class leaves some out. Only
-<code>VentDuctRow</code> does, so <code>clear_stale=True</code> clears those duct rows before they are written. The marks of the other
-units of the export are cleared in any case, or the duct would be theirs too. The marks of units that an earlier
-export left stay, because PHPP needs two for each unit.</p>
+<p><strong>A row that is written again can keep old cells</strong> if its row class leaves some out. <code>VentDuctRow</code> leaves out the
+other air direction, the other shape and the marks of other units, so PHX clears the inputs of those duct rows before
+it writes them, with and without <code>clear_stale</code>. With a supply and an exhaust flag in one row, PHPP leaves out the heat
+recovery of the whole building. The marks that assign a duct to a unit are different: without <code>clear_stale</code>, the marks
+of units that an earlier export left stay, because PHPP needs two for each unit.</p>
 </li>
 <li>
 <p><strong>A single cell where PHPP calculates its own value</strong> (the two window air change rates of <code>SummVent</code>): without
