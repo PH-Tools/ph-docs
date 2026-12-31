@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T14:50:45Z",
+  "generated": "2026-12-31T16:41:18Z",
   "base_url": "https://docs.passivehousetools.com",
   "llm_nav": {
     "instructions": "/llm-instructions.md",
@@ -107,6 +107,12 @@
           "title": "Packages",
           "path": "/honeybee-ph/packages/",
           "raw_path": "/llm/honeybee-ph/packages.md",
+          "section": "Packages"
+        },
+        {
+          "title": "Face properties",
+          "path": "/honeybee-ph/face-properties/",
+          "raw_path": "/llm/honeybee-ph/face-properties.md",
           "section": "Packages"
         },
         {

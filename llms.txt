@@ -26,6 +26,7 @@ Grasshopper-native Passive House modeling. Build PH-compliant models inside Rhin
 - [Getting Started: Phius Multifamily Calculator rows](https://docs.passivehousetools.com/llm/honeybee-ph/phius-multifamily.md)
 - [Getting Started: File Format Versions](https://docs.passivehousetools.com/llm/honeybee-ph/file-format.md)
 - [Packages: Packages](https://docs.passivehousetools.com/llm/honeybee-ph/packages.md)
+- [Packages: Face properties](https://docs.passivehousetools.com/llm/honeybee-ph/face-properties.md)
 - [API Reference: _base](https://docs.passivehousetools.com/llm/honeybee-ph/api/_base.md)
 - [API Reference: bldg_segment](https://docs.passivehousetools.com/llm/honeybee-ph/api/bldg_segment.md)
 - [API Reference: foundations](https://docs.passivehousetools.com/llm/honeybee-ph/api/foundations.md)
